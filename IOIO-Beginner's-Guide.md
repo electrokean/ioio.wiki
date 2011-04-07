@@ -8,8 +8,8 @@ It is highly recommended to install the Eclipse IDE + ADT plugin.
 Also make sure to install the SDK components relevant to the Android device you will be working with.
 If you are new to Android development, [this tutorial](http://developer.android.com/resources/tutorials/hello-world.html) should get you up to speed. Make sure you are able to run the HelloAndroid app on your actual device and not only on the emulator before proceeding.
 
-##Understanding IOIO connectors
+##Understanding the IOIO connectors
 
 
-##Powering IOIO
+##Powering the IOIO
 IOIO should be powered by an external DC voltage source between 5V-15V. 
