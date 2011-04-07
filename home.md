@@ -1,3 +1,4 @@
+![IOIO Logo](/ytai/ioio/wiki/images/ioio-logo.png)
 # IOIO Documentation
 Welcome!
 Here you'll find all the documentation needed for using IOIO as well as contributing to its development.
