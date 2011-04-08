@@ -1,7 +1,7 @@
-IOIO Pin Functions
+Pin Functions
 ============
 
-This table applies to IOIO V1.1 / V1.2 boards.
+This table applies to IOIO V1.1 - V1.5 boards.
 
 ####Legend:
 - A/D: pin can be used as digital input
