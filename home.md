@@ -5,7 +5,9 @@ Here you'll find all the documentation needed for using IOIO as well as contribu
 If you find anything missing, you can help yourself and others by creating a ticket in the "Tickets" menu above.
 
 ## User Documentation
-- [IOIO Pin Functions](/ytai/ioio/wiki/IOIO-Pin-Functions)
+- [Read This Before Connecting](/ytai/ioio/wiki/Read-This-Before-Connecting) - a really short must-read for the impatient **to avoid damaging the board**.
+- [Power Supply](/ytai/ioio/wiki/Power-Supply)
+- [Pin Functions](/ytai/ioio/wiki/Pin-Functions)
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
