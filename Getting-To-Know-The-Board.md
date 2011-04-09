@@ -1,5 +1,32 @@
-Pin Functions
-============
+# Getting To Know The Board
+
+## Overview
+The IOIO board contains the following components:
+
+1.  **USB connector** (type A) female connector: Used to connect to the Android device.
+2.  **GND pins** (9 pins): Ground connection.
+3.  **VIN pins** (3 pins): Used for power supply to the board. Voltage between 5V-15V should be supplied.
+4.  **5V pins** (3 pins): Normally used as 5V output when the board is powered from VIN. Can be used as 5V input in case VIN is not connected.
+5.  **3.3V pins** (3 pins): 3.3V output.
+6.  **I/O pins** (48 pins, numbered 1-48): General purpose I/O pins. Some have special functions, see below.
+7.  **power LED**: Lights when the IOIO is getting power.
+8.  **stat LED**: Lights briefly during power-up and then becomes under application control.
+9.  **mclr pin**: Not normally used. Its purpose is for programming new bootloader firmware on the IOIO board.
+10. **Charge current trimmer**: Adjusts the amount of charge current supplied on the VBUS line of the USB to the Android device. Turning in the (+) direction increases charge current.
+
+## I/O Pins
+The I/O pins are the essence of the IOIO. They are used to connect to external circuits using different interfaces.
+The common denominator to all pins is that they can all serve as 3.3V digital inputs or 3.3V digital outputs. In addition, many of the pins are capable of other functions as detailed in the table at the bottom of this page.
+
+For convenience, the common pin functions are presented graphically on the bottom of the board, with a legend:
+
+- Pins surrounded by a square can be used as analog inputs (3.3V). For more details, see [Analog I/O][Analog-IO].
+- Pins surrounded by a circle are 5V-tolerant, i.e. can be used as 5V logic inputs or product 5V logic output when used in open-drain mode with the help of a pull-up resistor. For more details, see [Digital I/O][Digital-IO].
+- Pins marked with "P" can be used as peripheral inputs and outputs. Mainly, this includes [PWM][], [UART][], and [SPI][].
+- The pin marked with "Pi" can be used as peripheral input (but not output).
+- Pins marked with DAx and CLx are used for [I2C][].
+
+## Detailed Pin Function Table
 
 This table applies to IOIO V1.1 - V1.5 boards.
 
