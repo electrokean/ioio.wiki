@@ -1,4 +1,4 @@
-![IOIO Logo](/ytai/ioio/wiki/images/ioio-logo.png)
+<img alt="IOIO Logo" src="https://lh5.googleusercontent.com/_LxebaUxx8xw/TZgSIiR61AI/AAAAAAAATk4/6ET2tQQEwkE/s1024/ioio-logo.jpg" width="100%">
 # IOIO Documentation
 Welcome!
 Here you'll find all the documentation needed for using IOIO as well as contributing to its development.
