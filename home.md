@@ -6,8 +6,9 @@ If you find anything missing, you can help yourself and others by creating a tic
 
 ## User Documentation
 - [Read This Before Connecting](/ytai/ioio/wiki/Read-This-Before-Connecting) - a really short must-read for the impatient **to avoid damaging the board**.
+- [IOIO Beginner's Guide](/ytai/ioio/wiki/IOIO-Beginner's-Guide)
+- [Getting To Know The Board](/ytai/ioio/wiki/Getting-To-Know-The Board)
 - [Power Supply](/ytai/ioio/wiki/Power-Supply)
-- [Pin Functions](/ytai/ioio/wiki/Pin-Functions)
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
