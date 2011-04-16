@@ -62,7 +62,12 @@ There's a pre-processor macro called ENABLE_LOGGING which causes the bootloader 
 Flashing the Bootloader
 ---------------------------
 You can skip this step if your IOIO already has a bootloader and you don't care about modifying the bootloader.
-You can use PICKit3 from within MPLAB IDE. Just select it from the "programmer" menu.
+You can use PICKit3 using the standalone programming software (GUI or command line) or from within MPLAB IDE. Just select it from the "programmer" menu.
+
+If you only have a PICKit2, you can hack it to support PIC24FJ128DA106 by backing up the PK2DeviceFile.dat file found on your PICKit2 installation directory and replacing it with [this one](https://docs.google.com/leaf?id=0B4WsgbOl9eLMNjVjOWM2MTktYTMxOS00MTMxLTk5MDItZDUzMzYyYjVmMzE3&hl=en&authkey=CI6K6eII). Note that the rest of the MCUs on this file might have gotten corrupt as result of the hack, so only use this device file for PIC24FJ128DA106 / PIC24FJ256DA206.
+
+If you want to flash the bootloader and the application firmware as one hex file, you can build the application firmware as explained below. You can then merge both hex files into one by simply concatenating them (they are text files) after removing the last line ("EOF") from the first one. This is useful for distributing the entire firmware as one standalone image.
+
 Connect it to IOIO as follows:
 
 ### V0.3/V0.4 boards:
