@@ -68,7 +68,7 @@ If you only have a PICKit2, you can hack it to support PIC24FJ128DA106 by backin
 
 If you want to flash the bootloader and the application firmware as one hex file, you can build the application firmware as explained below. You can then merge both hex files into one by simply concatenating them (they are text files) after removing the last line ("EOF") from the first one. This is useful for distributing the entire firmware as one standalone image.
 
-Connect it to IOIO as follows:
+Connect the PICKit to the IOIO as follows:
 
 ### V0.3/V0.4 boards:
 Not all boards have a silk-screen, so hold the board with the top side (on with the components) facing you with the USB jack on the right.
@@ -90,7 +90,7 @@ Not all boards have a silk-screen, so hold the board with the top side (on with 
 - 5V to IOIO 5V OR 7.5V-12V to IOIO Vin
 - (optional) 3.3V UART-RX to IOIO pin 4 will give some debug output. Set to 1 stop bit, 38400 baud.
 
-###V1.1/V1.2 board:
+###V1.1+ board:
 
 - PICKit3 pin 1> (Vpp) - IOIO mclr pin
 - PICKit3 pin 2   (Vdd) - IOIO 3.3V
