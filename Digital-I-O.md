@@ -1,0 +1,44 @@
+#Digital I/O#
+
+##Background##
+Digital (logic-level) input and output is the most basic building block of digital hardware systems. It is also commonly referred to as GPIO.
+A logic-level signal has two states: LOW and HIGH, respectively 0 and 1 or `false` and `true`.
+The actual representation of these states in terms of voltage and current vary depending on the circuits that generate them, and in turn, influence the circuits that consume them. Understanding the different possible representations (or at least the common ones) is important. The explanation below attempts to give some background to those of you who have not dealt with digital circuitry before. Bear with us - it is simple and fun! The following explanations have been slightly simplified to the level where you can do something practical with this knowledge possibly overlooking some subtleties and corner cases.
+
+Each of the IOIO pins can function as a digital input or a digital output, depending on the client's choice in software, as demonstrated below.
+
+###Digital Output###
+When used as output, in their default operation modes, the IOIO pins represent the logical levels as following:
+
+- A logical LOW will cause the pin to force a voltage of 0V ("ground") on whatever is connected to it.
+- A logical HIGH will cause the pin to force a voltage of 3.3V on whatever is connected to it.
+
+Many digital electronics will accept this representation, correctly reading the LOWs as LOWs and the HIGHs as HIGHs. As an example, an LED connected between a digital output pin (LED anode), through a 220ohm resistor to ground will light when the pin state is high.
+
+For some components an "open-drain" operation is required. In "open drain" mode the pins will represent the logical levels slightly differently:
+
+- A logical LOW will cause the pin to force a voltage of 0V ("ground") on whatever is connected to it, just like in normal mode.
+- A logical HIGH will cause the pin to not force anything on whatever is connected to it, as if it were physically disconnected.
+
+Open-drain can be useful in several situations. The most common is that some electronic components require a 0V / 5V signal rather than 0V / 3.3V. The way to achieve that is very simple. First, for this purpose you need to *select a 5V tolerant pin*. If you attempt to implement this method on a non-5V tolerant pin, you risk permanently damaging your pin or the entire board. 5V-tolerant pins are designated on the bottom of the board with circles around the pin. You can also consult the table [at the bottom of this page](Getting-To-Know-The-Board).
+
+The following circuit, comprised of only a single resistor ("pull up resistor"), will cause the voltage to toggle between 0V / 5V when used as open-drain.
+
+![5V Open Drain](https://lh3.googleusercontent.com/_LxebaUxx8xw/Tbr5SOrok8I/AAAAAAAATog/H4rcHOcqDyE/open-drain.png)
+
+Another, less common situation for using open-drain, is when connecting several components' output pins to a single point, called a "bus". Since we never want any two pins to try to force different voltage levels on a single net, does damaging each other, we use them all in open-drain mode, and use a single pull-up resistor to either 3.3V or 5V. When any one (or more) of the pins on the bus "pulls low" by forcing 0V, the bus voltage will be 0V and all pins listening on that bus can detect it. When all of the pins are HIGH, i.e. virtually disconnected, the bus voltage gets "pulled up" by the resistor to whatever voltage it is connected to.
+
+###Digital Input###
+When used as inputs, the IOIO pins never force any voltage on whatever is connected to them, but rather sense the voltage level and report their state accordingly.
+
+- When 0V is detected, the pin reads LOW.
+- When 3.3V is detected, the pin read HIGH. 5V-tolerant pins, will tolerate up to 5V, and also treat it as HIGH.
+- When nothing forces a voltage on the pin, the pins can be told to either:
+  - Not influence the pin in any way. The read value will be rather chaotic and can't be relied on. This is called "floating" mode, and it is the default mode for input pins.
+  - "Gently" pull the pin to 3.3V, so that the value will be read HIGH unless someone forces 0V on it. This is called "pull-up" mode.
+  - "Gently" pull the pin to 0V so that the value will be read LOW unless someone forces 3.3V (or 5V in designated pins) on it. This is called "pull-down" mode.
+
+Pull up and pull down are useful for a whole bunch of stuff. A very frequent use-case is for connecting a switch. Connect the switch as in the circuit below. No additional components needed! Use the pin in pull-up mode. When the switch is open, the pin is disconnected, and the pull-up mode will cause the pin to sense HIGH. When the switch is closed, it will force 0V on the pin, and it will read LOW. Likewise, one could work in pull-down mode and connect the switch between the pin and 3.3V.
+
+![Pull Up](https://lh6.googleusercontent.com/_LxebaUxx8xw/Tbr5VPKfLQI/AAAAAAAATok/SpqlGHyKyIE/pull-up.png)
+
