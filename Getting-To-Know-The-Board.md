@@ -28,6 +28,8 @@ For convenience, the common pin functions are presented graphically on the botto
 - The pin marked with "Pi" can be used as peripheral input (but not output).
 - Pins marked with DAx and CLx are used for [I2C][].
 
+**Note**: Due to an error in the silk screen (text and graphics printed on the board) design of V1.5 (the first batch of commercial boards), the letter "P" has been omitted from the peripheral pins 34-40 and 45-48. Those 11 pins *can*, however be used as peripheral inputs or outputs.
+
 ## Detailed Pin Function Table
 
 This table applies to IOIO V1.1 - V1.5 boards.
