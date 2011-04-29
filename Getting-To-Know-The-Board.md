@@ -2,7 +2,6 @@
 
 ## Overview
 The IOIO board contains the following components:
-
 1.  **USB connector** (type A) female connector: Used to connect to the Android device.
 2.  **GND pins** (9 pins): Ground connection.
 3.  **VIN pins** (3 pins): Used for power supply to the board. Voltage between 5V-15V should be supplied.
@@ -12,7 +11,9 @@ The IOIO board contains the following components:
 7.  **power LED**: Lights when the IOIO is getting power.
 8.  **stat LED**: Lights briefly during power-up and then becomes under application control.
 9.  **mclr pin**: Not normally used. Its purpose is for programming new bootloader firmware on the IOIO board.
-10. **Charge current trimmer**: Adjusts the amount of charge current supplied on the VBUS line of the USB to the Android device. Turning in the (+) direction increases charge current.
+10. **Charge current trimmer (CHG)**: Adjusts the amount of charge current supplied on the VBUS line of the USB to the Android device. Turning in the (+) direction increases charge current.
+
+![IOIO Board](https://picasaweb.google.com/lh/photo/4T6d7s2by26_YS9uDZJCYkzS_guridM4OYdvjreBPUk?feat=directlink)
 
 ## I/O Pins
 The I/O pins are the essence of the IOIO. They are used to connect to external circuits using different interfaces.
