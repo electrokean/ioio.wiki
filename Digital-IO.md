@@ -1,7 +1,7 @@
 #Digital I/O#
 
 ##Background##
-Digital (logic-level) input and output is the most basic building block of digital hardware systems. It is also commonly referred to as GPIO.
+Digital (logic-level) input and output is the most basic building blocks of digital hardware systems. It is also commonly referred to as GPIO.
 A logic-level signal has two states: LOW and HIGH, respectively 0 and 1 or `false` and `true`.
 The actual representation of these states in terms of voltage and current vary depending on the circuits that generate them, and in turn, influence the circuits that consume them. Understanding the different possible representations (or at least the common ones) is important. The explanation below attempts to give some background to those of you who have not dealt with digital circuitry before. Bear with us - it is simple and fun! The following explanations have been slightly simplified to the level where you can do something practical with this knowledge possibly overlooking some subtleties and corner cases.
 
