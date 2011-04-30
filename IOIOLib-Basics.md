@@ -80,6 +80,7 @@ Very often IOIO-based applications will have the following traits:
 While this behavior surely doesn't cover every possible application, it does cover quite a few of them. So in order to save the boiler-plate code for achieving just that, a utility class has been created, called `AbstractIOIOActivity`, under the `ioio.util` package. This is simply an abstract class, extending `Activity` which does exactly what's written above.
 
 It leaves you, the application author, to extend it and provide the following:
+
 - Create a (possibly inner-) class extending `AbstractIOIOActivity.IOIOThread`.
 - Implement the `setup()` method, which gets called once the IOIO connection is established. It should use the `ioio_` field as its `IOIO` interface.
 - Implement the `loop()` method, which gets called repetitively as long as IOIO is connected. It should use the `ioio_` field as its `IOIO` interface.
