@@ -8,18 +8,17 @@ IOIO has 16 pins, commonly known as "Analog Inputs", which are capable of measur
 The analog pins are marked on the back-side of the board by squares surrounding the pins.
 
 ##Usage##
-Using the IOIO pins as analog inputs is done via the AnalogInput interface. An instance of this interface corresponds to a physical pin on the board, configured to work in analog input mode. AnalogInput instances are obtained by calling:
+Using the IOIO pins as analog inputs is done via the `AnalogInput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in analog input mode. `AnalogInput` instances are obtained by calling:
     AnalogInput in = ioio.openAnalogInput(pinNum);
-This opens pin number pinNum for analog input.
+This opens pin number `pinNum` for analog input.
 
-Once an instance of AnalogInput is obtained, the pin value can be read by:
+Once an instance of `AnalogInput` is obtained, the pin value can be read by:
     float value = in.read();
 returning a value between 0 and 1, covering the entire range of permitted voltage. This method might block for a few milliseconds if called immediately after the pin is open. If an absolute measurement in Volts is more appropriate, use:
     float volts = in.getVoltage();
 
 When you are done using the pin, call:
-
-out.close();
+    out.close();
 in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode. The pin becomes useless after this call - it is illegal to do anything with it.
 
 A note on bandwidth / sample rate: currently analog input pins are sampled 1000 times a second (1KHz). For some applications (such as audio signal measurements) this is unacceptable. This sample rate is not a physical limitation of the IOIO (in fact, the physical limitation is 500KHz for all open channels combined) and may be increased in the future.
