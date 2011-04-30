@@ -51,9 +51,8 @@ You can do this, for example, when your application gets paused, or from a `Time
 The call is asynchronous. The disconnect process is normally very fast, but if you want to make sure all resources have been freed, you can use:
     ioio.waitForDisconnect();
 This call will block until the disconnect process completes. You can also use this call to implement a listener that does something upon disconnect.
-From the moment a disconnection occurs, whether due to the client's explicit call to `disconnect()` or due to a physical disconnection, the instance, as well as any other instances obtained from it, will throw a `ConnectionLostException` upon every call.
 
-*A `IOIO` instance is one-time use*. This means that once a connection is lost, the instance is as good as dead. It cannot be recycled. Create a new instance if you want to re-establish connection, and preferably attempt to do some after calling `ioio.waitForDisconnect` on the old instance, to make sure you are waiting for all resources (such as the underlying network socket used for communication) to be freed.
+From the moment a disconnection occurs, whether due to the client's explicit call to `disconnect()` or due to a physical disconnection, the instance, as well as any other instances obtained from it, will throw a `ConnectionLostException` upon every call. *A `IOIO` instance is one-time use*. This means that once a connection is lost, the instance is as good as dead. It cannot be recycled. Create a new instance if you want to re-establish connection, and preferably attempt to do some after calling `ioio.waitForDisconnect` on the old instance, to make sure you are waiting for all resources (such as the underlying network socket used for communication) to be freed.
 
 ### Resets
 There are two kinds of resets, soft and hard.
