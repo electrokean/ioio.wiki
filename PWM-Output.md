@@ -31,5 +31,5 @@ where `pw` is the pulse width in microseconds. That is, a servo would take here 
 
 When you are done using the pin, call:
     out.close();
-in order to return the pin to a "floating" state, free the PWM module and possibly be able to re-open it in the same or in a different mode. The `PwmOutput` instance becomes useless after this call - it is illegal to do anything with it.
+in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode, as well as free the PWM module. The `PwmOutput` instance becomes useless after this call - it is illegal to do anything with it.
 
