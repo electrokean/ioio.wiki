@@ -81,7 +81,7 @@ returning `false` for LOW and `true` for HIGH. This method might block for a few
 
 Another interesting usage of `DigitalInput` is for blocking until a certain value is obtained. Other than periodically polling for the value, and possibly missing narrow pulses, it is preferred to use:
     in.waitForValue(true);
-In order to wait for the value to become HIGH. Likewise with `false` for LOW.
+in order to wait for the value to become HIGH. Likewise with `false` for LOW.
 This is very useful, for example, for waiting until a button is pressed by the user.
 
 When you are done using the pin, call:
