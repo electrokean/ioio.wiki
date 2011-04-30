@@ -1,6 +1,7 @@
 #IOIO Beginner's Guide
 This guide will walk you step-by-step on developing your first IOIO application!
-This guide is complete! In the meantime, check out [this tutorial from SparkFun](http://www.sparkfun.com/tutorials/280)
+
+**This guide is incomplete! In the meantime, check out [this tutorial from SparkFun](http://www.sparkfun.com/tutorials/280)**
 
 ---
 
