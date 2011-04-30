@@ -27,8 +27,8 @@ If you are powering the IOIO from an external, stable 5V source, it is recommend
 3.3V is being used for powering the IOIO's MCU. It draws about 30mA-40mA under normal operation, leaving a little over 700mA for any external 3.3V peripherals. It is available on any of the pins marked "3.3V". It is very useful for connecting to potentiometers, as the IOIO's analog inputs are 0-3.3V. Never *feed* this line 3.3V. It is to be used as output only.
 
 ## Power Stability Problems
-As mentioned above, some Android devices are very sensitive to the voltage they get on the USB VBUS line. Should this voltage drop momentarily below a certain threshold, the USB connection will drop, resulting in a IOIO disconnect and reset.
-There are two very common cause for such drops to occur, which are worth knowing:
+As mentioned above, some Android devices are very sensitive to the voltage they get on the USB VBUS line. Should this voltage drop momentarily below a certain threshold, the USB connection will drop, resulting in a IOIO disconnect.
+There are two very common causes for such drops to occur, which are worth knowing:
 
 ### Over-aggressive charge current limiting
 This is the simpler of the two. When charge limiting is over-aggressive, slight changes in the Android devices current draw (e.g. as result of battery discharging over time) will drop the VBUS voltage below threshold. The solution is to increase charge current slightly.
