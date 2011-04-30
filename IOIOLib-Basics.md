@@ -45,7 +45,7 @@ Once the IOIO is connected, you can start using it (well, that's what you bought
 - [TWI](TWI)
 
 ### Disconnecting
-In order to disconnect from the board (automatically resetting its state), or abort an on-going `waitForConnect()`, simple call:
+In order to disconnect from the board (automatically resetting its state), or abort an on-going `waitForConnect()`, simply call:
     ioio.disconnect();
 You can do this, for example, when your application gets paused, or from a `TimerTask`, if you want to timeout on a connection attempt.
 The call is asynchronous. The disconnect process is normally very fast, but if you want to make sure all resources have been freed, you can use:
@@ -82,8 +82,8 @@ While this behavior surely doesn't cover every possible application, it does cov
 
 It leaves you, the application author, to extend it and provide the following:
 - Create a (possibly inner-) class extending `AbstractIOIOActivity.IOIOThread`.
-- Implement the `setup()` method, which gets called once the IOIO connection is established.
-- Implement the `loop()` method, which gets called repetitively as long as IOIO is connected.
+- Implement the `setup()` method, which gets called once the IOIO connection is established. It should use the `ioio_` field as its `IOIO` interface.
+- Implement the `loop()` method, which gets called repetitively as long as IOIO is connected. It should use the `ioio_` field as its `IOIO` interface.
 - Let any `ConnectionLostException` get thrown from either of these methods - it will be caught and properly handled automatically.
 - Finally, implement the `createIOIOThread()` method, which simply returns a new instance of your thread class.
 
