@@ -69,7 +69,7 @@ in order to return the pin to a "floating" state and possibly be able to re-open
 The pin becomes useless after this call - it is illegal to do anything with it.
 
 ###Digital Input###
-Using the IOIO pins as digital outputs is done via the `DigitalInput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in digital input mode. `DigitalInput` instances are obtained by calling one of the overloads of `IOIO.openDigitalInput()`. The simplest form is:
+Using the IOIO pins as digital inputs is done via the `DigitalInput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in digital input mode. `DigitalInput` instances are obtained by calling one of the overloads of `IOIO.openDigitalInput()`. The simplest form is:
     DigitalInput in = ioio.openDigitalInput(pinNum);
 This opens pin number `pinNum` for digital input in floating mode. It is required that at the time of call, this pin is not being used for anything else. In order to open a pin for digital input in pull-up or pull-down mode (see discussion above), the following form can be used:
     DigitalInput in = ioio.openDigitalInput(pinNum, DigitalInput.Spec.Mode.PULL_UP);
