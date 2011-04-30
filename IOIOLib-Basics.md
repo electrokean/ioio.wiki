@@ -62,7 +62,7 @@ A soft reset means "return everything to its initial state". This includes closi
 A soft reset is performed by calling:
     ioio.softReset();
 
-A hard reset is exactly like physically powering off the IOIO board and powering it back on. As a result, the connection with the IOIO will drop and the `IOIO` instance will become disconnected and unusable. The board will perform a full reboot, including going through the bootloader sequence, i.e. an attempt to update the board's firmware will be made. Hard reset is mostly useful for this very purpose - if your application wants to initiate a firmware upgrade. In the future, applications (or IOIOLib) will be able to request and install of ad-hoc firmware on the board. A hard-reset will then enable the board to pick up the new firmware and start executing it.
+A hard reset is exactly like physically powering off the IOIO board and powering it back on. As a result, the connection with the IOIO will drop and the `IOIO` instance will become disconnected and unusable. The board will perform a full reboot, including going through the bootloader sequence, i.e. an attempt to update the board's firmware will be made. Hard reset is mostly useful for this very purpose - your application wants to initiate a firmware upgrade. In the future, applications (or IOIOLib) will be able to request an install of ad-hoc firmware on the board. A hard reset will then enable the board to pick up the new firmware and start executing it.
 
 A soft reset is performed by calling:
     ioio.hardReset();
