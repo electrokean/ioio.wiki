@@ -79,12 +79,13 @@ Very often IOIO-based applications will have the following traits:
 
 While this behavior surely doesn't cover every possible application, it does cover quite a few of them. So in order to save the boiler-plate code for achieving just that, a utility class has been created, called `AbstractIOIOActivity`, under the `ioio.util` package. This is simply an abstract class, extending `Activity` which does exactly what's written above.
 
-It leaves you, the application author, to extend it and provide the following:
+It leaves you, the application author, to:
 
-- Create a (possibly inner-) class extending `AbstractIOIOActivity.IOIOThread`.
-- Implement the `setup()` method, which gets called once the IOIO connection is established. It should use the `ioio_` field as its `IOIO` interface.
-- Implement the `loop()` method, which gets called repetitively as long as IOIO is connected. It should use the `ioio_` field as its `IOIO` interface.
+- Create your `Activity` class by extending  `AbstractIOIOActivity`.
+- Create a (possibly inner-) `IOIOThread` class extending `AbstractIOIOActivity.IOIOThread`.
+- In your thread class, implement the `setup()` method, which gets called once the IOIO connection is established. It should use the `ioio_` field as its `IOIO` instance.
+- In addition, implement the `loop()` method, which gets called repetitively as long as IOIO is connected. It should use the `ioio_` field as its `IOIO` instance.
 - Let any `ConnectionLostException` get thrown from either of these methods - it will be caught and properly handled automatically.
-- Finally, implement the `createIOIOThread()` method, which simply returns a new instance of your thread class.
+- Finally, implement the `createIOIOThread()` method in your main class, which simply returns a new instance of your thread class.
 
-The HelloIOIO example provided is a good example of using `AbstractIOIOActivity`.
+The HelloIOIO example, provided along with IOIOLib, is a good example of using `AbstractIOIOActivity`.
