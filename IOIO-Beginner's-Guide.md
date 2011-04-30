@@ -1,5 +1,8 @@
 #IOIO Beginner's Guide
 This guide will walk you step-by-step on developing your first IOIO application!
+This guide is complete! In the meantime, check out [this tutorial from SparkFun](http://www.sparkfun.com/tutorials/280)
+
+---
 
 ##Installing the Android development environment
 This part is not specific to IOIO.
