@@ -30,11 +30,11 @@ If you are powering the IOIO from an external, stable 5V source, it is recommend
 As mentioned above, some Android devices are very sensitive to the voltage they get on the USB VBUS line. Should this voltage drop momentarily below a certain threshold, the USB connection will drop, resulting in a IOIO disconnect.
 There are two very common causes for such drops to occur, which are worth knowing:
 
-### Over-aggressive charge current limiting
-This is the simpler of the two. When charge limiting is over-aggressive, slight changes in the Android devices current draw (e.g. as result of battery discharging over time) will drop the VBUS voltage below threshold. The solution is to increase charge current slightly.
+### Over-Aggressive Charge Current Limiting
+This is the simpler of the two. When charge limiting is over-aggressive, slight changes in the Android device's current draw (e.g. as result of battery discharging over time) will drop the VBUS voltage below threshold. The solution is to increase charge current slightly.
 
 ### 5V Line Drops
 The on-board 5V (switching) regulator will maintain a stable 5V on the 5V line, as long as it is getting 5V or more on the VIN line, and that the current drawn from it is below 1.5A.
-However, very commonly, batteries (such as 9V) and cheap household AC/DC converters drop their voltage drastically when drawn a significant current. Very often, when powering motors from the 5V line, sudden current spikes (very typical to servos) cause the supply voltage to drop below 5V.
+However, very commonly, batteries (such as 9V) and cheap household AC/DC converters drop their voltage drastically when drawn a significant amount of current. Very often, when powering motors from the 5V line, sudden current spikes (very typical to servos) cause the supply voltage to drop below 5V.
 Possible solutions are either to use more stable power sources (good AC/DC converter, LiPo batteries, etc.), or to separate the IOIO power supply from the motor power supply - that way the voltage drops occur but do not affect the 5V line on the IOIO.
 Another good tip - if using a good, reliable 5V source, it is recommended to bypass the switching regulator and connect directly to the 5V line. That way you are avoiding some energy waste as well as able to exceed the 1.5A limit of the on-board regulator.
