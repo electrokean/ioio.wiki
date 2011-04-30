@@ -12,7 +12,7 @@ Setting Up Your Environment
 You'll need:
 
 - A IOIO (dah!)
-- A programmer that can program PIC24FJxxxDAxxx. The cheapest one is probably a PICKit3 clone, like [this one] (http://www.sureelectronics.net/goods.php?id=1128). You'll only need the programmer for flashing the bootloader or for line-by-line debugging. If you have a IOIO with the proper bootloader already installed, you can develop firmware and run it on the device without a programmer.
+- A programmer that can program PIC24FJxxxDAxxx. The cheapest one is probably a PICKit3 clone, like [this one](http://www.sureelectronics.net/goods.php?id=1128). You'll only need the programmer for flashing the bootloader or for line-by-line debugging. If you have a IOIO with the proper bootloader already installed, you can develop firmware and run it on the device without a programmer.
 - An Android device. You'll need Android 2.* if you want to be able to use the Android device as a programmer.
 
 ###Software
