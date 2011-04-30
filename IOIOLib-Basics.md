@@ -74,7 +74,7 @@ Very often IOIO-based applications will have the following traits:
 - A single thread is dedicated to creating the `IOIO` instance, establishing connection and then controlling the IOIO. This is possibly done while communicating with other threads, such as the UI thread.
 - This thread will be created in `onResume()` and aborted in `onPause()` of an `Activity`.
 - Aborting the thread involves disconnecting from the IOIO or otherwise cancelling an on-going attempt to connect.
-- In this thread, there will be some operations done once right after a connection is established. Typically these will include creating sub-instances of the `IOIO` object, by calling some of the `openXYZ()` methods.
+- In this thread, there will be some operations done once, right after a connection is established. Typically, these will include creating sub-instances of the `IOIO` object, by calling some of the `openXYZ()` methods.
 - Then, there will be on-going tasks done repetitively.
 
 While this behavior surely doesn't cover every possible application, it does cover quite a few of them. So in order to save the boiler-plate code for achieving just that, a utility class has been created, called `AbstractIOIOActivity`, under the `ioio.util` package. This is simply an abstract class, extending `Activity` which does exactly what's written above.
