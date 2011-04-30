@@ -26,7 +26,7 @@ The following circuit, comprised of only a single resistor ("pull up resistor"),
 
 ![5V Open Drain](https://lh3.googleusercontent.com/_LxebaUxx8xw/Tbr5SOrok8I/AAAAAAAATog/H4rcHOcqDyE/open-drain.png)
 
-Another, less common situation for using open-drain, is when connecting several components' output pins to a single point, called a "bus". Since we never want any two pins to try to force different voltage levels on a single net, does damaging each other, we use them all in open-drain mode, and use a single pull-up resistor to either 3.3V or 5V. When any one (or more) of the pins on the bus "pulls low" by forcing 0V, the bus voltage will be 0V and all pins listening on that bus can detect it. When all of the pins are HIGH, i.e. virtually disconnected, the bus voltage gets "pulled up" by the resistor to whatever voltage it is connected to.
+Another, less common situation for using open-drain, is when connecting several components' output pins to a single point, called a "bus". Since we never want any two pins to try to force different voltage levels on a single net, thus damaging each other, we use them all in open-drain mode, and use a single pull-up resistor to either 3.3V or 5V. When any one (or more) of the pins on the bus "pulls low" by forcing 0V, the bus voltage will be 0V and all pins listening on that bus can detect it. When all of the pins are HIGH, i.e. virtually disconnected, the bus voltage gets "pulled up" by the resistor to whatever voltage it is connected to.
 
 ###Digital Input###
 When used as inputs, the IOIO pins never force any voltage on whatever is connected to them, but rather sense the voltage level and report their state accordingly.
