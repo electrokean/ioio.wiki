@@ -1,6 +1,6 @@
-#IOIOLib Basics#
+# IOIOLib Basics
 
-##Overview##
+## Overview
 
 IOIOLib is an Android library, which enables your Android application to control the IOIO board. It exposes a set of Java interfaces, covering the various features of the board. When you build your application, IOIOLib gets packaged into your target `.apk` file, so your application is stand-alone and does not require any further installation on the Android device that runs it. The entire code is pure Java, depending solely on the standard Android 1.5 (or later) framework.
 
@@ -10,7 +10,7 @@ The library is organized in several Java packages. The `ioio.api` package contai
 
 If you are not familiar with Android application development and/or have not yet setup your development environment, the [IOIO Beginner's Guide page][/ytai/ioio/wiki/IOIO-Beginner's-Guide] will provide some useful information.
 
-##Obtaining and Using IOIOLib##
+## Obtaining and Using IOIOLib
 IOIOLib can be downloaded from this link, along with some other resources.
 <http://codaset.com/ytai/ioio/source/master/raw/release/IOIO-V10.zip>
 You probably care only about the stuff that is under `software/IOIOLib`.
@@ -22,10 +22,10 @@ We're only going to cover usage with Eclipse here, with the assumption that user
 - Make sure your application declares using the `android.permission.INTERNET` permission. This can set by opening the `AndroidManifest.xml` file found at your project's root, going to the Permissions tab > Add... > Uses Permission > Select `android.permission.INTERNET`under "Name".
 - Make sure you enabled USB debugging on your Android device, by going to Settings > Applications > Development > Enable USB Debugging.
 
-##The `IOIO` Interface##
+## The `IOIO` Interface
 The `IOIO` interface is the heart of the IOIOLib. An instance of this interface represents a physical IOIO board, and through its methods you can control its various functions, such as reading or writing values to individual physical pins.
 
-###Creating a `IOIO` Instance and Establishing a Connection###
+### Creating a `IOIO` Instance and Establishing a Connection
 In order to create an instance of `IOIO`, you should use the `IOIOFactory.create()` method.
 Simply call:
     IOIO ioio = IOIOFactory.create();
@@ -42,7 +42,7 @@ Once the IOIO is connected, you can start using it (well, that's what you bought
 - [SPI](SPI)
 - [TWI](TWI)
 
-###Disconnecting###
+### Disconnecting
 In order to disconnect from the board (automatically resetting its state), or abort an on-going `waitForConnect()`, simple call:
     ioio.disconnect();
 You can do this, for example, when your application gets paused, or from a `TimerTask`, if you want to timeout on a connection attempt.
@@ -53,7 +53,7 @@ From the moment a disconnection occurs, whether due to the client's explicit cal
 
 *A `IOIO` instance is one-time use*. This means that once a connection is lost, the instance is as good as dead. It cannot be recycled. Create a new instance if you want to re-establish connection, and preferably attempt to do some after calling `ioio.waitForDisconnect` on the old instance, to make sure you are waiting for all resources (such as the underlying network socket used for communication) to be freed.
 
-###Resets###
+### Resets
 There are two kinds of resets, soft and hard.
 
 A soft reset means "returns everything to its initial state". This includes closing all interfaces obtained from this `IOIO` instance, and in turn freeing all resources. All pins (save the stat LED) will become floating inputs. All modules will be powered off. All this is done without dropping the connection with the IOIO, thus it is very quick. It is generally not a good practice to replace proper closing of sub-instances with a soft reset. However, under some circumstances, such as tests, this might make sense.
@@ -67,7 +67,7 @@ A soft reset is performed by calling:
     ioio.hardReset();
 
 
-##Using the `AbstractIOIOActivity` Utility##
+## Using the `AbstractIOIOActivity` Utility
 Very often IOIO-based applications will have the following traits:
 
 - A single thread is dedicated to creating the `IOIO` instance, establishing connection and then controlling the IOIO. This is possibly done while communicating with other threads, such as the UI thread.
