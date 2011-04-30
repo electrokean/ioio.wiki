@@ -2,7 +2,7 @@
 
 ##Overview##
 
-IOIOLib is an Android library, which enables your Android application to control the IOIO board. It exposes a set of Java interfaces, covering the various features of the board. When you build your application, IOIOLib gets packages into your target `.apk` file, so your application is stand-alone and does not require any further installation on the Android device that runs it. The entire code is pure Java, depending solely on the standard Android 1.5 (or later) framework.
+IOIOLib is an Android library, which enables your Android application to control the IOIO board. It exposes a set of Java interfaces, covering the various features of the board. When you build your application, IOIOLib gets packaged into your target `.apk` file, so your application is stand-alone and does not require any further installation on the Android device that runs it. The entire code is pure Java, depending solely on the standard Android 1.5 (or later) framework.
 
 IOIOLib is all documented in standard Javadoc format, and this documentation is intended to be comprehensive and be used as the reference while coding. In this User Guide, we try to cover usage of the library from a common use-cases approach rather than be 100% formal.
 
