@@ -5,8 +5,9 @@ Here you'll find all the documentation needed for using IOIO as well as contribu
 If you find anything missing, you can help yourself and others by creating a ticket in the "Tickets" menu above.
 
 ## User Documentation
-- [Read This Before Connecting](/ytai/ioio/wiki/Read-This-Before-Connecting) - a really short must-read for the impatient **to avoid damaging the board**.
-- [IOIO Beginner's Guide](/ytai/ioio/wiki/IOIO-Beginner's-Guide) - a "getting started" step-by-step tutorial for building your first IOIO application.
+- Starters
+  - [Read This Before Connecting](/ytai/ioio/wiki/Read-This-Before-Connecting) - a really short must-read for the impatient **to avoid damaging the board**.
+  - [IOIO Beginner's Guide](/ytai/ioio/wiki/IOIO-Beginner's-Guide) - a "getting started" step-by-step tutorial for building your first IOIO application.
 - Hardware
   - [Getting To Know The Board](/ytai/ioio/wiki/Getting-To-Know-The Board) - information about the board and the I/O pins.
   - [Power Supply](/ytai/ioio/wiki/Power-Supply) - how to power the board, power considerations.
