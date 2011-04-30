@@ -1,9 +1,9 @@
-#PWM Output#
+# PWM Output
 
-##Background##
+## Background
 This discussion assumes you understand the principles of digital output. If not, read about them [here](Digital-IO).
 
-A Pulse Width Modulation (PWM) signal is a kind of a digital output, which has a certain structure in its temporal behavior. Specifically, the signal has a fixed period. Every time a period starts, the signal moved from LOW to HIGH. Then it stays HIGH for a certain duration, called the *pulse width*, after which it becomes LOW again for the rest of the period. The pulse width may change over time, but the period stays the same.
+A Pulse Width Modulation (PWM) signal is a kind of a digital output, which has a certain structure in its temporal behavior. Specifically, the signal has a fixed period. Every time a period starts, the signal moves from LOW to HIGH. Then it stays HIGH for a certain duration, called the *pulse width*, after which it becomes LOW again for the rest of the period. The pulse width may change over time, but the period stays the same.
 The figure below presents a typical waveform of a PWM signal.
 ![PWM Signal](https://lh4.googleusercontent.com/_LxebaUxx8xw/TbtBZTED5bI/AAAAAAAATo4/FJrwnSQd3Gg/pwm.png)
 
@@ -15,7 +15,7 @@ The second use of PWM signals is as means to encode information. The device *con
 
 The IOIO supports generation of up to 9 simultaneous PWM signals. Not every pin can serve as PWM output, but rather only the pins that can function as "peripheral" outputs. You can find out which these are according to the "P" symbol at the bottom of the board or by checking out the table at the bottom of [this page](Getting-To-Know-The-Board). Note that on the first revision of boards the letter "P" has unfortunately been emitted from some of the pins that support peripheral output. These are pins 34-40 and 45-48. The on-board 'stat' LED can also be used with PWM. Just note that it is connected in such a way that LOW turns it on and HIGH turns it of, so driving it with a 75% duty cycle PWM will actually turn it on at 25% intensity.
 
-##Usage##
+## Usage
 Using the IOIO pins as PWM outputs is done via the `PwmOutput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in PWM output mode as well as to one PWM module out of the 9 available ones. `PwmOutput` instances are obtained by calling one of the overloads of `IOIO.openPwmOutput()`. The simplest form is:
     PwmOutput pwm = ioio.openPwmOutput(pinNum, freq);
 This opens pin number pinNum for PWM output, in the normal (i.e. not open-drain) mode, running at a frequency of `freq` Hz. It is required that at the time of call, this pin is not being used for anything else, and that there is at least one free PWM module. In order to open a pin for PWM output in open-drain mode (e.g. for generating a 5V PWM signal, as discussed [here](Digital-IO)), the following form can be used:
