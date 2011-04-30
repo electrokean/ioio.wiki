@@ -16,8 +16,10 @@ The simplest way to adjust this for a specific device is by starting from full c
 
 ## In-Depth Description of Power Features
 The IOIO has two on-board voltage regulators:
+
 - A switching regulator that can take 5V-15V input and outputs up to 1.5A of stable 5V.
-- A linear regulator that feeds of the 5V line and outputs up to 800mA of stable 3.3V.
+- A linear regulator that feeds off the 5V line and outputs up to 800mA of stable 3.3V.
+
 If you are powering the IOIO for an external, stable 5V source, it is recommended to **bypass the switching regulator** completely. This is done by connecting the external source directly the the 5V / GND lines.
 
 5V is being used for charging the Android device as well as powering any 5V peripherals you might have, such as servo motors. It is available on any of the three pins marked "5V". Android devices can draw up to 500mA of current when charging, leaving about 1A for external devices. The switching regulator is very efficient. It should run fairly cool and thus does not waste a lot of energy. When powering it from a high-voltage source, the current drawn from this source will decrease accordingly.
