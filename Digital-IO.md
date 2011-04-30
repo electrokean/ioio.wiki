@@ -20,7 +20,7 @@ For some components an "open-drain" operation is required. In "open drain" mode 
 - A logical LOW will cause the pin to force a voltage of 0V ("ground") on whatever is connected to it, just like in normal mode.
 - A logical HIGH will cause the pin to not force anything on whatever is connected to it, as if it were physically disconnected.
 
-Open-drain can be useful in several situations. The most common is that some electronic components require a 0V / 5V signal rather than 0V / 3.3V. The way to achieve that is very simple. First, for this purpose you need to *select a 5V tolerant pin*. If you attempt to implement this method on a non-5V-tolerant pin, you risk permanently damaging your pin or the entire board. 5V-tolerant pins are designated on the bottom of the board with circles around the pin. You can also consult the table [at the bottom of this page](Getting-To-Know-The-Board).
+Open-drain can be useful in several situations. The most common is that some electronic components require a 0V / 5V signal rather than 0V / 3.3V. The way to achieve that is very simple. First, for this purpose you need to **select a 5V tolerant pin**. If you attempt to implement this method on a non-5V-tolerant pin, you risk permanently damaging your pin or the entire board. 5V-tolerant pins are designated on the bottom of the board with circles around the pin. You can also consult the table [at the bottom of this page](Getting-To-Know-The-Board).
 
 The following circuit, comprised of only a single resistor ("pull up resistor"), will cause the voltage to toggle between 0V / 5V when used as open-drain.
 
