@@ -27,7 +27,7 @@ where `dc` is a floating point number between 0 and 1. This is normally the conv
 
 Alternately, you can control the pulse width directly (e.g. for controlling a servo):
     pwm.setPulseWidth(pw);
-where 'pw` is the pulse width in microseconds. That is, a servo would take here a number between 1000-2000, which is 1ms-2ms in order to utilize its full range.
+where `pw` is the pulse width in microseconds. That is, a servo would take here a number between 1000-2000, which is 1ms-2ms in order to utilize its full range.
 
 When you are done using the pin, call:
     out.close();
