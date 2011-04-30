@@ -8,7 +8,7 @@ IOIOLib is all documented in standard Javadoc format, and this documentation is 
 
 The library is organized in several Java packages. The `ioio.api` package contains all the public API for controlling the IOIO. This is the package your application will be using. Within it, the `ioio.api.exception` package contains some exceptions thrown by the IOIO API. The `ioio.impl` package contains the implementation of these interfaces and is not intended to be used directly. The `ioio.util` package contains useful utilities that may make your life a little easier when writing IOIO applications, but do not provide core functionality. At the time of writing this, this package only contains a single class, serving as a base class for your IOIO-based application, which automatically handles proper connection / disconnection to the IOIO board in response for application events.
 
-If you are not familiar with Android application development and/or have not yet setup your development environment, the [IOIO Beginner's Guide page][/ytai/ioio/wiki/IOIO-Beginner's-Guide] will provide some useful information.
+If you are not familiar with Android application development and/or have not yet setup your development environment, the [IOIO Beginner's Guide page](IOIO-Beginner's-Guide) may provide useful information.
 
 ## Obtaining and Using IOIOLib
 IOIOLib can be downloaded from this link, along with some other resources.
