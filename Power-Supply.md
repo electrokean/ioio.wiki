@@ -24,7 +24,7 @@ If you are powering the IOIO from an external, stable 5V source, it is recommend
 
 5V is being used for charging the Android device as well as powering any 5V peripherals you might have, such as servo motors. It is available on any of the three pins marked "5V". Android devices can draw up to 500mA of current when charging, leaving about 1A for external devices. The switching regulator is very efficient. It should run fairly cool and thus does not waste a lot of energy. When powering it from a high-voltage source, the current drawn from this source will decrease accordingly.
 
-3.3V is being used for powering the IOIO's MCU. It draws about 30mA-40mA under normal operation, leave a little above 700mA for any external 3.3V peripherals. It is available on any of the pins marked "3.3V". It is very useful for connecting to potentiometers, as the IOIO's analog inputs are 0-3.3V. Never *feed* this line 3.3V. It is to be used as output only.
+3.3V is being used for powering the IOIO's MCU. It draws about 30mA-40mA under normal operation, leaving a little over 700mA for any external 3.3V peripherals. It is available on any of the pins marked "3.3V". It is very useful for connecting to potentiometers, as the IOIO's analog inputs are 0-3.3V. Never *feed* this line 3.3V. It is to be used as output only.
 
 ## Power Stability Problems
 As mentioned above, some Android devices are very sensitive to the voltage they get on the USB VBUS line. Should this voltage drop momentarily below a certain threshold, the USB connection will drop, resulting in a IOIO disconnect and reset.
