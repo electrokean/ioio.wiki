@@ -61,7 +61,7 @@ where `startValue` will determine the initial value (LOW or HIGH) of the pin as 
 Once an instance of `DigitalOutput` is obtained, the pin can be set to LOW by calling:
     out.write(false);
 or to HIGH by calling:
-    out.write(false);
+    out.write(true);
 
 When you are done using the pin, call:
     out.close();
