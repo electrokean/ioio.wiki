@@ -5,7 +5,7 @@ Digital (logic-level) input and output is the most basic building blocks of digi
 A logic-level signal has two states: LOW and HIGH, respectively 0 and 1 or `false` and `true`.
 The actual representations of these states in terms of voltage and current vary depending on the circuits that generate them, and in turn, influence the circuits that consume them. Understanding the different possible representations (or at least the common ones) is important. The explanation below attempts to give some background to those of you who have not dealt with digital circuitry before. Bear with us - it is simple and fun! The following explanations have been slightly simplified to the level where you can do something practical with this knowledge possibly overlooking some subtleties and corner cases.
 
-Each of the IOIO pins can function as a digital input or a digital output, depending on the client's choice in software, as demonstrated below.
+Each of the IOIO pins can function as a digital input or a digital output, depending on the client's choice in software, as demonstrated below. The on-board stat LED is also considered a pin, and can be controlled as a digital output.
 
 ### Digital Output
 When used as output, in their default operation modes, the IOIO pins represent the logical levels as following:
@@ -57,6 +57,10 @@ Using the IOIO pins as digital outputs is done via the `DigitalOutput` interface
 This opens pin number `pinNum` for digital output, in the normal (i.e. not open-drain) mode. It is required that at the time of call, this pin is not being used for anything else. In order to open a pin for digital output in open-drain mode (see discussion above), the following form can be used:
     DigitalOutput out = ioio.openDigitalOutput(pinNum, DigitalOutput.Spec.Mode.OPEN_DRAIN, startValue);
 where `startValue` will determine the initial value (LOW or HIGH) of the pin as soon as it is being set for output. This can be used to prevent momentary undesired pin states. Consult the Javadocs of the `IOIO` interface for other available variants of this method.
+
+The on-board 'stat' LED is used as a normal digital output pin. Open it using:
+    DigitalOutput led = ioio.openDigitalOutput(IOIO.LED_PIN);
+The LED is wired so that LOW turns it on and HIGH turns it off.
 
 Once an instance of `DigitalOutput` is obtained, the pin can be set to LOW by calling:
     out.write(false);
