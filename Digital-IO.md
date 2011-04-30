@@ -1,13 +1,13 @@
-#Digital I/O#
+# Digital I/O
 
-##Background##
+## Background
 Digital (logic-level) input and output is the most basic building blocks of digital hardware systems. It is also commonly referred to as GPIO.
 A logic-level signal has two states: LOW and HIGH, respectively 0 and 1 or `false` and `true`.
 The actual representations of these states in terms of voltage and current vary depending on the circuits that generate them, and in turn, influence the circuits that consume them. Understanding the different possible representations (or at least the common ones) is important. The explanation below attempts to give some background to those of you who have not dealt with digital circuitry before. Bear with us - it is simple and fun! The following explanations have been slightly simplified to the level where you can do something practical with this knowledge possibly overlooking some subtleties and corner cases.
 
 Each of the IOIO pins can function as a digital input or a digital output, depending on the client's choice in software, as demonstrated below.
 
-###Digital Output###
+### Digital Output
 When used as output, in their default operation modes, the IOIO pins represent the logical levels as following:
 
 - A logical LOW will cause the pin to force a voltage of 0V ("ground") on whatever is connected to it.
@@ -28,7 +28,14 @@ The following circuit, comprised of only a single resistor ("pull up resistor"),
 
 Another, less common situation for using open-drain, is when connecting several components' output pins to a single point, called a "bus". Since we never want any two pins to try to force different voltage levels on a single net, thus damaging each other, we use them all in open-drain mode, and use a single pull-up resistor to either 3.3V or 5V. When any one (or more) of the pins on the bus "pulls low" by forcing 0V, the bus voltage will be 0V and all pins listening on that bus can detect it. When all of the pins are HIGH, i.e. virtually disconnected, the bus voltage gets "pulled up" by the resistor to whatever voltage it is connected to.
 
-###Digital Input###
+#### A Word About Current
+When the IOIO forces a certain voltage on one of its pins, it is what's connected to this pin (the "load") that determines how much current the IOIO need to source (provide) or sink (consume). Different loads have different relationships between their voltage they get and the current they force. For example, a resistor has a linear relationship between the voltage and current depending on its resistance. The smaller the resistance, the higher the current per given voltage. In other words, small resistors are "heavy loads".
+
+There is a limitation for the amount of current the IOIO pins can source or sink. **The recommended maximum current is about 20mA**. Trying to force more current than 20mA risks the pin and/or the entire board. To give some intuition, this means that any resistor smaller than 150ohm on a 3.3V would exceed the recommendation.
+
+In real life, one has to understand the load they are connecting to determine how much current if will consume. As a rule of thumb, interfacing with logic-level components (microcontrollers, sensors, servo controls, etc.) is generally not a problem. Other load types, such as motors and high-power LEDs consume a lot of current (and typically require higher voltage levels too). Such loads will require a driver circuit, with proper specifications. We won't cover specific loads and driver here, just know they exist and you should look for them. Typically, there are standard driver modules for different loads with a few parameters you should match against your load.
+
+### Digital Input
 When used as inputs, the IOIO pins never force any voltage on whatever is connected to them, but rather sense the voltage level and report their state accordingly.
 
 - When 0V is detected, the pin reads LOW.
