@@ -2,7 +2,7 @@
 
 ## Basic Connection
 The most common way of powering the IOIO is by connecting a DC voltage source, anywhere between 5V-15V, with the (+) side going to one of the three pins marked as "VIN" and the (-) side going to one of the nine pins marked as GND. As soon as this is done, the red power LED should light.
-Another, somewhat more robust way of making the exact same connection is by soldering a surface-mount JST connector on the pads right underneath the USB connector.
+Another, somewhat more robust way of making the exact same connection is by soldering a surface-mount JST connector at the bottom of the boards, on the pads right underneath the USB connector.
 While making the connections, it is recommended to keep the power off, as accidental contact between a 5V+ source and some of the points on the circuit may damage it. This is a good practice in general.
 
 ## Charging the Android Device from the IOIO
