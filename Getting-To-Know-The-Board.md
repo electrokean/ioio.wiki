@@ -22,7 +22,7 @@ The common denominator to all pins is that they can all serve as 3.3V [digital i
 
 For convenience, the common pin functions are presented graphically on the bottom of the board, with a legend:
 
-- Pins surrounded by a square can be used as analog inputs (3.3V). For more details, see [Analog I/O](Analog-IO).
+- Pins surrounded by a square can be used as analog inputs (3.3V). For more details, see [Analog Input](Analog-Input).
 - Pins surrounded by a circle are 5V-tolerant, i.e. can be used as 5V logic inputs or product 5V logic output when used in open-drain mode with the help of a pull-up resistor. For more details, see [Digital I/O](Digital-IO).
 - Pins marked with "P" can be used as peripheral inputs and outputs. Mainly, this includes [PWM](PWM), [UART](UART), and [SPI](SPI).
 - The pin marked with "Pi" can be used as peripheral input (but not output).
