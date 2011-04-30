@@ -3,6 +3,8 @@ IOIO Developer Getting Started Guide
 **Important note:** This guide is intended for people who develop IOIO, not people who develop <i>with</i> IOIO. A user guide will soon be published too. However, one important point to stress is that **IOIO users are not required to do any sort of embedded programming**, nor are they required to set up a development environment for PIC. The mainstream usage of IOIO involves only Android programming and the entire functionality of the board is exposed via a Java API.
 If you're only interested in that sort of usage, until there's proper documentation, you might want to download the code and have a look at software/IOIOLib as well as at some sample apps (e.g. software/IOIOSimpleApp).
 
+**Important note #2:** This guide is slightly outdated. It will eventually be fixed, but this is a lower priority than some of the other stuff that's going on. My apologies in advance...
+
 Setting Up Your Environment
 ---------------------------------
 
