@@ -12,7 +12,9 @@ If you are not familiar with Android application development and/or have not yet
 
 ## Obtaining and Using IOIOLib
 IOIOLib can be downloaded from this link, along with some other resources.
+
 <http://codaset.com/ytai/ioio/source/master/raw/release/IOIO-V10.zip>
+
 You probably care only about the stuff that is under `software/IOIOLib`.
 We're only going to cover usage with Eclipse here, with the assumption that users not using Eclipse for Android application development probably know what they're doing :)
 
