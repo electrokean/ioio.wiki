@@ -4,6 +4,8 @@ Welcome!
 Here you'll find all the documentation needed for using IOIO as well as contributing to its development.
 If you find anything missing, you can help yourself and others by creating a ticket in the "Tickets" menu above.
 
+You can find more help on the [ioio-users discussion group](https://groups.google.com/forum/?pli=1#!forum/ioio-users).
+
 ## User Documentation
 
 ### Starters
@@ -25,5 +27,7 @@ If you find anything missing, you can help yourself and others by creating a tic
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
+
+If you're interested in taking part in IOIO development, please apply for membership in the [ioio-dev discussion group](https://groups.google.com/forum/?pli=1#!forum/ioio-dev).
 
 - [IOIO Developer Getting Started Guide](/ytai/ioio/wiki/IOIO-Developer-Getting-Started-Guide)
