@@ -1,4 +1,4 @@
-# IOIO over OpenAccessory Beta
+# IOIO Over OpenAccessory Beta
 OpenAccessory (commonly known as ADK) is a new (as of May 2011) protocol developed by Google, which enables a hack-free connection of peripherals to Android devices. The protocol is supported in Android 2.3.4 and higher.
 Naturally, it makes sense for IOIO to communicate with the Android device using this protocol now that it is available, avoiding the need for running the Android device with USB debugging enabled. In addition, the ADK connection also has some performance gains over ADB.
 
@@ -29,7 +29,7 @@ A zip file containing all the required software is here: <http://codaset.com/yta
 If you're interested in the source code, it is all on the [adk branch of the repository](http://codaset.com/ytai/ioio/source/adk).<br>
 If you want to return to the original firmware / software, it is all here: <http://codaset.com/ytai/ioio/source/master/raw/release/IOIO-V10.zip>
 
-## Installing the Firmware
+## Installing The Firmware
 For this you will need a programmer, such as the PICKit3. A PICKit2 can be easily hacked to support the required chip. If anyone's interested, drop a note on the [ioio-users list](https://groups.google.com/forum/#!forum/ioio-users). You'll also need a programming software on your PC, such as [this one](http://ww1.microchip.com/downloads/en/DeviceDoc/PICkit_3_Programmer_1_0_Setup_A.zip) (Windows only).
 
 You need to connect 5 wires from the programmer to the IOIO board:
