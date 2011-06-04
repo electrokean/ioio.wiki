@@ -24,6 +24,7 @@ You can find more help on the [ioio-users discussion group](https://groups.googl
 - [UART](/ytai/ioio/wiki/UART)
 - [SPI](/ytai/ioio/wiki/SPI)
 - [TWI](/ytai/ioio/wiki/TWI)
+- [IOIO Over OpenAccessory (Beta)](/ytai/ioio/wiki/IOIO-Over-OpenAccessory-Beta)
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
