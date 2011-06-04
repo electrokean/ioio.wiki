@@ -2,4 +2,4 @@
 # IOIO on OpenAccessory (ADK)
 Welcome!
 You're probably here because you've connected your IOIO to your Android device and do not yet have any IOIO applications installed.
-To download the required software and start writing your IOIO apps or run the examples, please visit [this page](IOIOLibADK).
+To download the required software and start writing your IOIO apps or run the examples, please visit [this page](IOIO-Over-OpenAccessory-Beta).
