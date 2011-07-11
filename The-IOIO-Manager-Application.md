@@ -41,7 +41,7 @@ The first two options are accessed by pressing the menu button in the applicatio
 
 To remove a bundle from the library, long-click it and choose "Remove" from the context menu.
 
-<img src="https://lh4.googleusercontent.com/-eGonYFTk0jg/ThtcM2IFYZI/AAAAAAAAUHw/Ix9vML65ZkA/s512/app_lib_menu.jpg">
+<img src="https://lh4.googleusercontent.com/-eGonYFTk0jg/ThtcM2IFYZI/AAAAAAAAUII/P2wU20IQlhw/app_lib_menu.jpg">
 
 After adding some bundles, you will notice that each one of them is represented by an item in the list. Each item has:
 
@@ -53,7 +53,7 @@ At any given point in time, there's only one **active application bundle**. The 
 
 For your convenience, [this page](Downloads) contains the officially released application bundles, as well as a very simple sample "blink" application, which demonstrated how easy it is to write an application firmware and would let you practice with switching applications back and forth.
 
-** LINKS TO BUNDLES HERE **
+** INSERT LINKS TO BUNDLES HERE **
 
 ### The Programmer
 Choosing "Programmer" from the application library screen will get you to the Programmer screen. The programmer lets you use one IOIO as a *programmer* and program a bootloader image on another IOIO (the *target*). The *programmer* IOIO must be running the App-IOIO0002 application or higher. You can download this application bundle from [the downloads page](Downloads) page and install it normally as described in the previous section.
@@ -72,7 +72,7 @@ You need to connect **5 wires** between the programmer and the target according 
 </table>
 The programmer IOIO needs to be powered normally, and using the above connection it will also power the microcontroller on the target device.
 
-<img src="https://lh6.googleusercontent.com/-2_QMkuzD_Cw/ThtcNfiJLYI/AAAAAAAAUH0/JU7_WPIPoQE/s512/boot_lib_menu.jpg">
+<img src="https://lh6.googleusercontent.com/-2_QMkuzD_Cw/ThtcNfiJLYI/AAAAAAAAUIE/7Bev0-w4Ij0/boot_lib_menu.jpg">
 
 The top section of this screen is about selecting the bootloader image that you wish to install. Clicking "Select" will take you to the bootloader library for selecting an image. In the library, clicking a bundle expands it to show the images it contains - one image per supported hardware version. Clicking an image selects that image and takes you back to the programmer screen.
 
