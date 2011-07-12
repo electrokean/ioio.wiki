@@ -1,0 +1,110 @@
+# Downloads
+In this page you'll find the official releases of all the software and firmware you'll need for working with IOIO, packed for easy download.
+
+## Android Software and IOIO Application Firmware Images
+<table>
+
+<tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
+
+<!-- ******************* VERSION 2.0 ********************** -->
+<tr>
+  <td>2.0</td>
+  <td><a href="http://codaset.com/ytai/ioio/source/master/raw/release/software/App-IOIO0200.zip">App-IOIO0200.zip</a></td>
+  <td>
+    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/App-IOIO0200.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0200.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0001</li>
+      <li>IOIO0002</li>
+      <li>IOIO0003</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>Added ICSP to support IOIO Manager programmer.</li>
+      <li>Changed behavior of the IOIO interface: do not disconnect automatically when encountering an incompatible firmware.</li>
+      <li>Modified AbstractIOIOActivity to report disconnection and incompatible firmware.</li>
+    </ul>
+  </td>
+</tr>
+
+<!-- ******************* VERSION 1.1 ********************** -->
+<tr>
+  <td>1.1</td>
+  <td><a href="http://codaset.com/ytai/ioio/source/master/raw/release/software/App-IOIO0101.zip">App-IOIO0101.zip</a></td>
+  <td>
+    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/App-IOIO0101.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0101.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0001</li>
+      <li>IOIO0002</li>
+      <li>IOIO0003</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>Original SparkFun release, back-ported to support IOIO0003 platform (V1.6 boards).</li>
+    </ul>
+  </td>
+</tr>
+
+</table>
+
+## IOIO Bootloader
+
+<table>
+
+<tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Supported Hardware</th><th>Main Features</th></tr>
+
+<!-- ******************* VERSION 2.0 ********************** -->
+<tr>
+  <td>1.0</td>
+  <td>
+    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/bootloader/Boot-IOIO0100.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0100.ioioimg"></a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>Original bootloader providing an ADB connection to the application layer via BLAPI.</li>
+    </ul>
+  </td>
+</tr>
+
+</table>
+
+## Miscellaneous Application Firmware Images
+<table>
+
+<tr><th>Name / Version</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
+
+<!-- ******************* BLINK ********************** -->
+<tr>
+  <td>Blink</td>
+  <td>
+    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/Blink.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FBlink.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0001</li>
+      <li>IOIO0002</li>
+      <li>IOIO0003</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>A very simple firmware application, which blinks the on-board LED (with no communication to the Android).</li>
+    </ul>
+  </td>
+</tr>
+
+</table>
