@@ -109,6 +109,6 @@ This is not intended to be a step-by-step guide. However, writing firmware appli
 Check out the code under `firmware/blink` as reference. Post any questions you may have to the ioio-users discussion group. If you want your application to communicate with the phone, have a look at what `firmware/app_layer_v1` (which is the official IOIO application) does.
 
 Once your app is ready, package it to a ioioapp file using the script `tools/make-ioiozip`. An example execution would be:
-    tools/make-ioiozip myproject/dist mybundle.ioioapp IOIO0001 IOIO0002 IOIO0003
+    tools/make-ioio-bundle myproject/dist mybundle.ioioapp IOIO0001 IOIO0002 IOIO0003
 
 The first argument is the output file of the application project (using MPLAB-X). The second argument is the name of the output file. The next arguments are the target configurations, which are also the MPLAB project configurations.
