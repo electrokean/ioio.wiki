@@ -17,6 +17,7 @@ You can find more help on the [ioio-users discussion group](https://groups.googl
 - [Power Supply](/ytai/ioio/wiki/Power-Supply) - how to power the board, power considerations.
 
 ### Software
+- [Downloads](/ytai/ioio/wiki/Downloads) - this page has links to download all the software and firmware you'll need for development.
 - [IOIOLib Basics](/ytai/ioio/wiki/IOIOLib-Basics) - overview of IOIOLib, the `IOIO` interface and utilities.
 - [Digital I/O](/ytai/ioio/wiki/Digital-IO)
 - [Analog Input](/ytai/ioio/wiki/Analog-Input)
@@ -24,6 +25,7 @@ You can find more help on the [ioio-users discussion group](https://groups.googl
 - [UART](/ytai/ioio/wiki/UART)
 - [SPI](/ytai/ioio/wiki/SPI)
 - [TWI](/ytai/ioio/wiki/TWI)
+- [The IOIO Manager Application](/ytai/ioio/wiki/The-IOIO-Manager-Application) - a guide on using the Android application that lets you upgrade the firmware on your board.
 - [IOIO Over OpenAccessory (Beta)](/ytai/ioio/wiki/IOIO-Over-OpenAccessory-Beta)
 
 ## Developer Documentation
