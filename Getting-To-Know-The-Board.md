@@ -35,7 +35,7 @@ For convenience, the common pin functions are presented graphically on the botto
 This table applies to IOIO V1.1 - V1.5 boards.
 
 ####Legend:
-- A/D: pin can be used as digital input
+- A/D: pin can be used as analog input
 - I2C: pin can be used as I²C: DAx - data pin if I²C module number x, CLx - clock pin if I²C module number x
 - PPSi: pin can be used as input for remappable peripehreals (input capture, UART, SPI)
 - PPSo: pin can be used as output for remappable peripehreals (UART, SPI, comparator output)
