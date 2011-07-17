@@ -33,8 +33,8 @@ The IOIO Manager application lets you manage your image bundles in two libraries
 ### The Application Library Screen
 When you start IOIO Manager, the first screen you see is the application image library. You have several ways of adding items to this library:
 
-- Adding a file that is stored on your external storage (the same drive that you see when you connect your Android device to your PC and "enable USB storage").
-- Downloading a file from the internet by scanning a QR code that contains a link to a bundle.
+- Adding a file that is stored on your external storage (the same drive that you see when you connect your Android device to your PC and "enable USB storage"). Do this by selecting "Add from File" from the menu.
+- Downloading a file from the internet by scanning a QR code that contains a link to a bundle. Do this by selecting "Scan QR" from the menu.
 - Opening a file with a `.ioioapp` suffix from the Web-browser on your Android device or from any other application that can fetch files or URLs (**note:** this sometimes doesn't work perfectly, depending on the MIME-type reported by the Web server. If that fails, download the file first, then open it).
 
 The first two options are accessed by pressing the menu button in the application library screen. For scanning a QR code you'll need to install an application that does that, such as [ZXing](https://market.android.com/details?id=com.google.zxing.client.android).
