@@ -31,6 +31,6 @@ Alternately, you can control the pulse width directly (e.g. for controlling a se
 where `pw` is the pulse width in microseconds. That is, a servo would take here a number between 1000-2000, which is 1ms-2ms in order to utilize its full range.
 
 When you are done using the pin, call:
-    out.close();
+    pwm.close();
 in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode, as well as free the PWM module. The `PwmOutput` instance becomes useless after this call - it is illegal to do anything with it.
 
