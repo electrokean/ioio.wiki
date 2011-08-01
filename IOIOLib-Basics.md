@@ -11,14 +11,11 @@ The library is organized in several Java packages. The `ioio.api` package contai
 If you are not familiar with Android application development and/or have not yet setup your development environment, the [IOIO Beginner's Guide page](IOIO-Beginner's-Guide) may provide useful information.
 
 ## Obtaining and Using IOIOLib
-IOIOLib can be downloaded from this link, along with some other resources.
+The latest version IOIOLib can be downloaded from [the Downloads page](Downloads). It is a part of the "Android Software" zip. This zip also includes some sample applications.
 
-<http://codaset.com/ytai/ioio/source/master/raw/release/IOIO-V10.zip>
-
-You probably care only about the stuff that is under `software/IOIOLib`.
 We're only going to cover usage with Eclipse here, with the assumption that users not using Eclipse for Android application development probably know what they're doing :)
 
-- Extract `software/IOIOLib` to somewhere where you normally want to keep your Android projects.
+- Extract `IOIOLib` to somewhere where you normally want to keep your Android projects.
 - Import it into Eclipse using File > Import... > General > Existing Projects into Workspace..., then choose the IOIOLib directory you just created and click Finish.
 - Reference it from your application project, according to [these instructions](http://developer.android.com/guide/developing/projects/projects-eclipse.html#ReferencingLibraryProject)
 - Make sure your application declares using the `android.permission.INTERNET` permission. This can set by opening the `AndroidManifest.xml` file found at your project's root, going to the Permissions tab > Add... > Uses Permission > Select `android.permission.INTERNET`under "Name".
@@ -40,6 +37,7 @@ Once the IOIO is connected, you can start using it (well, that's what you bought
 - [Digital I/O](Digital-IO)
 - [Analog Input](Analog-Input)
 - [PWM Output](PWM-Output)
+- [Pulse Input](Pulse-Input)
 - [UART](UART)
 - [SPI](SPI)
 - [TWI](TWI)
