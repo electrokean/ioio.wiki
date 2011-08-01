@@ -22,6 +22,7 @@ You can find more help on the [ioio-users discussion group](https://groups.googl
 - [Digital I/O](/ytai/ioio/wiki/Digital-IO)
 - [Analog Input](/ytai/ioio/wiki/Analog-Input)
 - [PWM Output](/ytai/ioio/wiki/PWM-Output)
+- [Pulse Input](/ytai/ioio/wiki/Pulse-Input)
 - [UART](/ytai/ioio/wiki/UART)
 - [SPI](/ytai/ioio/wiki/SPI)
 - [TWI](/ytai/ioio/wiki/TWI)
