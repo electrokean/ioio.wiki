@@ -7,6 +7,29 @@ For information on how to install firmware images on your board, please refer to
 
 <tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
 
+<!-- ******************* VERSION 3.0 ********************** -->
+<tr>
+  <td>3.0</td>
+  <td><a href="http://codaset.com/ytai/ioio/source/master/raw/release/software/App-IOIO0300.zip">App-IOIO0300.zip</a></td>
+  <td>
+    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/App-IOIO0300.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0300.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0001</li>
+      <li>IOIO0002</li>
+      <li>IOIO0003</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>Added Pulse Input functionality for measurement of pulse width and frequency.</li>
+      <li>Increased PWM resolution. In particular this improves hobby servo accuracy.</li>
+      <li>Fixed a bug with sending write-only SPI messages.</li>
+    </ul>
+  </td>
+</tr>
+
 <!-- ******************* VERSION 2.0 ********************** -->
 <tr>
   <td>2.0</td>
