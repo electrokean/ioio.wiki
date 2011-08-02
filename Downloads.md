@@ -80,13 +80,16 @@ For information on how to install firmware images on your board, please refer to
 
 <table>
 
-<tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Supported Hardware</th><th>Main Features</th></tr>
+<tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
 
-<!-- ******************* VERSION 2.0 ********************** -->
+<!-- ******************* VERSION 1.0 ********************** -->
 <tr>
   <td>1.0</td>
   <td>
     <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/bootloader/Boot-IOIO0100.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0100.ioioimg"></a>
+  </td>
+  <td>
+    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/bootloader/Boot-IOIO0100.zip">Boot-IOIO0100.zip</a>
   </td>
   <td>
     <ul>
