@@ -120,6 +120,10 @@ Converting a Firmware Hex File to IOIO Format
 A simple utility is provided in tools/hex2ioio. It gets two arguments, one is an input hex file (of an application firmware), the other is the result filename (conventionally, with a .ioio suffix).
 The .ioio file contains the exact same information as the hex file, but it is more compact and much simpler to process by the bootloader.
 
+making *.ioioapp files for flashing
+------------------------------------------------
+./tools/make-ioio-bundle firmware/latency_tester/dist lat IOIO0003 will create a lat.zip file that if you rename it to lat.ioioapp file then the IOIOManager will know how to use it after pushing it to the sdcard.  Note: you may need to build the bootloader with -DBYPASS_SECURITY when using a IOIOManager you built instead of downloading from the Marketplace because the keys will not match.
+
 Bluetooth Programmer
 --------------------------
 This is a very simple Android app for developers. What it does is listen on a Bluetooth serial socket. When data comes in, it stores it in a file called image.ioio in the exact location the bootloader looks at. Effectively, this allows the Android device to function as a wireless firmware programmer. The app is only available for Android 2.*, since this is when they introduced Bluetooth API.
