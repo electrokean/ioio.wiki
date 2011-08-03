@@ -23,6 +23,7 @@ You'll need the following software installed on your development machine:
 - MPLAB-X IDE and C30 compiler, both freely available for all major OS [here](http://ww1.microchip.com/downloads/mplab/X_Beta/index.html)
 - [Git](http://git-scm.com/download)
 - [Eclipse IDE for Java developers](http://www.eclipse.org/downloads/) + [Android SDK](http://developer.android.com/sdk/) + [ADT plugin](http://developer.android.com/sdk/eclipse-adt.html#installing)
+- [Tool chain set up ubuntu 11.04](/ytai/ioio/wiki/Ubuntu-toolchain-setup)
 
 
 What is the Bootloader?
