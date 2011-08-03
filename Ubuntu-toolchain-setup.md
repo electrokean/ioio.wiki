@@ -1,4 +1,4 @@
-# The following are notes from setting up and using the development tools on a Ubuntu-11.04-i386 development host #
+# setting up and using the development tools on a Ubuntu-11.04-i386 development host #
 
 There where some gotchas with getting the tools to work and the code to build.  There is painful detail and screen casts at the bottom available on this [blog](http://thegnar.org/sync/?p=141)  Here I will include the important bits I think folks may find useful.
 
