@@ -144,3 +144,7 @@ If this works - congratulations - you've completed the entire cycle and are now 
 Developing Android Applications
 -------------------------------------
 Under the software directory you will find IOIOLib, which is the library you should work with in order to use IOIO. The public APIs are all documented. There are some sample applications under the software directory that can be used as usage examples.
+
+SW overview
+----------------------
+- [Theory of operation](IOIO-FW-and-Theory-of-operation.)
