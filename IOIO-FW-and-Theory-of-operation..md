@@ -11,9 +11,8 @@ android target over the same port.
 3. interrupts / timers
 
 Comments: 
-* the buffer processing is hard for me to tell if its right or not from the code.  Its hard to read for me.
-* there are a only a few too many layers in the code for my tastes. I'd consider a re-factoring of the FW code to make it more readable and less complicated.
-
+- the buffer processing is hard for me to tell if its right or not from the code.  Its hard to read for me.
+- there are a only a few extra layers in the code.
 
 ## on the PIC we have the following basic flows:
 - main
