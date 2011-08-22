@@ -38,4 +38,4 @@ Comments:
 
 - timers and interrupts:
      - ADC transfers are on timer.  What else is going on in the ISRs?
-     - uarts, spi, i2c, (not ICSP though but ICSP processing has a *lot* of buffer processing so perhaps its best to queue that shit up...)
+     - uarts, spi, i2c, (not ICSP though but ICSP processing has a *lot* of buffer processing so perhaps its best to queue that up...)
