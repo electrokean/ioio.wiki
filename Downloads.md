@@ -10,9 +10,9 @@ For information on how to install firmware images on your board, please refer to
 <!-- ******************* VERSION 3.1 ********************** -->
 <tr>
   <td>3.2</td>
-  <td><a href="http://codaset.com/ytai/ioio/source/master/raw/release/software/App-IOIO0302.zip">App-IOIO0302.zip</a></td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0302.zip">App-IOIO0302.zip</a></td>
   <td>
-    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/App-IOIO0300.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0300.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0300.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0300.ioioapp"></a>
   </td>
   <td>
     <ul>
@@ -35,9 +35,9 @@ For information on how to install firmware images on your board, please refer to
 <!-- ******************* VERSION 2.0 ********************** -->
 <tr>
   <td>2.0</td>
-  <td><a href="http://codaset.com/ytai/ioio/source/master/raw/release/software/App-IOIO0200.zip">App-IOIO0200.zip</a></td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0200.zip">App-IOIO0200.zip</a></td>
   <td>
-    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/App-IOIO0200.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0200.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0200.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0200.ioioapp"></a>
   </td>
   <td>
     <ul>
@@ -58,9 +58,9 @@ For information on how to install firmware images on your board, please refer to
 <!-- ******************* VERSION 1.1 ********************** -->
 <tr>
   <td>1.1</td>
-  <td><a href="http://codaset.com/ytai/ioio/source/master/raw/release/software/App-IOIO0101.zip">App-IOIO0101.zip</a></td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0101.zip">App-IOIO0101.zip</a></td>
   <td>
-    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/App-IOIO0101.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0101.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0101.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0101.ioioapp"></a>
   </td>
   <td>
     <ul>
@@ -88,10 +88,10 @@ For information on how to install firmware images on your board, please refer to
 <tr>
   <td>1.0</td>
   <td>
-    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/bootloader/Boot-IOIO0100.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0100.ioioimg"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0100.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0100.ioioimg"></a>
   </td>
   <td>
-    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/bootloader/Boot-IOIO0100.zip">Boot-IOIO0100.zip</a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0100.zip">Boot-IOIO0100.zip</a>
   </td>
   <td>
     <ul>
@@ -120,7 +120,7 @@ For information on how to install firmware images on your board, please refer to
 <tr>
   <td>Blink</td>
   <td>
-    <a href="http://codaset.com/ytai/ioio/source/master/raw/release/firmware/application/Blink.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FBlink.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/Blink.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=http%3A%2F%2Fcodaset.com%2Fytai%2Fioio%2Fsource%2Fmaster%2Fraw%2Frelease%2Ffirmware%2Fapplication%2FBlink.ioioapp"></a>
   </td>
   <td>
     <ul>
@@ -135,5 +135,4 @@ For information on how to install firmware images on your board, please refer to
     </ul>
   </td>
 </tr>
-
 </table>
