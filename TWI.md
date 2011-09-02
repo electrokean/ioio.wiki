@@ -14,10 +14,13 @@ IOIO supports acting as a TWI master, on up to 3 conccurrent TWI buses. It can p
 
 ## Usage
 Using the IOIO TWI modules is done via the `TwiMaster` interface. An instance of this interface corresponds to a single TWI module on the board, as well as to the pins it uses for SDA and SCL. `TwiMaster` instances are obtained by calling `IOIO.openTwiMaster()`. For example:
+
     TwiMaster twi = ioio.openTwiMaster(twiNum, TwiMaster.Rate.RATE_100KHz, false);
+
 This opens a TWI module number `twiNum` in master mode, using its dedicated SDA and SCL pins. The TWI module will run at 100KHz (400KHz and 1MHz also supported) and will use I²C voltage levels (pass `true` as third argument for SMBus levels). It is required that at the time of call, the dedicated TWI pins are not being used for anything else, and that the requested TWI module is not in use.
 
 Once an instance of `TwiMaster` is obtained, requests can be sent by using:
+
     byte[] request = new byte[] { 0x01, 0x02, 0x03, 0x04, 0x05 };
     byte[] response = new byte[4];
     twi.writeRead(address, false, request, request.length, response, response.length);
@@ -25,11 +28,14 @@ Once an instance of `TwiMaster` is obtained, requests can be sent by using:
 This will write 0x01, 0x02, 0x03, 0x04, 0x05 to the device with the requested address, then read 4 bytes from it. The `false` passed as second argument means we're using 7-bit addressing mode.
 
 The `writeRead()` method will block until a response is received, and then the response can be read from the response buffer. If blocking is not desired, there is also an asynchronous version:
+
     TwiMaster.Result result = twi.writeReadAsync(address, false, request, request.length, response, response.length);
     // ...do some stuff while the transaction is taking place...
     result.waitReady();  // blocks until response is available
     doSomethingWithResponse(response);
 
 When you are done using the TWI module, call:
+
     twi.close();
+
 in order to return the pins to a "floating" state and possibly be able to re-open them in the same or in a different mode, as well as free the TWI module. The `TwiMaster` instance becomes useless after this call - it is illegal to do anything with it.
