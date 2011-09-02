@@ -23,10 +23,13 @@ A few options for the interface's clock and timing modes are important to match 
 
 ## Usage
 Using the IOIO SPI modules is done via the `SpiMaster` interface. An instance of this interface corresponds to a single SPI module on the board, as well as to the pins it uses for CLK, MOSI, MISO and SS (one or more). `SpiMaster` instances are obtained by calling one of the overloads of `IOIO.openSpiMaster()`. The simplest form is:
+
     SpiMaster spi = ioio.openSpiMaster(misoPin, mosiPin, clkPin, ssPins, SpiMaster.Rate.RATE_1M);
+
 This opens a SPI module in master mode, using pin number `misoPin` as MISO with internal pull-up, pin number `mosiPin` as MOSI in normal mode, pin number `clkPin` as CLK in normal mode, and the pins whose numbers are in the `ssPins` int array as slave select. The SPI module will run at 1MHz. In the single-slave scenario, `openSpiMaster()` has an overload that accepts a scalar int as slave select pin. The clock polarity will be non-inverted and sampling will be done on the leading clock edge. It is required that at the time of call, those pins are not being used for anything else, and that there is at least one free SPI module. In order to open the pins in mode other than their default (e.g. for using 5V inputs/outputs), the other versions of `IOIO.openSpi()` should be used. See [here](Digital-IO) for more details on digital pin modes.
 
 Once an instance of `SpiMaster` is obtained, requests can be sent by using:
+
     byte[] request = new byte[] { 0x01, 0x02, 0x03, 0x04, 0x05 };
     byte[] response = new byte[4];
     spi.writeRead(0, request, request.length, 7, response, response.length);
@@ -34,11 +37,14 @@ Once an instance of `SpiMaster` is obtained, requests can be sent by using:
 This will issue the exact transaction that is used in the example above. The first argument designates that slave number 0 should be used. This number is the index in the `ssPins` array that was passed on creation. It can be omitted in the one-slave case. The second and third arguments are the request buffer and it length. The Fourth argument is the total transaction length, the fifth and sixth arguments are the response buffer and the desired response length.
 
 The `writeRead()` method will block until a response is received, and then the response can be read from the response buffer. If blocking is not desired, there is also an asynchronous version:
+
     SpiMaster.Result result = spi.writeReadAsync(0, request, request.length, 7, response, response.length);
     // ...do some stuff while the transaction is taking place...
     result.waitReady();  // blocks until response is available
     doSomethingWithResponse(response);
 
 When you are done using the SPI module, call:
+
     spi.close();
+
 in order to return the pins to a "floating" state and possibly be able to re-open them in the same or in a different mode, as well as free the SPI module. The `SpiMaster` instance becomes useless after this call - it is illegal to do anything with it.
