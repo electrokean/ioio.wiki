@@ -12,16 +12,23 @@ IOIO has 4 UART modules, each having a transmit channel and a receive channel. Y
 
 ## Usage
 Using the IOIO UART modules is done via the `Uart` interface. An instance of this interface corresponds to a single UART module on the board, as well as to the pins it uses for RX and/or TX. `Uart` instances are obtained by calling one of the overloads of `IOIO.openUart()`. The simplest form is:
+
     Uart uart = ioio.openUart(rxPin, txPin, baud, parity, stopBits);
+
 This opens a UART module transmitting through pin `txPin`, receiving through pin `rxPin`, with baud rate `baud` and the specified parity and stop bits settings. It is possible to pass `IOIO.INVALID_PIN` as either `txPin` or `rxPin` for creating a RX-only or TX-only UART. It is required that at the time of call, these pin are not being used for anything else, and that there is at least one free UART module. In order to open a the TX pin as open-drain or the RX pin in pull-up or pull-down mode, the other version of `IOIO.openUart()` should be used. See [here](Digital-IO) for more details on digital pin modes.
 
 Once an instance of `Uart` is obtained, sending and receiving data is done through the standard Java `InputStream` and `OutputStream` classes, obtained by:
+
     InputStream in = uart.getInputStream();
+
 and
+
     OutputStream out = uart.getOutputStream();
 
 A nice experiment for playing around with this API is to physically wire the RX pin to the TX pin (loopback). Since UART is completely symmetric, this will cause any data transmitted to be received back.
 
 When you are done using the UART, call:
+
     uart.close();
+
 in order to return the pins to a "floating" state and possibly be able to re-open them in the same or in a different mode, as well as free the UART module. The `Uart` instance becomes useless after this call - it is illegal to do anything with it.
