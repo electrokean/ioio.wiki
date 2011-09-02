@@ -18,7 +18,7 @@ We're only going to cover usage with Eclipse here, with the assumption that user
 - Extract `IOIOLib` to somewhere where you normally want to keep your Android projects.
 - Import it into Eclipse using File > Import... > General > Existing Projects into Workspace..., then choose the IOIOLib directory you just created and click Finish.
 - Reference it from your application project, according to [these instructions](http://developer.android.com/guide/developing/projects/projects-eclipse.html#ReferencingLibraryProject)
-- Make sure your application declares using the `android.permission.INTERNET` permission. This can set by opening the `AndroidManifest.xml` file found at your project's root, going to the Permissions tab > Add... > Uses Permission > Select `android.permission.INTERNET`under "Name".
+- Make sure your application declares using the `android.permission.INTERNET` permission. This can set by opening the `AndroidManifest.xml` file found at your project's root, going to the Permissions tab > Add... > Uses Permission > Select `android.permission.INTERNET` under "Name".
 - Make sure you enabled USB debugging on your Android device, by going to Settings > Applications > Development > Enable USB Debugging.
 
 ## The `IOIO` Interface
