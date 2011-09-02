@@ -27,9 +27,13 @@ The `IOIO` interface is the heart of the IOIOLib. An instance of this interface 
 ### Creating a `IOIO` Instance and Establishing a Connection
 In order to create an instance of `IOIO`, you should use the `IOIOFactory.create()` method.
 Simply call:
+
     IOIO ioio = IOIOFactory.create();
+
 The call will return immediately, providing you with a valid instance. However, this instance is not yet usable, and any attempt to use it will throw an exception. A connection with the board must first be created, by calling:
+
     ioio.waitForConnect();
+
 This call will block until the board is powered, physically connected via USB and establishes communications with your application (if it doesn't, make sure you've got USB debugging turned on).
 
 Once the IOIO is connected, you can start using it (well, that's what you bought it for, probably)! Its various functions are normally accessed via sub-instances obtained from the `openXYZ()` methods. These sub-instances remain associated with the `IOIO` instance which created them throughout their lifetime. They all extend the `Closeable` interface, which simply means your can call `close()` on them. Calling `close()` will invalidate the instance on which it was called, and will free and resources (e.g. pins) it used for future use. For documentation on specific functions, please refer to:
@@ -44,10 +48,14 @@ Once the IOIO is connected, you can start using it (well, that's what you bought
 
 ### Disconnecting
 In order to disconnect from the board (automatically resetting its state), or abort an on-going `waitForConnect()`, simply call:
+
     ioio.disconnect();
+
 You can do this, for example, when your application gets paused, or from a `TimerTask`, if you want to timeout on a connection attempt.
 The call is asynchronous. The disconnect process is normally very fast, but if you want to make sure all resources have been freed, you can use:
+
     ioio.waitForDisconnect();
+
 This call will block until the disconnect process completes. You can also use this call to implement a listener that does something upon disconnect.
 
 From the moment a disconnection occurs, whether due to the client's explicit call to `disconnect()` or due to a physical disconnection, the instance, as well as any other instances obtained from it, will throw a `ConnectionLostException` upon every call. **A `IOIO` instance is one-time use**. This means that once a connection is lost, the instance is as good as dead. It cannot be recycled. Create a new instance if you want to re-establish connection, and preferably attempt to do some after calling `ioio.waitForDisconnect` on the old instance, to make sure you are waiting for all resources (such as the underlying network socket used for communication) to be freed.
@@ -58,13 +66,14 @@ There are two kinds of resets, soft and hard.
 A soft reset means "return everything to its initial state". This includes closing all interfaces obtained from this `IOIO` instance, and in turn freeing all resources. All pins (save the stat LED) will become floating inputs. All modules will be powered off. These operations are done without dropping the connection with the IOIO, thus a soft reset is very fast. It is generally not a good practice to replace proper closing of sub-instances with a soft reset. However, under some circumstances, such as tests, this might make sense.
 
 A soft reset is performed by calling:
+
     ioio.softReset();
 
 A hard reset is exactly like physically powering off the IOIO board and powering it back on. As a result, the connection with the IOIO will drop and the `IOIO` instance will become disconnected and unusable. The board will perform a full reboot, including going through the bootloader sequence, i.e. an attempt to update the board's firmware will be made. Hard reset is mostly useful for this very purpose - your application wants to initiate a firmware upgrade. In the future, applications (or IOIOLib) will be able to request an install of ad-hoc firmware on the board. A hard reset will then enable the board to pick up the new firmware and start executing it.
 
 A hard reset is performed by calling:
-    ioio.hardReset();
 
+    ioio.hardReset();
 
 ## Using the `AbstractIOIOActivity` Utility
 Very often IOIO-based applications will have the following traits:
