@@ -18,19 +18,27 @@ The IOIO supports generation of up to 9 simultaneous PWM signals. Not every pin 
 
 ## Usage
 Using the IOIO pins as PWM outputs is done via the `PwmOutput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in PWM output mode as well as to one PWM module out of the 9 available ones. `PwmOutput` instances are obtained by calling one of the overloads of `IOIO.openPwmOutput()`. The simplest form is:
+
     PwmOutput pwm = ioio.openPwmOutput(pinNum, freq);
+
 This opens pin number pinNum for PWM output, in the normal (i.e. not open-drain) mode, running at a frequency of `freq` Hz. It is required that at the time of call, this pin is not being used for anything else, and that there is at least one free PWM module. In order to open a pin for PWM output in open-drain mode (e.g. for generating a 5V PWM signal, as discussed [here](Digital-IO)), the following form can be used:
+
     PwmOutput pwm = ioio.openPwmOutput(new DigitalOutput.Spec(pinNum, Mode.OPEN_DRAIN), freq);
 
 Once an instance of `PwmOutput` is obtained, the duty cycle can be controlled by calling:
+
     pwm.setDutyCycle(dc);
+
 where `dc` is a floating point number between 0 and 1. This is normally the convenient method when the PWM signal is used to simulate an analog output.
 
 Alternately, you can control the pulse width directly (e.g. for controlling a servo):
+
     pwm.setPulseWidth(pw);
+
 where `pw` is the pulse width in microseconds. That is, a servo would take here a number between 1000-2000, which is 1ms-2ms in order to utilize its full range.
 
 When you are done using the pin, call:
-    pwm.close();
-in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode, as well as free the PWM module. The `PwmOutput` instance becomes useless after this call - it is illegal to do anything with it.
 
+    pwm.close();
+
+in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode, as well as free the PWM module. The `PwmOutput` instance becomes useless after this call - it is illegal to do anything with it.
