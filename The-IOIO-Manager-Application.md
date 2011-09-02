@@ -108,7 +108,7 @@ This is not intended to be a step-by-step guide. However, writing firmware appli
 
 Check out the code under `firmware/blink` as reference. Post any questions you may have to the [ioio-users discussion group](https://groups.google.com/forum/#!forum/ioio-users). If you want your application to communicate with the phone, have a look at what `firmware/app_layer_v1` (which is the official IOIO application) does.
 
-Once your app is ready, package it to a ioioapp file using the script `tools/make-ioiozip`. An example execution would be:
+Once your app is ready, package it to a ioioapp file using the script `tools/make-ioio-bundle`. An example execution would be:
     tools/make-ioio-bundle myproject/dist mybundle.ioioapp IOIO0001 IOIO0002 IOIO0003
 
-The first argument is the output directory ("dist") of the application project (using MPLAB-X). The second argument is the path of the desired output file. The next arguments are the target platforms, which are also the MPLAB project configurations.
+The first argument is the output directory ("dist") of the application project (using MPLAB-X). The second argument is the path of the desired output file. The next arguments are the target platforms, which must also be the MPLAB project configuration names.
