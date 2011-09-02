@@ -53,42 +53,63 @@ Pull up and pull down are useful for a whole bunch of stuff. A very frequent use
 
 ###Digital Output###
 Using the IOIO pins as digital outputs is done via the `DigitalOutput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in digital output mode. `DigitalOutput` instances are obtained by calling one of the overloads of `IOIO.openDigitalOutput()`. The simplest form is:
+
     DigitalOutput out = ioio.openDigitalOutput(pinNum);
+
 This opens pin number `pinNum` for digital output, in the normal (i.e. not open-drain) mode. It is required that at the time of call, this pin is not being used for anything else. In order to open a pin for digital output in open-drain mode (see discussion above), the following form can be used:
+
     DigitalOutput out = ioio.openDigitalOutput(pinNum, DigitalOutput.Spec.Mode.OPEN_DRAIN, startValue);
+
 where `startValue` will determine the initial value (LOW or HIGH) of the pin as soon as it is being set for output. This can be used to prevent momentary undesired pin states. Consult the Javadocs of the `IOIO` interface for other available variants of this method.
 
 The on-board 'stat' LED is used as a normal digital output pin. Open it using:
+
     DigitalOutput led = ioio.openDigitalOutput(IOIO.LED_PIN);
+
 The LED is wired so that LOW turns it on and HIGH turns it off.
 
 Once an instance of `DigitalOutput` is obtained, the pin can be set to LOW by calling:
+
     out.write(false);
+
 or to HIGH by calling:
+
     out.write(true);
 
 When you are done using the pin, call:
+
     out.close();
+
 in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode.
 The pin becomes useless after this call - it is illegal to do anything with it.
 
 ###Digital Input###
 Using the IOIO pins as digital inputs is done via the `DigitalInput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in digital input mode. `DigitalInput` instances are obtained by calling one of the overloads of `IOIO.openDigitalInput()`. The simplest form is:
+
     DigitalInput in = ioio.openDigitalInput(pinNum);
+
 This opens pin number `pinNum` for digital input in floating mode. It is required that at the time of call, this pin is not being used for anything else. In order to open a pin for digital input in pull-up or pull-down mode (see discussion above), the following form can be used:
+
     DigitalInput in = ioio.openDigitalInput(pinNum, DigitalInput.Spec.Mode.PULL_UP);
+
 or `PULL_DOWN`, respectively. Consult the Javadocs of the `IOIO` interface for other available variants of this method.
 
 Once an instance of `DigitalInput` is obtained, the pin value can be read by:
+
     boolean value = in.read();
+
 returning `false` for LOW and `true` for HIGH. This method might block for a few milliseconds if called immediately after the pin is open.
 
 Another interesting usage of `DigitalInput` is for blocking until a certain value is obtained. Other than periodically polling for the value, and possibly missing narrow pulses, it is preferred to use:
+
     in.waitForValue(true);
+
 in order to wait for the value to become HIGH. Likewise with `false` for LOW.
 This is very useful, for example, for waiting until a button is pressed by the user.
 
 When you are done using the pin, call:
+
     out.close();
+
 in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode.
 The pin becomes useless after this call - it is illegal to do anything with it.
