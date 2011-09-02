@@ -126,24 +126,31 @@ As the measured signals can have high rates, capturing each and every event is w
 
 ## Usage
 Using the IOIO pins as pulse inputs is done via the `PulseInput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in pulse input mode, as well as to one pulse input module out of the 6 available ones (3 single-precision, 3 double-precision or as configured). `PulseInput` instances are obtained by calling one of the overloads of `IOIO.openPulseInput()`. The simplest form is:
+
     PulseInput pulse = ioio.openPulseInput(pinNum, mode);
+
 where mode can be, e.g. `PulseMode.POSITIVE`, `PulseMode.NEGATIVE`, or `PulseMode.FREQ`.
 This opens pin number `pinNum` as floating pulse input, at double-precision with a 16MHz clock, which is a good default for many applications. It is required that at the time of call, this pin is not being used for anything else, and that there is at least one free pulse input module with the designated precision.
 In order to open the pin with pull-up or pull-down, to use single-precision, or a different clock rate, use the longer version of the method.
 
 Once an instance of `PulseInput` is obtained, the duration of the latest pulse can be obtained by calling:
+
     float pulseSeconds = pulse.getDuration();
 
 When used to measure frequency, the following form is preferred:
+
     float freqHz = pulse.getFrequency();
 
 Both the above methods may block for a few milliseconds upon the first call, but will otherwise return immediately.
 
 Sometimes, it is necessary to measure pulse widths without losing a single pulse. This is possible if the frequency of the incoming signal is less than 200Hz, and achieved by calling:
+
     float pulseSeconds = pulse.waitPulseGetDuration();
 
 This form will block until a pulse is measured and will then return its duration. A small FIFO is used internally to assure no pulses are lost, but the caller must read frequently or the FIFO will overflow and pulses will be discarded.
 
 When you are done using the pin, call:
+
     pulse.close();
+
 in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode, as well as free the pulse input module. The `PulseInput` instance becomes useless after this call - it is illegal to do anything with it.
