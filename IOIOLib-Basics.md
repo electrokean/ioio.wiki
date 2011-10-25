@@ -96,3 +96,8 @@ It leaves you, the application author, to:
 - Finally, implement the `createIOIOThread()` method in your main class, which simply returns a new instance of your thread class.
 
 The HelloIOIO example, provided along with IOIOLib, is a good example of using `AbstractIOIOActivity`.
+
+### Multi-IOIO Applications
+`AbstractIOIOActivity` supports writing applications with multiple IOIO boards connected. Each can connect over one of the available connection channels (e.g. USB, Bluetooth). In such a case, `AbstractIOIOActivity` will call your `createIOIOThread()` once for every possible connection channel. Your implementation can then create a thread for each IOIO, or possibly return `null` if the given channel is irrelevant. In order to distinguish between the different channels (e.g. in order to refuse creation for some connection types), implement `createIOIOThread(String, Object[])` instead. The arguments will provide information on the connection types.
+
+For more information, please see the Javadocs of `AbstractIOIOActivity`.
