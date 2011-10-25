@@ -2,9 +2,13 @@
 # IOIO Documentation
 Welcome!
 Here you'll find all the documentation needed for using IOIO as well as contributing to its development.
-If you find anything missing, you can help yourself and others by creating a ticket in the "Tickets" menu above.
+If you find anything missing, you can help yourself and others by creating a ticket in the "Issues" menu above.
 
-You can find more help on the [ioio-users discussion group](https://groups.google.com/forum/?pli=1#!forum/ioio-users).
+For an overview of what IOIO is, please refer to [the introductory blog post](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html). More posts available on this blog announcing new features of IOIO as soon as they are released.
+
+You can purchase a IOIO board online from SparkFun Electronics: <http://www.sparkfun.com/products/10748>.
+
+You can get answers to questions and get news about IOIO on the [ioio-users discussion group](https://groups.google.com/forum/?pli=1#!forum/ioio-users).
 
 ## User Documentation
 
