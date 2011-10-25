@@ -27,6 +27,9 @@ You can find more help on the [ioio-users discussion group](https://groups.googl
 - [SPI](/ytai/ioio/wiki/SPI)
 - [TWI](/ytai/ioio/wiki/TWI)
 - [The IOIO Manager Application](/ytai/ioio/wiki/The-IOIO-Manager-Application) - a guide on using the Android application that lets you upgrade the firmware on your board.
+
+### Connectivity
+- [IOIO Over Bluetooth](/ytai/ioio/wiki/IOIO-Over-Bluetooth)
 - [IOIO Over OpenAccessory (Beta)](/ytai/ioio/wiki/IOIO-Over-OpenAccessory-Beta)
 
 ## Developer Documentation
