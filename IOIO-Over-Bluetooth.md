@@ -16,6 +16,11 @@ The application code required to use IOIO over Bluetooth does not need to change
 This feature uses code from the [**btstack Open-Source Project**](http://code.google.com/p/btstack/). This is an excellent library, especially suited for embedded devices, which enabled delivery of this feature in a timely manner.
 Special thanks go to **Matthias Ringwald**, the owner of btstack, for his wonderful code and time spent on supporting this integration!
 
+## Upgrade Instructions
+This is a step-by-step video explaining how to upgrade your existing IOIO to support Bluetooth:
+
+<a href="http://youtu.be/eUKAPP63QtU" target="_blank"><img src="https://lh4.googleusercontent.com/-IhncmZ5SBXA/Tqg9JwlYviI/AAAAAAAAXOc/UMpgVVOx9kQ/s638/UpgradeVideo.png"></a>
+
 ## Usage
 ### Firmware
 Use [the IOIO Manager application](The-IOIO-Manager-Application) in order to upgrade both the bootloader and the application-layer firmware. You will need bootloader V3.0 or greater and application V3.10 or greater. Both are available from [the Downloads page](Downloads). The bootloader has to be upgraded first. As a shortcut, an image bundle which includes both is provided. Note, however, that this process is slower than upgrading the bootloader first and then using it to upgrade the application.
