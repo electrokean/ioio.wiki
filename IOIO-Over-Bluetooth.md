@@ -42,6 +42,6 @@ If you have Android version less than 10 (2.3.3), you may be required to enter t
 
 ### Caveats
 
-- Multi-IOIO support has not been thoroughly tested. If problems are found, they will hopefully be addressed down the road.
+- Multi-IOIO support has not been thoroughly tested. If problems are found, they will hopefully be addressed down the road. It is already known that when using more than one Bluetooth device simultaneously (as opposed to one Bluetooth and one ADB) there may be connection problems. Specifically, make sure your Android device is only **paired** to a single IOIO if you want problem-free connection. Otherwise, IOIO will try to establish a connection to every paired device and these attempts alone seem to be interfering with existing connections.
 - The latency over Bluetooth is significantly higher than of wired connections (order of 10's of ms).
 - The bandwidth (data rate) of Bluetooth is significantly lower than of wired connections (order of 10's of KB/sec). In practice, this means that bandwidth consuming features (e.g. Analog Input) may not work 100% smoothly. There is a plan to enable programmatic reduction of the analog sample rate in order to mitigate this limitation.
