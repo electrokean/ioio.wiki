@@ -14,7 +14,7 @@ The IOIO board contains the following components:
 9.  **mclr pin**: Not normally used. Its purpose is for programming new bootloader firmware on the IOIO board.
 10. **Charge current trimmer (CHG)**: Adjusts the amount of charge current supplied on the VBUS line of the USB to the Android device. Turning in the (+) direction increases charge current.
 
-![IOIO Board](https://lh5.googleusercontent.com/_LxebaUxx8xw/TbrErR3lCOI/AAAAAAAAToM/WA3nUCUOFk4/pins.jpg)
+![IOIO Board](https://lh5.googleusercontent.com/-dAgdZpZlclI/TbrErR3lCOI/AAAAAAAAToM/eVn3WReS_ps/s599/pins.jpg)
 
 ## I/O Pins
 The I/O pins are the essence of the IOIO. They are used to connect to external circuits using different interfaces.
