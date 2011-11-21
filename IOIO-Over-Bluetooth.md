@@ -36,7 +36,7 @@ In order for your application to be able to identify your IOIO boards within ran
 - Power your IOIO board and attach the Bluetooth dongle to it.
 - On your Android device, go to Settings > Wireless & networks > Bluetooth settings menu. Make sure Bluetooth is enabled by checking the top box. Then hit "Scan for devices".
 - You should see a device called `IOIO (xx:xx)`, where `xx:xx` are the last 4 digits of your IOIO's address. If you have more than one IOIO, each one will have a different address, making it possible to distinguish between them. The address comes from the dongle and not from the IOIO, so if you swap two dongles, the addresses will go with the dongles and not with the IOIOs.
-- Click the IOIO in order to pair. You will be asked for a PIN code. Enter **4545** (which is, by the way, what you get if you dial IOIO on a phone).
+- Click the IOIO in order to pair. You will be asked for a PIN code. Enter **4545**.
 - Your IOIO is now paired, until you manually Unpair it (by long clicking the device from the same screen).
 
 ### Establishing a Connection
