@@ -27,10 +27,10 @@ Having said all that, in practice, this mode works very well and give some nice 
 ## Downloading the Required Software
 A zip file containing all the required software is here: <https://github.com/ytai/ioio/raw/adk/release/ADK_Beta.zip><br>
 If you're interested in the source code, it is all on the [adk branch of the repository](https://github.com/ytai/ioio/tree/adk).<br>
-If you want to return to the original firmware / software, it is all here: <https://github.com/ytai/ioio/raw/adk/release/IOIO-V10.zip>
+If you want to return to the original firmware / software, download the latest version from [the Downloads page](Downloads).
 
 ## Installing The Firmware
-For this you will need either a programmer, such as the PICKit3. A PICKit2 can be easily hacked to support the required chip. If anyone's interested, drop a note on the [ioio-users list](https://groups.google.com/forum/#!forum/ioio-users). You'll also need a programming software on your PC, such as [this one](http://ww1.microchip.com/downloads/en/DeviceDoc/PICkit_3_Programmer_1_0_Setup_A.zip) (Windows only).
+For this you will need a programmer, such as the PICKit3. A PICKit2 can be easily hacked to support the required chip. If anyone's interested, drop a note on the [ioio-users list](https://groups.google.com/forum/#!forum/ioio-users). You'll also need a programming software on your PC, such as [this one](http://ww1.microchip.com/downloads/en/DeviceDoc/PICkit_3_Programmer_1_0_Setup_A.zip) (Windows only).
 
 You need to connect 5 wires from the programmer to the IOIO board:
 
@@ -42,9 +42,9 @@ You need to connect 5 wires from the programmer to the IOIO board:
 
 You you're using a PICKit, the pins on the 6-wire connector or the programmer are exactly in the order above, starting at the pin marked with an arrow and leaving the last pin unconnected.
 
-Use the programming software to flash the file `SPRK0015.hex`, found in the `firmware` directory of [the zip you downloaded earlier](https://github.com/ytai/ioio/raw/adk/release/ADK_Beta.zip).
+Use the programming software to flash the file `SPRK0015.hex` or `SPRK0016.hex' (depending on your board version), found in the `firmware` directory of [the zip you downloaded earlier](https://github.com/ytai/ioio/raw/adk/release/ADK_Beta.zip).
 
-To go back to the stock firmware, flash the file `bl_and_app_V15.hex`, found in the `firmware` directory of [the official release zip](https://github.com/ytai/ioio/raw/adk/release/IOIO-V10.zip).
+To go back to the stock firmware, download the latest version from [the Downloads page](Downloads).
 
 If at this point you power the IOIO and connect it to your Android, you'll get a message about the IOIO being connected and be sent to a link on this Wiki site. This message will go away as soon as you install an application which advertises itself to be working with IOIO, and replaced with a message asking you which app you want to start.
 
