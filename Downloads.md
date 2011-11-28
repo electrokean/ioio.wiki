@@ -9,8 +9,8 @@ For information on how to install firmware images on your board, please refer to
 
 <!-- ******************* VERSION 3.10 ********************** -->
 <tr>
-  <td>3.10</td>
-  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0310.zip">App-IOIO0310.zip</a></td>
+  <td>3.11</td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0311.zip">App-IOIO0311.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0310.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0310.ioioapp"></a>
   </td>
@@ -26,6 +26,7 @@ For information on how to install firmware images on your board, please refer to
     <ul>
       <li>Added support for Bluetooth dongles.</li>
       <li>Added support for multi-IOIO applications.</li>
+      <li><b>Note</b>: Upgrade ADT and SDK tools to V15 in order to use the Android software.</li>
     </ul>
   </td>
 </tr>
