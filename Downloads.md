@@ -108,6 +108,32 @@ For information on how to install firmware images on your board, please refer to
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
 
+<!-- ******************* VERSION 3.1 + App 3.11 ********************** -->
+<tr>
+  <td>3.1 + App V3.11 (<b>Release Candidate</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0301-App-IOIO0311.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0301-App-IOIO0311.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0301-App-IOIO0311.zip">Boot-IOIO0301-App-IOIO0311.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>A unified image containing Bootloader V3.1 and App V3.11. No new functionality here - just a shortcut.</li>
+      <li>Fix handling of composite USB devices.</li>
+    </ul>
+  </td>
+</tr>
+
 <!-- ******************* VERSION 3.0 + App 3.10 ********************** -->
 <tr>
   <td>3.0 + App V3.10</td>
