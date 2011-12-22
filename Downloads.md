@@ -33,7 +33,7 @@ For information on how to install firmware images on your board, please refer to
 
 <!-- ******************* VERSION 3.2 ********************** -->
 <tr>
-  <td>3.2</td>
+  <td>3.02</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0302.zip">App-IOIO0302.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0300.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0300.ioioapp"></a>
