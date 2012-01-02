@@ -7,12 +7,12 @@ For information on how to install firmware images on your board, please refer to
 
 <tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
 
-<!-- ******************* VERSION 3.10 ********************** -->
+<!-- ******************* VERSION 3.11 ********************** -->
 <tr>
-  <td>3.11</td>
+  <td>3.11 (<b>recommended</b>)</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0311.zip">App-IOIO0311.zip</a></td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0310.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0310.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0311.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0311.ioioapp"></a>
   </td>
   <td>
     <ul>
@@ -26,12 +26,13 @@ For information on how to install firmware images on your board, please refer to
     <ul>
       <li>Added support for Bluetooth dongles.</li>
       <li>Added support for multi-IOIO applications.</li>
-      <li><b>Note</b>: Upgrade ADT and SDK tools to V15 in order to use the Android software.</li>
+      <li>USB layer overhaul - fixes many issue with Android device compatibility.</li>
+      <li><b>Note</b>: Upgrade ADT and SDK tools to V15+ in order to use the Android software.</li>
     </ul>
   </td>
 </tr>
 
-<!-- ******************* VERSION 3.2 ********************** -->
+<!-- ******************* VERSION 3.02 ********************** -->
 <tr>
   <td>3.02</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0302.zip">App-IOIO0302.zip</a></td>
@@ -108,9 +109,9 @@ For information on how to install firmware images on your board, please refer to
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
 
-<!-- ******************* VERSION 3.1 + App 3.11 ********************** -->
+<!-- ******************* VERSION 3.01 + App 3.11 ********************** -->
 <tr>
-  <td>3.1 + App V3.11 (<b>Release Candidate</b>)</td>
+  <td>3.01 + App V3.11 (<b>recommended</b>)</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0301-App-IOIO0311.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0301-App-IOIO0311.ioioimg"></a>
   </td>
@@ -128,45 +129,20 @@ For information on how to install firmware images on your board, please refer to
   </td>
   <td>
     <ul>
-      <li>A unified image containing Bootloader V3.1 and App V3.11. No new functionality here - just a shortcut.</li>
+      <li>A unified image containing Bootloader V3.01 and App V3.11. No new functionality here - just a shortcut.</li>
       <li>Fix handling of composite USB devices.</li>
     </ul>
   </td>
 </tr>
 
-<!-- ******************* VERSION 3.0 + App 3.10 ********************** -->
+<!-- ******************* VERSION 3.01 ********************** -->
 <tr>
-  <td>3.0 + App V3.10</td>
+  <td>3.01</td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0300-App-IOIO0310.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0300-App-IOIO0310.ioioimg"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0301.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0301.ioioimg"></a>
   </td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0300-App-IOIO0310.zip">Boot-IOIO0300-App-IOIO0310.zip</a>
-  </td>
-  <td>
-    <ul>
-      <li>SPRK0012</li>
-      <li>SPRK0013</li>
-      <li>SPRK0014</li>
-      <li>SPRK0015</li>
-      <li>SPRK0016</li>
-    </ul>
-  </td>
-  <td>
-    <ul>
-      <li>A unified image containing Bootloader V3.0 and App V3.10. No new functionality here - just a shortcut.</li>
-    </ul>
-  </td>
-</tr>
-
-<!-- ******************* VERSION 3.0 ********************** -->
-<tr>
-  <td>3.0</td>
-  <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0300.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0300.ioioimg"></a>
-  </td>
-  <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0300.zip">Boot-IOIO0300.zip</a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0301.zip">Boot-IOIO0301.zip</a>
   </td>
   <td>
     <ul>
@@ -180,6 +156,7 @@ For information on how to install firmware images on your board, please refer to
   <td>
     <ul>
       <li>The application now manages its own connection. The bootloader relies on ADB for application firmware updates.</li>
+      <li>USB layer overhaul - fixes many issue with Android device compatibility.</li> 
     </ul>
   </td>
 </tr>
