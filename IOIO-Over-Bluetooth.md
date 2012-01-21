@@ -7,6 +7,7 @@ Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android 
 - <http://www.dealextreme.com/p/mini-bluetooth-v3-0-usb-2-0-dongle-71248>
 - <http://www.dealextreme.com/p/bluetooth-2-0-usb-dongle-with-antenna-7>
 - <http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631>
+- <http://www.amazon.com/gp/product/B0013L8APW/ref=oh_o02_s00_i00_details>
 
 The application code required to use IOIO over Bluetooth does not need to change when using `AbstractIOIOActivity`. Existing applications will need to be re-built against the new libraries according to the instructions below.
 
