@@ -7,6 +7,32 @@ For information on how to install firmware images on your board, please refer to
 
 <tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
 
+https://github.com/ytai/ioio/raw/open-accessory/release/firmware/application/App-IOIO0321.ioioapp
+<!-- ******************* VERSION 3.21 ********************** -->
+<tr>
+  <td>3.21 (<b>release candidate</b>)</td>
+  <td><a href="https://github.com/ytai/ioio/raw/open-accessory/release/software/App-IOIO0321.zip">App-IOIO0321.zip</a></td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/open-accessory/release/firmware/application/App-IOIO0321.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fopen-accessory%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0321.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0021</li>
+      <li>IOIO0022</li>
+      <li>IOIO0023</li>
+    </ul>
+    (Bootloader V3.x)
+  </td>
+  <td>
+    <ul>
+      <li>Open Accessory support.</li>
+      <li>IOIOLib refactoring.</li>
+      <li>Minor API change: AbstractIOIOActivity moved to ioio.lib.android.</li>
+      <li>AbstractIOIOActivity connects/disconnects in onStart/onStop.</li>
+      <li>Some fixes to UART.</li>
+    </ul>
+  </td>
+</tr>
 <!-- ******************* VERSION 3.11 ********************** -->
 <tr>
   <td>3.11 (<b>recommended</b>)</td>
