@@ -1,4 +1,5 @@
 # Release Notes
+<span id="App-IOIO0322"/>
 ## Application V3.22 (App-IOIO0322)
 ### API Changes
 * Added buffered reading to `AnalogInput`. Allows reading acquired samples one by one.
