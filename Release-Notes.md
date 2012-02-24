@@ -1,4 +1,5 @@
 # Release Notes
+<div id="App-IOIO0322">
 ## Application V3.22 (App-IOIO0322)
 ### API Changes
 * Added buffered reading to `AnalogInput`. Allows reading acquired samples one by one.
@@ -16,3 +17,4 @@
 * `DigitalOutput.write()` will now silently ignore the operation if writing the same value as the last written value. This is merely an optimization, but may result in performance boost for applications doing high-rate digital output.
 * In `IOIOActivity` (and `AbstractIOIOActivity`) IOIO connection is opened / closed in `onStart()` / `onStop()` and not it `onResume()` / `onPause()` as it used to.
 * Fixed several bugs in `Uart`. Most notably, it now works OK with `BufferedReader`, and its `InputStream.read()` will exit cleanly with a -1 return value when calling `Uart.close()`.
+</div>
