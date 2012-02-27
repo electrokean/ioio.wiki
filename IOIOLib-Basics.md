@@ -78,6 +78,32 @@ A hard reset is performed by calling:
 
     ioio.hardReset();
 
+### Batching Operations
+In some cases, your application uses a high rate of write operations to the IOIO. An example might be changing a bunch of digital outputs immediately one after the other to achieve a parallel-like interface. Doing these operations naively, will cause a message to be sent to the IOIO for every operation. Every such message incurs a certain latency and this latency adds up and may become significant for large amount of writes and latency-sensitive applications.
+
+For that purpose, an optimization method is available in the `IOIO` interface, which enables grouping a number of such write operations into a single message that is sent to the IOIO, thus taking the latency hit only once per group rather than once per operation. This is strictly an advanced optimization and will not change functionality. It is recommended to use this technique only after everything works *without* it and improving latency is desired. Note that trying to group operations that block until response from the IOIO is obtained (such as SPI or TWI `writeRead()`) will hang your thread!
+
+Grouping is achieved simply by surrounding your group of write operations with a
+
+    ioio.beginBatch()
+
+and
+
+    ioio.endBatch()
+
+calls. The former will cause the IOIO instance to delay all messages until the latter is called. Note that this is strictly a hint. The IOIO instance may decide to send a message nevertheless, if, for example, the buffered messages become too long. Also note that it is legal to nest such batch blocks. The messages to the IOIO will be delayed until the outermost block exits.
+
+Take extra care about ending a batch cleanly in the presence of exceptions. Possibly, put it in a `finally` block immediately surrounding all the block contents, such as:
+
+    ioio.beginBatch();
+    try {
+      pin1.write(false);
+      pin2.write(true);
+      ...
+    } finally {
+      ioio.endBatch();
+    }
+
 ## Using the `IOIOActivity` Class and Other Application-level Utilities
 
 > **Note**: If you're looking for the old documentation of the now-deprecated `AbstractIOIOActivity` class, they are [here](Using-AbstractIOIOActivity-(deprecated\)). It is recommended that you switch to `IOIOActivity` - the migration process is close to trivial.
