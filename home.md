@@ -22,6 +22,7 @@ You can get answers to questions and get news about IOIO on the [ioio-users disc
 
 ### Software
 - [Downloads](/ytai/ioio/wiki/Downloads) - this page has links to download all the software and firmware you'll need for development.
+- [Release Notes](/ytai/ioio/wiki/Release-Notes) - see that change log of the various versions of the software and firmware.
 - [IOIOLib Basics](/ytai/ioio/wiki/IOIOLib-Basics) - overview of IOIOLib, the `IOIO` interface and utilities.
 - [Digital I/O](/ytai/ioio/wiki/Digital-IO)
 - [Analog Input](/ytai/ioio/wiki/Analog-Input)
