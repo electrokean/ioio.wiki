@@ -25,6 +25,9 @@ We're only going to cover usage with Eclipse here, with the assumption that user
 The `IOIO` interface is the heart of the IOIOLib. An instance of this interface represents a physical IOIO board, and through its methods you can control its various functions, such as reading or writing values to individual physical pins.
 
 ### Creating a `IOIO` Instance and Establishing a Connection
+
+> **Note**: It is not very common to have to create the IOIO instance yourself. Refer to the utility classes described in the section below for a simpler, more common usage.
+
 In order to create an instance of `IOIO`, you should use the `IOIOFactory.create()` method.
 Simply call:
 
@@ -75,29 +78,71 @@ A hard reset is performed by calling:
 
     ioio.hardReset();
 
-## Using the `AbstractIOIOActivity` Utility
+## Using the `IOIOActivity` Class and Other Application-level Utilities
+
+> **Note**: If you're looking for the old documentation of the now-deprecated `AbstractIOIOActivity` class, they are [here](Using-AbstractIOIOActivity-(deprecated\)). It is recommended that you switch to `IOIOActivity` - the migration process is close to trivial.
+
+### IOIOActivity and IOIOService
+
 Very often IOIO-based applications will have the following traits:
 
-- A single thread is dedicated to creating the `IOIO` instance, establishing connection and then controlling the IOIO. This is possibly done while communicating with other threads, such as the UI thread.
-- This thread will be created in `onResume()` and aborted in `onPause()` of an `Activity`.
+- A single thread is dedicated to creating the `IOIO` instance, establishing connection and then controlling the IOIO. This is possibly done while communicating with other threads, such as the UI thread. In more advanced scenarios, one thread will be created per-possible communication channel, such as USB, Bluetooth, etc.
+- If the connection drops (as a result of a physical disconect), create a new IOIO instance and try to reconnect.
+- This thread will be created in `onStart()` and aborted in `onStop()` of an `Activity`, or similarly when a certain aspect of the application state is "started" and "stopped", in case of a non-`Activity` application.
 - Aborting the thread involves disconnecting from the IOIO or otherwise cancelling an on-going attempt to connect.
 - In this thread, there will be some operations done once, right after a connection is established. Typically, these will include creating sub-instances of the `IOIO` object, by calling some of the `openXYZ()` methods.
 - Then, there will be on-going tasks done repetitively.
+- And finally, we may want to do some operations when the connection is lost or when some problem is detected.
 
-While this behavior surely doesn't cover every possible application, it does cover quite a few of them. So in order to save the boiler-plate code for achieving just that, a utility class has been created, called `AbstractIOIOActivity`, under the `ioio.util` package. This is simply an abstract class, extending `Activity` which does exactly what's written above.
+While this behavior surely doesn't cover every possible application, it does cover quite a few of them. So in order to save the boiler-plate code for achieving just that, a utility class has been created, called `IOIOActivity`, under the `ioio.lib.util.android` package. This is simply an abstract class, extending `Activity` which does exactly what's written above.
 
 It leaves you, the application author, to:
 
-- Create your `Activity` class by extending  `AbstractIOIOActivity`.
-- Create a (possibly inner-) `IOIOThread` class extending `AbstractIOIOActivity.IOIOThread`.
-- In your thread class, implement the `setup()` method, which gets called once the IOIO connection is established. It should use the `ioio_` field as its `IOIO` instance.
-- In addition, implement the `loop()` method, which gets called repetitively as long as IOIO is connected. It should use the `ioio_` field as its `IOIO` instance.
-- Let any `ConnectionLostException` get thrown from either of these methods - it will be caught and properly handled automatically.
-- Finally, implement the `createIOIOThread()` method in your main class, which simply returns a new instance of your thread class.
+- Create your `Activity` class by extending  `IOIOActivity`.
+- Create a (possibly inner-, possibly inline-) "Looper" class implementing the `IOIOLooper` interface. You can extend `BaseIOIOLooper` for some convenience of having the `IOIO` instance stored as a protected field.
+- In your Looper class, implement the `setup()` method, which gets called once the IOIO connection is established. It could use the `ioio_` field as its `IOIO` instance.
+- In addition, implement the `loop()` method, which gets called repetitively as long as IOIO is connected. It could use the `ioio_` field as its `IOIO` instance.
+- You may let any `ConnectionLostException` or `InterruptedException` get thrown from either of these methods - it will be caught and properly handled automatically, causing abortion of the IOIO connection and the thread running your Looper.
+- You may implement the `disconnected()` method for operations that should be done when the connection is lost. This method may no longer use the `ioio_` instance, as it is already invalid. But it is still very useful, for example, for disabling some of the GUI widgets, or presenting a message to your user.
+- You may implement the `incompatible()` method if you want to somehow handle the case when a IOIO whose firmware version is incompatible with the version of IOIOLib your application was compiled against. Again, this is useful mainly for presenting an informative message to the user.
+- Finally, implement the `createIOIOLooper()` method in your main class, which simply returns a new instance of your Looper class.
 
-The HelloIOIO example, provided along with IOIOLib, is a good example of using `AbstractIOIOActivity`.
+The HelloIOIO example, provided along with IOIOLib, is a good example of using `IOIOActivity`. Here's a snippet of this example:
+
+    public class MainActivity extends IOIOActivity {
+    	...
+    	class Looper extends BaseIOIOLooper {
+    		private DigitalOutput led_;
+    
+    		@Override
+    		protected void setup() throws ConnectionLostException {
+    			led_ = ioio_.openDigitalOutput(0, true);
+    		}
+    
+    		public void loop() throws ConnectionLostException {
+    			led_.write(!button_.isChecked());
+    			try {
+    				Thread.sleep(100);
+    			} catch (InterruptedException e) {
+    			}
+    		}
+    	}
+    
+    	@Override
+    	protected IOIOLooper createIOIOLooper() {
+    		return new Looper();
+    	}
+    }
+
+Similarly, there is a `IOIOService` base class, which simplifies authoring a service that uses IOIO. Check out the Javadocs of this class, or the HelloIOIOService example.
+
+### Advanced Use-Cases
+
+In more advanced cases, extending either of the aforementioned classes is not an option. But you may still want to have the basic behavior of the framework mentioned above. This can be achieved using the `IOIOAndroidApplicationHelper` class, found in the `ioio.lib.util.android` package. This class is typically not extended, but rather used as a field of your class. The rules for using it are: call `create()` after construction. Call `start()` and `stop()` alternately whenever you want to start/stop the threads used for IOIO operations. Finally, call `destroy()`. FYI, internally, both `IOIOActivity` and `IOIOService` use this class.
+
+If you want to use this behavior outside the scope of Android, `ioio.lib.util.IOIOApplicationHelper` is your friend, since it is platform independent. But take into account that some Android-specific functionality (such as open-accessory) would not work when using this class, so it is not recommended for direct usage for Android applications.
 
 ### Multi-IOIO Applications
-`AbstractIOIOActivity` supports writing applications with multiple IOIO boards connected. Each can connect over one of the available connection channels (e.g. USB, Bluetooth). In such a case, `AbstractIOIOActivity` will call your `createIOIOThread()` once for every possible connection channel. Your implementation can then create a thread for each IOIO, or possibly return `null` if the given channel is irrelevant. In order to distinguish between the different channels (e.g. in order to refuse creation for some connection types), implement `createIOIOThread(String, Object[])` instead. The arguments will provide information on the connection types.
+`IOIOActivity` and the other utilities support writing applications with multiple IOIO boards connected. Each can connect over one of the available connection channels (e.g. USB, Bluetooth). In such a case, `IOIOActivity` will call your `createIOIOLooper()` once for every possible connection channel. Your implementation can then create a looper for each IOIO, or possibly return `null` if the given channel is irrelevant. In order to distinguish between the different channels (e.g. in order to refuse creation for some connection types), implement `createIOIOLooper(String, Object)` instead. The arguments will provide information on the connection types.
 
-For more information, please see the Javadocs of `AbstractIOIOActivity`.
+For more information, please see the Javadocs of `IOIOActivity`.
