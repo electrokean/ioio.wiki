@@ -1,4 +1,7 @@
 # IOIO Over OpenAccessory Beta
+
+<b><font color="red">As of IOIO firmware V3.21, OpenAccessory is no longer in Beta and is officially supported! The usage is slightly different (and simpler!) than the description below. This page is only kept here for backward reference. Please refer to [the updated page](IOIO-Over-OpenAccessory).</font></b>
+
 OpenAccessory (commonly known as ADK) is a new (as of May 2011) protocol developed by Google, which enables a hack-free connection of peripherals to Android devices. The protocol is supported in Android 2.3.4 and higher.
 Naturally, it makes sense for IOIO to communicate with the Android device using this protocol now that it is available, avoiding the need for running the Android device with USB debugging enabled. In addition, the ADK connection also has some performance gains over ADB.
 
