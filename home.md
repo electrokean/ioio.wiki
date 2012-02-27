@@ -34,7 +34,7 @@ You can get answers to questions and get news about IOIO on the [ioio-users disc
 
 ### Connectivity
 - [IOIO Over Bluetooth](/ytai/ioio/wiki/IOIO-Over-Bluetooth)
-- [IOIO Over OpenAccessory (Beta)](/ytai/ioio/wiki/IOIO-Over-OpenAccessory-Beta)
+- [IOIO Over OpenAccessory](/ytai/ioio/wiki/IOIO-Over-OpenAccessory)
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
