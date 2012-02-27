@@ -1,11 +1,12 @@
 # Release Notes
 ## Application V3.22 (App-IOIO0322)
 ### API Changes
-* Added buffered reading to `AnalogInput`. Allows reading acquired samples one by one.
-* Added batch operations to the `IOIO` interface. This allows the client to group several write operations together, thus reducing latency and jitter.
+* Added buffered reading to `AnalogInput`. Allows reading acquired samples one by one. More details on the [Analog Input page](Analog-Input).
+* Added batch operations to the `IOIO` interface. This allows the client to group several write operations together, thus reducing latency and jitter. Read more on the [IOIOLib Basics page](IOIOLib-Basics), in the section called "Batching Operations".
 * `ioio.lib.util.AbstractIOIOActivity` is now deprecated. Clients should move to `ioio.lib.util.android.IOIOActivity`. The latter is similar, but not identical. Notably, `IOIOThread` has been replaced by `IOIOLooper`, which is an interface. Likewise, `createIOIOThread()` is now `createIOIOLooper()`. The implementation of this interface is encouraged to use `ioio.lib.util.BaseIOIOLooper` as a base class. Converting from the old style to the new style should be trivial. See the example projects as reference.
 * Added `ioio.lib.util.android.IOIOService`, which serves as a base class for creating Android services using IOIO.
 * Added `ioio.lib.util.IOIOApplicationHelper`, which can be used by clients that need a different model than the Activity or Service above.
+* Read more about the new utilities API on the [IOIOLib Basics page](IOIOLib-Basics), in the section called "Using the Application-Level Utilities".
 * Added `IOIO.getState()` for querying the connection state.
 
 ### Other Changes
