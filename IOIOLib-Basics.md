@@ -104,7 +104,7 @@ Take extra care about ending a batch cleanly in the presence of exceptions. Poss
       ioio.endBatch();
     }
 
-## Using the `IOIOActivity` Class and Other Application-level Utilities
+## Using the Application-Level Utilities
 
 > **Note**: If you're looking for the old documentation of the now-deprecated `AbstractIOIOActivity` class, they are [here](Using-AbstractIOIOActivity-(deprecated\)). It is recommended that you switch to `IOIOActivity` - the migration process is close to trivial.
 
