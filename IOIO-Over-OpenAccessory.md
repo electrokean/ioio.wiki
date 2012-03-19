@@ -7,7 +7,7 @@ Naturally, it makes sense for IOIO to communicate with the Android device using 
 
 The OpenAccessory-enabled firmware and software support OpenAccessory <b>in addition to</b> ADB. Both will know how to "do the right thing" and use ADB whenever appropriate.
 
-Both ADB and OpenAccessory are based on a USB connection. The IOIO firmware is built in such a way that if an Android device is connected, on which ADB is enabled, ADB will be used. If OpenAccessory is supported, OpenAccessory will be used. If both are available, ADB wins, and the Android-IOIO communication will use ADB (although it is possible that an OpenAccessory link will be created, but not used, at the same time). So you should be aware that <b>in order to use OpenAccessory you should switch USB debugging off</b>.
+Both ADB and OpenAccessory are based on a USB connection. The IOIO firmware is built in such a way that if an Android device is connected, on which ADB is enabled, ADB will be used. If OpenAccessory is supported, OpenAccessory will be used. If both are available, ADB wins, and the Android-IOIO communication will use ADB. So you should be aware that <b>in order to use OpenAccessory you should switch USB debugging off</b>.
 
 As you'll see below, your Android application also needs to be built in a certain way in order to be able to use OpenAccessory. Luckily, changing an existing IOIO application to use OpenAccessory a technical and very simple process.
 
