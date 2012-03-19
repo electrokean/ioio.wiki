@@ -6,12 +6,12 @@ For information on how to install firmware images on your board, please refer to
 <table>
 
 <tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
-<!-- ******************* VERSION 3.22 ********************** -->
+<!-- ******************* VERSION 3.23 ********************** -->
 <tr>
-  <td>3.22 (<b>release candidate</b>)</td>
-  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0322.zip">App-IOIO0322.zip</a></td>
+  <td>3.23 (<b>release candidate</b>)</td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0323.zip">App-IOIO0323.zip</a></td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0322.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0322.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0323.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0323.ioioapp"></a>
   </td>
   <td>
     <ul>
@@ -134,6 +134,58 @@ For information on how to install firmware images on your board, please refer to
 <table>
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
+
+<!-- ******************* VERSION 3.03 + App 3.23 ********************** -->
+<tr>
+  <td>3.03 + App V3.23 (<b>release candidate</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0303-App-IOIO0323.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0303-App-IOIO0323.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0303-App-IOIO0323.zip">Boot-IOIO0303-App-IOIO0323.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>A unified image containing Bootloader V3.03 and App V3.23. See release notes for each of them.</li>
+      <li>Fix handling of composite USB devices.</li>
+    </ul>
+  </td>
+</tr>
+
+<!-- ******************* VERSION 3.03 ********************** -->
+<tr>
+  <td>3.03 (<b>release candidate</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0303.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0303.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0303.zip">Boot-IOIO0303.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>Fixed handling of composite USB devices.</li>
+      <li>Fixed a bug preventing some devices to enumerate after IOIO power-cycle.</li>
+    </ul>
+  </td>
+</tr>
 
 <!-- ******************* VERSION 3.01 + App 3.11 ********************** -->
 <tr>
