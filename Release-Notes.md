@@ -3,9 +3,11 @@
 * Changed behavior of open-accessory: do not attempt to activate open-accessory on a recognized device. That means, among other things, that when ADB is enabled on an Android, open-accessory mode will not be triggered, and the open-accessory dialog will not pop. This fixes some issues where trying to activate open-accessory would cause problems.
 * Synced to latest btstack version.
 * Fixed firmware to build on MPLAB-X 1.10.
+
 ## Bootloader V3.03 (Boot-IOIO0303)
 * Configure the USB device before suspending. The outcome is fix a problem with some devices (Bluetooth dongles, Androids) not working immediately after power-up, but start working after a re-connect.
 * Fixed firmware to build on MPLAB-X 1.10.
+
 ## Application V3.22 (App-IOIO0322)
 ### API Changes
 * Added buffered reading to `AnalogInput`. Allows reading acquired samples one by one. More details on the [Analog Input page](Analog-Input).
