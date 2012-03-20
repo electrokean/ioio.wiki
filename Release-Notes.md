@@ -2,6 +2,7 @@
 ## Application V3.23 (App-IOIO0323)
 * Changed behavior of open-accessory: do not attempt to activate open-accessory on a recognized device. That means, among other things, that when ADB is enabled on an Android, open-accessory mode will not be triggered, and the open-accessory dialog will not pop. This fixes some issues where trying to activate open-accessory would cause problems.
 * Synced to latest btstack version.
+* Improved behavior of missing run-time support for connection types (e.g. Bluetooth, etc.) in IOIOLib. No error will be logged. Graceful handling of no Bluetooth adapter present (e.g. in emulator).
 * Fixed firmware to build on MPLAB-X 1.10.
 
 ## Bootloader V3.03 (Boot-IOIO0303)
