@@ -1,0 +1,24 @@
+* Supported Devices
+
+The following list will show the devices which are tested with IOIO. This page is relatete to the following site: 
+1. [[https://groups.google.com/forum/#!topic/ioio-users/pW0wlUQnlUI][Which devices support IOIO? Please help us make a list!]]
+2. [[http://droidalyzer.com/devices.html][Compatible Devices with Droidalyzer and IOIO]]
+
+** Supported Devices
+*** Google
+|Android Device|Android Version|IOIO Firmware Version|USB Connectivity Confirmed|Bluetooth Confirmed|Comments|
+|---+---+-----|
+|Google Nexus One|2.3.6|3.23|yes|yes||
+|Google Nexus S|4.0.3|3.23|yes|yes||
+|Google Galaxy Nexus|4.0.3|3.23|yes|yes||
+
+*** HTC
+|Android Device|Android Version|IOIO Firmware Version|USB Connectivity Confirmed|Bluetooth Confirmed|Comments|
+|---+---+-----|
+|HTC One X|4.0.3|3.23|yes|yes||
+
+** Unsupported Devices
+
+
+
+## Unsupported Devices
