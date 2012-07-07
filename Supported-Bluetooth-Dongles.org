@@ -1,0 +1,12 @@
+* Supported Bluetooth Dongles
+
+The following list will show which bluetooth dongles were tested and work fine with IOIO.
+
+** Supported Bluetooth Dongles
+|Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|IOIO Firmware Version|Comments|
+|---+---+-----|
+
+
+
+
+## Unsupported Devices
