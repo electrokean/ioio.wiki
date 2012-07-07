@@ -12,6 +12,9 @@ Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android 
 - <http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M>
 - <http://www.frys.com/product/5771862>
 
+An overview in detail can be found on this wiki page:
+[Supported Bluetooth Donges](/ytai/ioio/wiki/Supported-Bluetooth-Dongles)
+
 The application code required to use IOIO over Bluetooth does not need to change when using `AbstractIOIOActivity`. Existing applications will need to be re-built against the new libraries according to the instructions below.
 
 **Note that Bluetooth is supported on Android API level 7 ("2.1-update1") and higher.**
