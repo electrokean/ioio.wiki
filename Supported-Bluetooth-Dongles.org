@@ -5,15 +5,15 @@ The range should be tested like this:
 - Bluetooth dongle and phone are line of side and are oriented to each other
 
 ** Supported Bluetooth Dongles
-|Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware Version|Comments|
+|Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware|IOIO Bootloader|Comments|
 |---+---+-----|
-|Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/bluetooth-2-0-edr-class-1-vista-ready-usb-dongle-100-meter-range-12092][DealExtreme]]|52m|Nexus S|4.0.3|3.23|The best I ever tested|
-|Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|30m|Nexus S|4.0.3|3.23||
-|Mini Bluetooth 2.0 Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-2-0-dongle-24][DealExtreme]]|30m|Nexus S|4.0.3|3.23||
-|Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631][DealExtreme]]|10m|Nexus S|4.0.3|3.23||
-|Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|5m|Nexus S|4.0.3|3.23||
-|Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-16229][DealExtreme]]|5m|Nexus S|4.0.3|3.23||
-|Technaxx BT01 Bluetooth Dongle Class 1|[[http://www.amazon.de/gp/product/B002FRCFIG/ref=oh_details_o01_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23||
+|Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/bluetooth-2-0-edr-class-1-vista-ready-usb-dongle-100-meter-range-12092][DealExtreme]]|52m|Nexus S|4.0.3|3.23|3.03|The best I ever tested|
+|Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|30m|Nexus S|4.0.3|3.23|3.03||
+|Mini Bluetooth 2.0 Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-2-0-dongle-24][DealExtreme]]|30m|Nexus S|4.0.3|3.23|3.03||
+|Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631][DealExtreme]]|10m|Nexus S|4.0.3|3.23|3.03||
+|Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|5m|Nexus S|4.0.3|3.23|3.03||
+|Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-16229][DealExtreme]]|5m|Nexus S|4.0.3|3.23|3.03||
+|Technaxx BT01 Bluetooth Dongle Class 1|[[http://www.amazon.de/gp/product/B002FRCFIG/ref=oh_details_o01_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23|3.03||
 
 
 
@@ -21,14 +21,14 @@ The range should be tested like this:
 ** Unsupported Bluetooth Dongles
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware Version|Comments|
 |---+---+-----|
-|Hama Class 1 Version 3.0 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Class-Version-Bluetooth-Adapter/dp/B003JY3TCU/ref=sr_1_1?ie=UTF8&qid=1341684934&sr=8-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23||
-|Hama Class 1 Version 2.1 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Bluetooth-Adapter-Version-Class1/dp/B001NW4FDM/ref=sr_1_2?ie=UTF8&qid=1341684934&sr=8-2][Amazon]]|N.A.|Nexus S|4.0.3|3.23||
-|Belkin Bluetooth USB plus EDR Adapter, 100m range, v2.1|[[http://www.amazon.co.uk/Belkin-Bluetooth-plus-Adapter-range/dp/B001BRV7JE/ref=sr_1_fkmr0_1?ie=UTF8&qid=1341685357&sr=8-1-fkmr0][Amazon]]|N.A.|Nexus S|4.0.3|3.23||
-|LevelOne BlueCon MDU-0025USB Bluetooth 2.0 Class 1|[[http://www.amazon.co.uk/LevelOne-BlueCon-MDU-0025USB-Bluetooth-Adapter/dp/B000C0V5RK/ref=sr_1_1?s=computers&ie=UTF8&qid=1341685425&sr=1-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23||
-|Gembird BTD-MINI2 mini Bluetooth Dongle (v.2.1, Class I)|[[http://www.amazon.co.uk/Gembird-BTD-MINI2-Mini-Bluetooth-Dongle/dp/B002DTRZY0/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1341685719&sr=1-1-catcorr][Amazon]]|N.A.|Nexus S|4.0.3|3.23||
-|USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.miniinthebox.com/usb-bluetooth-adapter-with-antenna-class-1_p245161.html][MiniInTheBox]]|N.A.|Nexus S|4.0.3|3.23||
+|Hama Class 1 Version 3.0 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Class-Version-Bluetooth-Adapter/dp/B003JY3TCU/ref=sr_1_1?ie=UTF8&qid=1341684934&sr=8-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
+|Hama Class 1 Version 2.1 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Bluetooth-Adapter-Version-Class1/dp/B001NW4FDM/ref=sr_1_2?ie=UTF8&qid=1341684934&sr=8-2][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
+|Belkin Bluetooth USB plus EDR Adapter, 100m range, v2.1|[[http://www.amazon.co.uk/Belkin-Bluetooth-plus-Adapter-range/dp/B001BRV7JE/ref=sr_1_fkmr0_1?ie=UTF8&qid=1341685357&sr=8-1-fkmr0][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
+|LevelOne BlueCon MDU-0025USB Bluetooth 2.0 Class 1|[[http://www.amazon.co.uk/LevelOne-BlueCon-MDU-0025USB-Bluetooth-Adapter/dp/B000C0V5RK/ref=sr_1_1?s=computers&ie=UTF8&qid=1341685425&sr=1-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
+|Gembird BTD-MINI2 mini Bluetooth Dongle (v.2.1, Class I)|[[http://www.amazon.co.uk/Gembird-BTD-MINI2-Mini-Bluetooth-Dongle/dp/B002DTRZY0/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1341685719&sr=1-1-catcorr][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
+|USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.miniinthebox.com/usb-bluetooth-adapter-with-antenna-class-1_p245161.html][MiniInTheBox]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |Tiny Bluetooth 2.0 Wireless Adapter Dongle|[[http://www.dealextreme.com/p/tiny-bluetooth-2-0-wireless-adapter-dongle-vista-supported-14255][DealExtreme]]|5m|Nexus S|4.0.3|3.23|Buggy|
-|mumbi Nano Bluetooth Dongle Mini USB-Adapter Class2 EDR V2.0 100m|[[http://www.amazon.de/gp/product/B002T4E7L8/ref=oh_details_o00_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23|Buggy|
+|mumbi Nano Bluetooth Dongle Mini USB-Adapter Class2 EDR V2.0 100m|[[http://www.amazon.de/gp/product/B002T4E7L8/ref=oh_details_o00_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23|3.03|Buggy|
 
 
 
