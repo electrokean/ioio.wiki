@@ -2,7 +2,7 @@
 
 The following list will show which bluetooth dongles were tested and work fine with IOIO.
 The range should be tested like this:
-- Bluetooth Dongle and phone are line of side and are oriented to each other
+- Bluetooth dongle and phone are line of side and are oriented to each other
 
 ** Supported Bluetooth Dongles
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware Version|Comments|
