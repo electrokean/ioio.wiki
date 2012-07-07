@@ -19,7 +19,7 @@ The range should be tested like this:
 
 
 ** Unsupported Bluetooth Dongles
-|Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware Version|Comments|
+|Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware|IOIO Bootloader|Comments|
 |---+---+-----|
 |Hama Class 1 Version 3.0 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Class-Version-Bluetooth-Adapter/dp/B003JY3TCU/ref=sr_1_1?ie=UTF8&qid=1341684934&sr=8-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |Hama Class 1 Version 2.1 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Bluetooth-Adapter-Version-Class1/dp/B001NW4FDM/ref=sr_1_2?ie=UTF8&qid=1341684934&sr=8-2][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
