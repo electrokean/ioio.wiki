@@ -9,7 +9,7 @@ The following list will show which bluetooth dongles were tested and work fine w
 |Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|30m|Nexus S|4.0.3|3.23||
 |Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631][DealExtreme]]|10m|Nexus S|4.0.3|3.23||
 |Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|5m|Nexus S|4.0.3|3.23||
-|Super Mini Bluetooth 2.0 Adapter Dongle|[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-16229][DealExtreme]]|5m|Nexus S|4.0.3|3.23||
+|Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-16229][DealExtreme]]|5m|Nexus S|4.0.3|3.23||
 
 
 |Technaxx BT01 Bluetooth Dongle Class 1|[[http://www.amazon.de/gp/product/B002FRCFIG/ref=oh_details_o01_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23||
