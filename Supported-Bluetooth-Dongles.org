@@ -26,7 +26,7 @@ The range should be tested like this:
 |Belkin Bluetooth USB plus EDR Adapter, 100m range, v2.1|[[http://www.amazon.co.uk/Belkin-Bluetooth-plus-Adapter-range/dp/B001BRV7JE/ref=sr_1_fkmr0_1?ie=UTF8&qid=1341685357&sr=8-1-fkmr0][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |LevelOne BlueCon MDU-0025USB Bluetooth 2.0 Class 1|[[http://www.amazon.co.uk/LevelOne-BlueCon-MDU-0025USB-Bluetooth-Adapter/dp/B000C0V5RK/ref=sr_1_1?s=computers&ie=UTF8&qid=1341685425&sr=1-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |Gembird BTD-MINI2 mini Bluetooth Dongle (v.2.1, Class I)|[[http://www.amazon.co.uk/Gembird-BTD-MINI2-Mini-Bluetooth-Dongle/dp/B002DTRZY0/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1341685719&sr=1-1-catcorr][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
-|USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.miniinthebox.com/usb-bluetooth-adapter-with-antenna-class-1_p245161.html][MiniInTheBox]]|N.A.|Nexus S|4.0.3|3.23|3.03||
+|USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.miniinthebox.com/usb-bluetooth-adapter-with-antenna-class-1_p245161.html][MiniInTheBox]]|N.A.|Nexus S|4.0.3|3.23|3.03|3.23||
 |Tiny Bluetooth 2.0 Wireless Adapter Dongle|[[http://www.dealextreme.com/p/tiny-bluetooth-2-0-wireless-adapter-dongle-vista-supported-14255][DealExtreme]]|5m|Nexus S|4.0.3|3.23|Buggy|
 |mumbi Nano Bluetooth Dongle Mini USB-Adapter Class2 EDR V2.0 100m|[[http://www.amazon.de/gp/product/B002T4E7L8/ref=oh_details_o00_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23|3.03|Buggy|
 
