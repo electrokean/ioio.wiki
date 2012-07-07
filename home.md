@@ -16,6 +16,7 @@ You can get answers to questions and get news about IOIO on the [ioio-users disc
 - [Read This Before Connecting](/ytai/ioio/wiki/Read-This-Before-Connecting) - a really short must-read for the impatient **to avoid damaging the board**.
 - [IOIO Beginner's Guide](/ytai/ioio/wiki/IOIO-Beginner's-Guide) - a "getting started" step-by-step tutorial for building your first IOIO application.
 - [Supported Devices](/ytai/ioio/wiki/Supported-Devices) - a list of all tested devices. 
+- [Supported Bluetooth Dongles](ytai/ioio/wiki/Supported-Bluetooth-Dongles) - a list of all tested bluetooth dongles. 
 
 ### Hardware
 - [Getting To Know The Board](/ytai/ioio/wiki/Getting-To-Know-The Board) - information about the board and the I/O pins.
