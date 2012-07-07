@@ -17,6 +17,12 @@ The following list will show the devices which are tested with IOIO. This page i
 |---+---+-----|
 |HTC One X|4.0.3|3.23|yes|yes||
 
+*** Samsung
+|Android Device|Android Version|IOIO Firmware Version|USB Connectivity Confirmed|Bluetooth Confirmed|Comments|
+|---+---+-----|
+|Samsung Galaxy S i900|2.3.7|3.23|yes|yes||
+|Samsung Galaxy S III|4.0.4|3.23|yes|yes||
+
 ** Unsupported Devices
 
 
