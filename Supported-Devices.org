@@ -51,6 +51,13 @@ The following list will show the devices which are tested with IOIO. This page i
 |Motorola XYBOARD 10.1|3.2.2|?|?|yes|yes||
 |Motorola XYBOARD 8.2|3.2.2|?|?|yes|yes||
 
+*** Pantech
+|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Pantech Breakout|2.3.3?|?|yes|yes||		
+|Pantech Burst|2.3.5?|?|yes|yes||		
+|Pantech Burst Tablet|3.2.1?|?|yes|yes||		
+
+Pantech Rocket	2.3.4	Yes	Yes	AT&T
 *** Samsung
 |Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
 |---+---+-----|
