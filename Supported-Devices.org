@@ -21,6 +21,7 @@ The following list will show the devices which are tested with IOIO. This page i
 *** Samsung
 |Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
 |---+---+-----|
+|Samsung Galaxy Tab|2.2|all|all|yes|no|no SPP support|
 |Samsung Galaxy S i9000|2.3.7|all|all|yes|yes||
 |Samsung Galaxy S II|2.3.5|-|-|yes|yes||
 |Samsung Galaxy S III|4.0.4|-|-|yes|yes||
