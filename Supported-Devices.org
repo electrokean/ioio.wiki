@@ -18,6 +18,26 @@ The following list will show the devices which are tested with IOIO. This page i
 |HTC One X|4.0.3|3.23|3.03|yes|yes||
 |HTC Desire HD|2.3.5|all|all|yes|no||
 
+*** Motorola
+|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|---+---+-----|
+|Motorola DEFY|2.1|?|?|yes|?||				
+|Motorola Droid|2.2.2|?|?|yes|?||				
+|Motorola Droid 2|2.2 / CyanogenMod 7.1|?|?|yes|?||
+|Motorola Droid 4|2.3.6|?|?|yes|yes||
+|Motorola Droid Bionic|2.3.4|?|?|yes|yes||	
+|Motorola Droid Bionic MAXX|2.3.5|?|?|yes|yes||	
+|Motorola Droid Razr|2.3.5, 2.3.6|?|?|yes|yes||
+|Motorola Droid Razr MAXX|2.3.5|?|?|yes|yes||
+|Motorola Droid X|2.3.7 Cyanmod|?|?|yes|yes||
+|Motorola Droid X2|2.3.4, 2.3.5|?|?|yes|yes||
+|Motorola Milestone|2.2.1|?|?|yes|?||	
+|Motorola Milestone 1|cyanomodgen 7RC11|?|?|yes|?||
+|Motorola Photon 4G|2.3.4|?|?|yes|?||	
+|Motorola Xoom Tablet|3.1|?|?|yes|?||		
+|Motorola XYBOARD 10.1|3.2.2|?|?|yes|yes||
+|Motorola XYBOARD 8.2|3.2.2|?|?|yes|yes||
+
 *** Samsung
 |Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
 |---+---+-----|
