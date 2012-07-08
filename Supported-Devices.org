@@ -87,4 +87,4 @@ The following list will show the devices which are tested with IOIO. This page i
 *** Asus
 |Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
 |---+---+-----|
-|Asus Transformer TF201|4.0.3|?|?|yes|yes||					
+|Asus Transformer TF201|4.0.3|3.11|3.01|yes|yes|USB works through ASUS charge connector only|
