@@ -19,7 +19,7 @@ The range should be tested like this:
 |PPA USB Bluetooth Adapter v2.0 + EDR |[[http://www.frys.com/product/5771862][FRYS]]|?|?|?|?|?||
 |Kinivo BTD-300 Bluetooth 3.0 USB adapter|[[http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M][Amazon]]|?|?|?|?|?||
 |BUD-07B Micro Bluetooth 2.0 + EDR Class 2|[[http://www.amazon.com/gp/product/B0013L8APW][Amazon]]|?|?|?|?|?||
-|Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G|4.0.3|3.11|3.01||
+|Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G|4.0.3|3.11|3.01|Useful red LED|
 
 
 
