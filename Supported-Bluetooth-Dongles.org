@@ -25,6 +25,7 @@ The range should be tested like this:
 ** Unsupported Bluetooth Dongles
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware|IOIO Bootloader|Comments|
 |---+---+-----|
+|ASUS USB-BT211 Mini Bluetooth Dongle|[[http://www.amazon.co.uk/Asus-USB-BT211-Mini-Bluetooth-Dongle/dp/B0033CA2XM][Amazon]]|N.A.|Nexus S|4.0.4|3.23|3.03||
 |Hama Class 1 Version 3.0 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Class-Version-Bluetooth-Adapter/dp/B003JY3TCU/ref=sr_1_1?ie=UTF8&qid=1341684934&sr=8-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |Hama Class 1 Version 2.1 Nano Bluetooth USB Adapter with EDR|[[http://www.amazon.co.uk/Hama-Bluetooth-Adapter-Version-Class1/dp/B001NW4FDM/ref=sr_1_2?ie=UTF8&qid=1341684934&sr=8-2][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |Belkin Bluetooth USB plus EDR Adapter, 100m range, v2.1|[[http://www.amazon.co.uk/Belkin-Bluetooth-plus-Adapter-range/dp/B001BRV7JE/ref=sr_1_fkmr0_1?ie=UTF8&qid=1341685357&sr=8-1-fkmr0][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
