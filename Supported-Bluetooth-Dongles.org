@@ -14,7 +14,11 @@ The range should be tested like this:
 |Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|5m|Nexus S|4.0.3|3.23|3.03||
 |Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-16229][DealExtreme]]|5m|Nexus S|4.0.3|3.23|3.03||
 |Technaxx BT01 Bluetooth Dongle Class 1|[[http://www.amazon.de/gp/product/B002FRCFIG/ref=oh_details_o01_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23|3.03||
-
+|Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-v3-0-usb-2-0-dongle-71248][DealExtreme]]|?|?|?|?|?||
+|DYNAMODE MINI USB BLUETOOTH 100M BT-USB-M2|[[http://www.ebay.co.uk/itm/260963803691][Ebay]]|?|?|?|?|?||
+|PPA USB Bluetooth Adapter v2.0 + EDR |[[http://www.frys.com/product/5771862][FRYS]]|?|?|?|?|?||
+|Kinivo BTD-300 Bluetooth 3.0 USB adapter|[[http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M][Amazon]]|?|?|?|?|?||
+|BUD-07B Micro Bluetooth 2.0 + EDR Class 2|[[http://www.amazon.com/gp/product/B0013L8APW][Amazon]]|?|?|?|?|?||
 
 
 
