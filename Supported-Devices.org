@@ -1,6 +1,6 @@
 * Supported Devices
 
-The following list will show the devices which are tested with IOIO. This page is related to the following site: 
+The following list will show the devices which are tested with IOIO in a alphabetic order. This page is related to the following site: 
 1. [[https://groups.google.com/forum/#!topic/ioio-users/pW0wlUQnlUI][Which devices support IOIO? Please help us make a list!]]
 2. [[http://droidalyzer.com/devices.html][Compatible Devices with Droidalyzer and IOIO]]
 
