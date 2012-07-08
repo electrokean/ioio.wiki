@@ -17,7 +17,7 @@ The following list will show the devices which are tested with IOIO. This page i
 |---+---+-----|
 |HTC Desire HD|2.3.5|all|all|yes|no||
 |HTC Evo|2.3.3|?|?|yes|yes||	
-|HTC MyTouch 4G Slide	2.3.4|?|?|yes|yes||
+|HTC MyTouch 4G Slide|2.3.4|?|?|yes|yes||
 |HTC One X|4.0.3|3.23|3.03|yes|yes||
 |HTC Rezound|2.3.4|?|?|yes|yes||
 |HTC Sensation 4G|2.3.4|?|?|yes|yes||
