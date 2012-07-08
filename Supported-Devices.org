@@ -5,6 +5,11 @@ The following list will show the devices which are tested with IOIO in a alphabe
 2. [[http://droidalyzer.com/devices.html][Compatible Devices with Droidalyzer and IOIO]]
 
 ** Tested Devices
+*** Acer
+|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|---+---+-----|
+|Acer Iconia Tab A100|3.2.1|3.23|3.03|yes|yes||
+
 *** Asus
 |Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
 |---+---+-----|
