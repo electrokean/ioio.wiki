@@ -27,7 +27,12 @@ The [IOIO Exhibition](http://www.youtube.com/playlist?list=PLAE038074BEA394A3&fe
 ### Software
 - [Downloads](/ytai/ioio/wiki/Downloads) - this page has links to download all the software and firmware you'll need for development.
 - [Release Notes](/ytai/ioio/wiki/Release-Notes) - change log of the various versions of the software and firmware.
-- [IOIOLib Basics](/ytai/ioio/wiki/IOIOLib-Basics) - overview of IOIOLib, the `IOIO` interface and utilities.
+- [IOIOLib Basics](/ytai/ioio/wiki/IOIOLib-Basics) - overview of IOIOLib.
+- [IOIOLib Core API](/ytai/ioio/wiki/IOIOLib-Core-API) - introduction to the
+  `IOIO` interface.
+- [IOIOLob Application Framework](/ytai/ioio/wiki/IOIOLib-Application-Framework)
+  - an important set of utilities that simplify IOIO-based application
+    authoring.
 - [Digital I/O](/ytai/ioio/wiki/Digital-IO)
 - [Analog Input](/ytai/ioio/wiki/Analog-Input)
 - [PWM Output](/ytai/ioio/wiki/PWM-Output)

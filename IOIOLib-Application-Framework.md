@@ -1,4 +1,4 @@
-#The IOIO Application Framework
+# IOIOLib Application Framework
 
 This page will introduce you to some basic concepts of authoring IOIO-based applications, using the utilities provided with the IOIO Java-based software bundle. Regardless of wether you are developing Android applications or PC applications, the core IOIO API is exactly the same and the provided application frameworks share many of the concepts and code. We will cover only the application frameworks here, while the core API is covered on this page **INSERT LINK HERE**.
 
@@ -44,6 +44,10 @@ To implement a IOIO-based activity, simply extend the `IOIOActivity` class and i
 
 For advanced use-cases not covered by these utilities (for example if you want your IOIO connection to persist beyond the scope of a single activity, or if you have to have your activity class extend a different super-class), the `IOIOAndroidApplicationHelper` class provides a lower-level framework. You should instantiate this class and pass in the relevant Android events, and in turn, this class will callback on your `createIOIOLooper()` whenever appropriate. You can study the implementation of `IOIOActivity` and `IOIOService`, which use `IOIOAndroidApplicationHelper` under the hood.
 
+For more details, consult the Javadocs of the classes mentioned above.
+
+> **Note**: If you're looking for the old documentation of the now-deprecated `AbstractIOIOActivity` class, they are [here](Using-AbstractIOIOActivity-(deprecated\)). It is recommended that you switch to `IOIOActivity` - the migration process is close to trivial.
+
 ##Creating IOIO-Based Applications on a PC
 
 Controlling the IOIO board from a Java application running on a PC has been introduced with the launch of the IOIO-OTG board and its accompanying software libraries. While mainly intended for IOIO-OTG devices, the original IOIO boards can be used with this library over Bluetooth.
@@ -81,4 +85,5 @@ For a complete example, see the HelloIOIOSwing example, included in the software
 
 For advanced use-cases not covered by the above utilities (e.g. if you want the IOIO connection to be established only at a certain state of your application), the `IOIOPcApplicationHelper` class provides a lower-level framework. You should instantiate this class and call its `start()` and `stop()` methods when you want the IOIO interaction to begin / end. In turn, this class will callback on your `createIOIOLooper()` whenever appropriate. You can study the implementation of `IOIOConsoleApp` and `IOIOSwingApp`, which use `IOIOPcApplicationHelper` under the hood.
 
+For more details, consult the Javadocs of the classes mentioned above.
 
