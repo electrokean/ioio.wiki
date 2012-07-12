@@ -4,11 +4,16 @@ The following list will show which bluetooth dongles were tested and work fine w
 The range should be tested like this:
 - Bluetooth dongle and phone are line of side and are oriented to each other
 
+** Some facts about IOIO and Bluetooth
+1. Some dongles won't work with IOIO. For example if the dongle presents itself as a USB hub.
+1. Some Androids won't work with IOIO over Blueooth. If so, ask the manifacturer if the device supports SPP (Serial Port Profile) and check this list: [[/ytai/ioio/wiki/Supported-Devices][Supported-Devices]]
+1. Some dongles work with one Android device but not with an other. Because of this, please add your tested dongle with all informaiton to this list.
+
 ** Supported Bluetooth Dongles
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware|IOIO Bootloader|Comments|
 |---+---+-----|
-|Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/bluetooth-2-0-edr-class-1-vista-ready-usb-dongle-100-meter-range-12092][DealExtreme]]|52m|Nexus S|4.0.3|3.23|3.03|The best I ever tested|
-|Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|30m|Nexus S|4.0.3|3.23|3.03|the only one with a ceramic antenna|
+|Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/bluetooth-2-0-edr-class-1-vista-ready-usb-dongle-100-meter-range-12092][DealExtreme]]|52m|Nexus S|4.0.3|3.23|3.03|great dongle, robust (different devices)|
+|Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|30m|Nexus S|4.0.3|3.23|3.03|ceramic antenna|
 |Mini Bluetooth 2.0 Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-2-0-dongle-24][DealExtreme]]|30m|Nexus S|4.0.3|3.23|3.03||
 |Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631][DealExtreme]]|10m|Nexus S|4.0.3|3.23|3.03||
 |Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|5m|Nexus S|4.0.3|3.23|3.03||
