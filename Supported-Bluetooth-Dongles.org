@@ -1,13 +1,6 @@
 * Supported Bluetooth Dongles
 
-The following list will show which bluetooth dongles were tested and work fine with IOIO.
-The range should be tested like this:
-- Bluetooth dongle and phone are line of side and are oriented to each other
-
-** Some facts about IOIO and Bluetooth
-1. Some dongles won't work with IOIO. For example if the dongle presents itself as a USB hub.
-1. Some Androids won't work with IOIO over Blueooth. If so, ask the manifacturer if the device supports SPP (Serial Port Profile) and check this list: [[/ytai/ioio/wiki/Supported-Devices][Supported-Devices]]
-1. Some dongles work with one Android device but not with an other. Because of this, please add your tested dongle with all information to this list.
+The following list will show which bluetooth dongles were tested and work with IOIO. For more information see [[/ytai/ioio/wiki/IOIO-Over-Bluetooth][IOIO Over Bluetooth]]
 
 ** Supported Bluetooth Dongles
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware|IOIO Bootloader|Comments|
@@ -27,6 +20,8 @@ The range should be tested like this:
 |BUD-07B Micro Bluetooth 2.0 + EDR Class 2|[[http://www.amazon.com/gp/product/B0013L8APW][Amazon]]|?|?|?|?|?||
 |Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G|4.0.3|3.11|3.01|Useful red LED|
 |Silver Hawk Bluetoothstick 1.2| N.A.|?|LG-P500, Acer A100|?|3.23|3.03|Very old part, eos|
+Range testing conditions:
+- Bluetooth dongle and phone are line of sight and are oriented towards each other.
 
 
 ** Unsupported Bluetooth Dongles
