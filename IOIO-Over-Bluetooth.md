@@ -1,23 +1,12 @@
 #IOIO Over Bluetooth
 
 ## Introduction
-Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android device over Bluetooth connection. This is achieved simply by attaching a standard Bluetooth dongle into the USB jack on the IOIO board. Not every possible dongle has been tested. The following ones have been verified to work:
-
-- <http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866>
-- <http://www.dealextreme.com/p/mini-bluetooth-v3-0-usb-2-0-dongle-71248>
-- <http://www.dealextreme.com/p/bluetooth-2-0-usb-dongle-with-antenna-7>
-- <http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631>
-- <http://www.amazon.com/gp/product/B0013L8APW>
-- <http://www.ebay.co.uk/itm/260963803691>
-- <http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M>
-- <http://www.frys.com/product/5771862>
-
-An overview in detail can be found on this wiki page:
+Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android device over Bluetooth connection. This is achieved simply by attaching a standard Bluetooth dongle into the USB jack on the IOIO board. Not every possible dongle has been tested. Check this wiki page for devices that have been reported to work:
 [Supported Bluetooth Donges](/ytai/ioio/wiki/Supported-Bluetooth-Dongles)
 
 The application code required to use IOIO over Bluetooth does not need to change when using `AbstractIOIOActivity`. Existing applications will need to be re-built against the new libraries according to the instructions below.
 
-**Note that Bluetooth is supported on Android API level 7 ("2.1-update1") and higher.**
+**Note that Bluetooth is only supported on Android API level 7 ("2.1-update1") and higher.**
 
 ## Credits
 This feature uses code from the [**btstack Open-Source Project**](http://code.google.com/p/btstack/). This is an excellent library, especially suited for embedded devices, which enabled delivery of this feature in a timely manner.
@@ -57,3 +46,15 @@ If you have Android version less than 10 (2.3.3), you may be required to enter t
 - Multi-IOIO support has not been thoroughly tested. If problems are found, they will hopefully be addressed down the road. It is already known that when using more than one Bluetooth device simultaneously (as opposed to one Bluetooth and one ADB) there may be connection problems. Specifically, make sure your Android device is only **paired** to a single IOIO if you want problem-free connection. Otherwise, IOIO will try to establish a connection to every paired device and these attempts alone seem to be interfering with existing connections.
 - The latency over Bluetooth is significantly higher than of wired connections (order of 10's of ms).
 - The bandwidth (data rate) of Bluetooth is significantly lower than of wired connections (order of 10's of KB/sec). In practice, this means that bandwidth consuming features (e.g. Analog Input) may not work 100% smoothly. There is a plan to enable programmatic reduction of the analog sample rate in order to mitigate this limitation.
+
+## Troubleshooting
+If you are having trouble with blue tooth, here are some things you can do with your current hardware to fix the problem:
+- Turn up the charge limiting dial.
+- Unpair, restart the phone, pair again.
+- Try pairing from your PC. You should get a serial port. Open a terminal on that port, see if you're getting a handshake message from the IOIO.
+
+### Hardware troubleshooting
+If the above techniques don't work, or don't work well enough, changing the hardware may be the easiest solution.
+- Some dongles won't work with IOIO. For example if the dongle presents itself as a USB hub. See [Supported Bluetooth Donges](/ytai/ioio/wiki/Supported-Bluetooth-Dongles)
+- Some Android versions and devices won't work with IOIO over Blueooth. Check if the device supports SPP (Serial Port Profile) and check this list: [Supported Devices](/ytai/ioio/wiki/Supported-Devices)
+- Some dongles work with one Android device but not with an other. Because of this, please add your tested dongle with all information to the [Supported Bluetooth Donges](/ytai/ioio/wiki/Supported-Bluetooth-Dongles) list.
