@@ -1,8 +1,8 @@
 #IOIO Over Bluetooth
 
 ## Introduction
-Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android device over Bluetooth connection. This is achieved simply by attaching a standard Bluetooth dongle into the USB jack on the IOIO board. Not every possible dongle has been tested. Check this wiki page for devices that have been reported to work:
-[Supported Bluetooth Donges](/ytai/ioio/wiki/Supported-Bluetooth-Dongles)
+Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android device over Bluetooth connection. This is achieved simply by attaching a standard Bluetooth dongle into the USB jack on the IOIO board. Not every possible dongle has been tested. Check this Wiki page for devices that have been reported to work:
+[Supported Bluetooth Dongles](Supported-Bluetooth-Dongles).
 
 The application code required to use IOIO over Bluetooth does not need to change when using `AbstractIOIOActivity`. Existing applications will need to be re-built against the new libraries according to the instructions below.
 
