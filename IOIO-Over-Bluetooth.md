@@ -55,6 +55,6 @@ If you are having trouble with blue tooth, here are some things you can do with 
 
 ### Hardware troubleshooting
 If the above techniques don't work, or don't work well enough, changing the hardware may be the easiest solution.
-- Some dongles won't work with IOIO. For example if the dongle presents itself as a USB hub. See [Supported Bluetooth Donges](/ytai/ioio/wiki/Supported-Bluetooth-Dongles)
-- Some Android versions and devices won't work with IOIO over Blueooth. Check if the device supports SPP (Serial Port Profile) and check this list: [Supported Devices](/ytai/ioio/wiki/Supported-Devices)
-- Some dongles work with one Android device but not with an other. Because of this, please add your tested dongle with all information to the [Supported Bluetooth Donges](/ytai/ioio/wiki/Supported-Bluetooth-Dongles) list.
+- Some dongles won't work with IOIO. For example if the dongle presents itself as a USB hub. See [Supported Bluetooth Dongles](Supported-Bluetooth-Dongles).
+- Some Android versions and devices won't work with IOIO over Blueooth. Check if the device supports SPP (Serial Port Profile) and check this list: [Supported Devices](Supported-Devices).
+- Some dongles work with one Android device but not with an other. Because of this, please add your tested dongle with all information to the [Supported Bluetooth Dongles](Supported-Bluetooth-Dongles) list.
