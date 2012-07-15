@@ -1,4 +1,12 @@
 # Release Notes
+
+## Application V3.24 (App-IOIO0324)
+* Fixed a bug with analog input occasionally giving bogus samples.
+* Fixes a bug with TWI wouldn't accept a null response buffer when the response size is 0.
+
+## Bootloader V3.04 (Boot-IOIO0304)
+* Fixed a bug where the bootloader would hang (stat LED constantly on) whenever connected to an Android without IOIO Manager installed.
+
 ## Application V3.23 (App-IOIO0323)
 * Changed behavior of open-accessory: do not attempt to activate open-accessory on a recognized device. That means, among other things, that when ADB is enabled on an Android, open-accessory mode will not be triggered, and the open-accessory dialog will not pop. This fixes some issues where trying to activate open-accessory would cause problems.
 * Synced to latest btstack version.
