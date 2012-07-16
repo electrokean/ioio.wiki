@@ -21,7 +21,7 @@ The following list will show which bluetooth dongles were tested and work with I
 |Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G|4.0.3|3.11|3.01|Useful red LED|
 |Silver Hawk Bluetoothstick 1.2| N.A.|?|LG-P500, Acer A100|?|3.23|3.03|Very old part, eos|
 Range testing conditions:
-- Bluetooth dongle and phone are line of sight and are oriented towards each other.
+- Bluetooth dongle and phone are line of sight and are oriented towards each other. The range is the maximum distance in which a connection to IOIO is possible.
 
 
 ** Unsupported Bluetooth Dongles
