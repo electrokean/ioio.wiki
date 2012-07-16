@@ -10,7 +10,7 @@ The following list will show which bluetooth dongles were tested and work with I
 |Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631][DealExtreme]]|50m|Nexus One, Nexus S, HTC One X|2.3.6, 4.0.3|3.23|3.03|nice signal quality|
 |Mini Bluetooth 2.0 Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-2-0-dongle-24][DealExtreme]]|49m|Nexus One, Nexus S|2.3.6, 4.0.3|3.23|3.03|big latency at higher distance|
 |Bluetooth USB Dongle (Windows 7 Compatible)| [[http://www.inex.co.th/inexstore/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=433&category_id=25&keyword=Dongle&option=com_virtuemart&Itemid=11][Inex]]|30m|LG-P350, Samsung Galaxy Gio, Google Nexus S, Sony Tablet S|2.3.4, 3.2.1, 4.0.4|3.11, 3.23|3.03||
-|Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|12m|Nexus S|4.0.3|3.23|3.03||
+|Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|12m|Nexus S|4.0.3|3.23|3.03|cheapest!|
 |Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-16229][DealExtreme]]|12m|Nexus S|4.0.3|3.23|3.03||
 |Technaxx BT01 Bluetooth Dongle Class 1|[[http://www.amazon.de/gp/product/B002FRCFIG/ref=oh_details_o01_s00_i00][Amazon]]|12m|Nexus S|4.0.3|3.23|3.03||
 |Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-v3-0-usb-2-0-dongle-71248][DealExtreme]]|?|?|?|?|?||
