@@ -49,6 +49,7 @@ The following list will show the devices which are tested with IOIO in a alphabe
 |Motorola DEFY|2.1|?|?|yes|?||				
 |Motorola Droid|2.2.2|?|?|yes|?||				
 |Motorola Droid 2|2.2 CyanoMod 7.1|?|?|yes|?||
+|Motorola Droid 2 Global|2.3.4|3.23|3.01|yes|yes||
 |Motorola Droid 4|2.3.6|?|?|yes|yes||
 |Motorola Droid Bionic|2.3.4|?|?|yes|yes||	
 |Motorola Droid Bionic MAXX|2.3.5|?|?|yes|yes||	
