@@ -20,6 +20,11 @@ The following list will show which bluetooth dongles were tested and work with I
 |BUD-07B Micro Bluetooth 2.0 + EDR Class 2|[[http://www.amazon.com/gp/product/B0013L8APW][Amazon]]|?|?|?|?|?||
 |Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G|4.0.3|3.11|3.01|Useful red LED|
 |Silver Hawk Bluetoothstick 1.2| N.A.|?|LG-P500, Acer A100|?|3.23|3.03|Very old part, eos|
+|Mini Bluetooth 2.0 USB Dongle|[[http://www.banggood.com/Wholesale-Cute-Mini-Bluetooth-2_0-Usb-Dongle-3-Times-Faster-Adapter-p-38848.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
+|Mini Bluetooth USB 2.0 Adapter V2.0 EDR Dongle|[[http://www.banggood.com/Wholesale-New-Mini-Bluetooth-Usb-2_0-Adapter-V2_0-Edr-Dongle-Wireless-Bluetooth-For-Pc-Computer-p-38118.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
+|MINI USB 3.0 Bluetooth V2.0 EDR Dongle|[[http://www.banggood.com/Wholesale-Mini-Usb-3_0-Bluetooth-V2_0-Edr-Dongle-Wireless-Adapter-p-28010.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
+|Bluetooth 2.0 USB Dongle|[http://www.dealextreme.com/p/bluetooth-2-0-usb-dongle-with-antenna-7][DealExtreme]]|?|Nexus One|2.3.6|3.23|3.03||
+
 Range testing conditions:
 - Bluetooth dongle and phone are line of sight and are oriented towards each other. The range is the maximum distance in which a connection to IOIO is possible.
 
@@ -34,6 +39,7 @@ Range testing conditions:
 |LevelOne BlueCon MDU-0025USB Bluetooth 2.0 Class 1|[[http://www.amazon.co.uk/LevelOne-BlueCon-MDU-0025USB-Bluetooth-Adapter/dp/B000C0V5RK/ref=sr_1_1?s=computers&ie=UTF8&qid=1341685425&sr=1-1][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |Gembird BTD-MINI2 mini Bluetooth Dongle (v.2.1, Class I)|[[http://www.amazon.co.uk/Gembird-BTD-MINI2-Mini-Bluetooth-Dongle/dp/B002DTRZY0/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1341685719&sr=1-1-catcorr][Amazon]]|N.A.|Nexus S|4.0.3|3.23|3.03||
 |USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.miniinthebox.com/usb-bluetooth-adapter-with-antenna-class-1_p245161.html][MiniInTheBox]]|N.A.|Nexus S|4.0.3|3.23|3.03||
+|USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.dealextreme.com/p/usb-2-0-bluetooth-2-0-class-1-wireless-adapter-dongle-100-meters-14484][DealExtreme]]|N.A.|Nexus One|2.3.6|3.23|3.03||
 |Tiny Bluetooth 2.0 Wireless Adapter Dongle|[[http://www.dealextreme.com/p/tiny-bluetooth-2-0-wireless-adapter-dongle-vista-supported-14255][DealExtreme]]|5m|Nexus S|4.0.3|3.23|3.03|Buggy|
 |mumbi Nano Bluetooth Dongle Mini USB-Adapter Class2 EDR V2.0 100m|[[http://www.amazon.de/gp/product/B002T4E7L8/ref=oh_details_o00_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.23|3.03|Buggy|
 
