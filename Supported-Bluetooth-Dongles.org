@@ -23,7 +23,7 @@ The following list will show which bluetooth dongles were tested and work with I
 |Mini Bluetooth 2.0 USB Dongle|[[http://www.banggood.com/Wholesale-Cute-Mini-Bluetooth-2_0-Usb-Dongle-3-Times-Faster-Adapter-p-38848.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
 |Mini Bluetooth USB 2.0 Adapter V2.0 EDR Dongle|[[http://www.banggood.com/Wholesale-New-Mini-Bluetooth-Usb-2_0-Adapter-V2_0-Edr-Dongle-Wireless-Bluetooth-For-Pc-Computer-p-38118.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
 |MINI USB 3.0 Bluetooth V2.0 EDR Dongle|[[http://www.banggood.com/Wholesale-Mini-Usb-3_0-Bluetooth-V2_0-Edr-Dongle-Wireless-Adapter-p-28010.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
-|Bluetooth 2.0 USB Dongle|[[http://www.dealextreme.com/p/bluetooth-2-0-usb-dongle-with-antenna-7][DealExtreme]]|?|Nexus One|2.3.6|3.23|3.03||
+|Bluetooth 2.0 USB Dongle|[[http://www.dealextreme.com/p/bluetooth-2-0-usb-dongle-with-antenna-7][DealExtreme]]|?|Nexus One|2.3.6|3.23|3.03|antenna is a fake|
 
 Range testing conditions:
 - Bluetooth dongle and phone are line of sight and are oriented towards each other. The range is the maximum distance in which a connection to IOIO is possible.
