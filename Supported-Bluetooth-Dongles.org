@@ -13,7 +13,7 @@ The following list will show which bluetooth dongles were tested and work with I
 |Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-11866][DealExtreme]]|12m|Nexus S|4.0.3|3.23|3.03|cheapest!|
 |Super Mini Bluetooth 2.0 Adapter Dongle|[[http://www.dealextreme.com/p/super-mini-bluetooth-2-0-adapter-dongle-vista-compatible-16229][DealExtreme]]|12m|Nexus S|4.0.3|3.23|3.03||
 |Technaxx BT01 Bluetooth Dongle Class 1|[[http://www.amazon.de/gp/product/B002FRCFIG/ref=oh_details_o01_s00_i00][Amazon]]|12m|Nexus S|4.0.3|3.23|3.03||
-|Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-v3-0-usb-2-0-dongle-71248][DealExtreme]]|?|?|?|?|?||
+|Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-v3-0-usb-2-0-dongle-71248][DealExtreme]]|?|Xperia X8|2.3.7|3.11|3.01||
 |DYNAMODE MINI USB BLUETOOTH 100M BT-USB-M2|[[http://www.ebay.co.uk/itm/260963803691][Ebay]]|?|?|?|?|?||
 |PPA USB Bluetooth Adapter v2.0 + EDR |[[http://www.frys.com/product/5771862][FRYS]]|?|?|?|?|?||
 |Kinivo BTD-300 Bluetooth 3.0 USB adapter|[[http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M][Amazon]]|?|?|?|?|?||
