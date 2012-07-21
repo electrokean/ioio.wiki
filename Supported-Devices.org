@@ -8,55 +8,55 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 
 ** Tested Devices
 *** Acer
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Acer Iconia Tab A100|3.2.1|3.23|3.03|yes|yes||
+|Acer Iconia Tab A100|3.2.1|3.03|3.23|yes|yes||
 
 *** Asus
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Asus Transformer TF201|4.0.3|3.11|3.01|yes|yes|USB works through ASUS charge connector only|
+|Asus Transformer TF201|4.0.3|3.01|3.11|yes|yes|USB works through ASUS charge connector only|
 
 *** Google
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Google Nexus One|2.3.6|3.23|3.03|yes|yes||
-|Google Nexus S|4.0.3|3.23|3.03|yes|yes||
+|Google Nexus One|2.3.6|3.03|3.23|yes|yes||
+|Google Nexus S|4.0.3|3.03|3.23|yes|yes||
 |Google Galaxy Nexus|4.0.3|3.23|3.03|yes|yes||
 
 *** HTC
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |HTC Amaze 4G|2.3.4|?|?|yes|yes||
 |HTC Desire HD|2.3.5|all|all|yes|no||
 |HTC Evo|2.3.3|?|?|yes|yes||	
 |HTC MyTouch 4G Slide|2.3.4|?|?|yes|yes||
-|HTC One X|4.0.3|3.23|3.03|yes|yes||
+|HTC One X|4.0.3|3.03|3.23|yes|yes||
 |HTC Rezound|2.3.4|?|?|yes|yes||
 |HTC Sensation 4G|2.3.4, 4.0.3|?|?|yes|yes||
 |HTC Vivid|2.3.4, 4.0.3|?|?|yes|yes||
 
 *** Huawei
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |Huawei IDEOS X5|2.3.5|all|all|yes|?||
 
 *** LG
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |LG Lucid|2.3.5, 2.3.6|?|?|yes|yes||		
 |LG Nitro HD|2.3.5|?|?|yes|yes||		
 |LG Spectrum 4G|2.3.5|?|?|yes|yes||
-|LG Optimus Me P500|2.3.3|3.23|3.03|yes|yes||
+|LG Optimus Me P500|2.3.3|3.03|3.23|yes|yes||
 |LG Optimus One P350 |2.3.3|all|all|yes|yesy||
 
 *** Motorola
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |Motorola DEFY|2.1|?|?|yes|?||				
 |Motorola Droid|2.2.2|?|?|yes|?||				
 |Motorola Droid 2|2.2 CyanoMod 7.1|?|?|yes|?||
-|Motorola Droid 2 Global|2.3.4|3.23|3.01|yes|yes||
+|Motorola Droid 2 Global|2.3.4|3.01|3.23|yes|yes||
 |Motorola Droid 4|2.3.6|?|?|yes|yes||
 |Motorola Droid Bionic|2.3.4|?|?|yes|yes||	
 |Motorola Droid Bionic MAXX|2.3.5|?|?|yes|yes||	
@@ -72,7 +72,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Motorola XYBOARD 8.2|3.2.2|?|?|yes|yes||
 
 *** Pantech
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |Pantech Breakout|2.3.3|?|?|yes|yes||		
 |Pantech Burst|2.3.5|?|?|yes|yes||		
@@ -80,7 +80,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Pantech Rocket|2.3.4|?|?|yes|yes||
 
 *** Samsung
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |Samsung Captivate Glide|2.3.6|?|?|yes|yes||	
 |Samsung Galaxy Note|2.3.6|?|?|yes|yes||
@@ -98,7 +98,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Samsung Galaxy Ace|2.3.6|all|all|yes|yes||
 
 *** Sony
-|Android Device|Android Version|IOIO Firmware|IOIO Bootloader|USB|Bluetooth|Comments|
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |Sony Experia X8|?|?|?|yes|?||					
 |Sony Ericsson Xperia Play 4G|2.3.3|?|?|yes|yes||			
