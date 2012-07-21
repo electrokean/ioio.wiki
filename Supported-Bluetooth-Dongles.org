@@ -2,6 +2,8 @@
 
 The following list will show which bluetooth dongles were tested and work with IOIO. For more information see [[/ytai/ioio/wiki/IOIO-Over-Bluetooth][IOIO Over Bluetooth]]
 
+For a quick test of your phone and bluetooth dongle, you can use the [[https://play.google.com/store/apps/details?id=ioio.example.ioiohardwaretester][IOIO Hardware Tester]] app with feedback functionality.
+
 ** Supported Bluetooth Dongles
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware|IOIO Bootloader|Comments|
 |---+---+-----|
