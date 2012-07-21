@@ -6,7 +6,7 @@ The following list will show which bluetooth dongles were tested and work with I
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Firmware|IOIO Bootloader|Comments|
 |---+---+-----|
 |Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|54-58m|Nexus One, Nexus S, HTC One X|2.3.6, 4.0.3|3.23|3.03|ceramic antenna|
-|** 00:15:83:3D:0A:57 ** Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/bluetooth-2-0-edr-class-1-vista-ready-usb-dongle-100-meter-range-12092][DealExtreme]]|54-56m|Nexus One,Nexus S, Galaxy Nexus, HTC One X|2.3.6, 4.0.3|3.23|3.03|antenna is a fake|
+| *00:15:83:3D:0A:57* Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/bluetooth-2-0-edr-class-1-vista-ready-usb-dongle-100-meter-range-12092][DealExtreme]]|54-56m|Nexus One,Nexus S, Galaxy Nexus, HTC One X|2.3.6, 4.0.3|3.23|3.03|antenna is a fake|
 |Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/ultra-mini-bluetooth-3-0-usb-dongle-65631][DealExtreme]]|50m|Nexus One, Nexus S, HTC One X|2.3.6, 4.0.3|3.23|3.03|nice signal quality|
 |Mini Bluetooth 2.0 Dongle|[[http://www.dealextreme.com/p/mini-bluetooth-2-0-dongle-24][DealExtreme]]|49m|Nexus One, Nexus S|2.3.6, 4.0.3|3.23|3.03|big latency at higher distance|
 |Bluetooth USB Dongle (Windows 7 Compatible)| [[http://www.inex.co.th/inexstore/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=433&category_id=25&keyword=Dongle&option=com_virtuemart&Itemid=11][Inex]]|30m|LG-P350, Samsung Galaxy Gio, Google Nexus S, Sony Tablet S|2.3.4, 3.2.1, 4.0.4|3.11, 3.23|3.03||
@@ -22,7 +22,7 @@ The following list will show which bluetooth dongles were tested and work with I
 |Silver Hawk Bluetoothstick 1.2| N.A.|?|LG-P500, Acer A100|?|3.23|3.03|Very old part, eos|
 |Mini Bluetooth 2.0 USB Dongle|[[http://www.banggood.com/Wholesale-Cute-Mini-Bluetooth-2_0-Usb-Dongle-3-Times-Faster-Adapter-p-38848.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
 |Mini Bluetooth USB 2.0 Adapter V2.0 EDR Dongle|[[http://www.banggood.com/Wholesale-New-Mini-Bluetooth-Usb-2_0-Adapter-V2_0-Edr-Dongle-Wireless-Bluetooth-For-Pc-Computer-p-38118.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03||
-|** 00:11:67:D6:2F:49 ** MINI USB Bluetooth 3.0+ HS Compliant Dongle|[[http://www.banggood.com/Wholesale-Mini-Usb-3_0-Bluetooth-V2_0-Edr-Dongle-Wireless-Adapter-p-28010.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03|blue LED|
+| *00:11:67:D6:2F:49* MINI USB Bluetooth 3.0+ HS Compliant Dongle|[[http://www.banggood.com/Wholesale-Mini-Usb-3_0-Bluetooth-V2_0-Edr-Dongle-Wireless-Adapter-p-28010.html][Banggood]]|?|Nexus One|2.3.6|3.23|3.03|blue LED|
 |Bluetooth 2.0 USB Dongle|[[http://www.dealextreme.com/p/bluetooth-2-0-usb-dongle-with-antenna-7][DealExtreme]]|?|Nexus One|2.3.6|3.23|3.03|antenna is a fake|
 
 Range testing conditions:
