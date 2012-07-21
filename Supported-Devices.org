@@ -82,7 +82,9 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** Samsung
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Samsung Captivate Glide|2.3.6|?|?|yes|yes||	
+|Samsung Captivate Glide|2.3.6|?|?|yes|yes||
+|Samsung Galaxy Ace GT-S5830|2.3.5, 2.3.6|all|all|yes|yes||	
+|Samsung Galaxy Gio|2.3.4|all|all|yes|yes||
 |Samsung Galaxy Note|2.3.6|?|?|yes|yes||
 |Samsung Galaxy Note N7000|4.0.3|?|?|yes|?||
 |Samsung Galaxy S i9000|2.3.7|all|all|yes|yes||
@@ -94,8 +96,8 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Samsung Galaxy Tab 8.9|3.2|?|?|yes|yes||
 |Samsung Rugby|2.3.6|?|?|yes|yes||
 |Samsung Stratosphere 4G|2.3.5|?|?|yes|yes||
-|Samsung Galaxy Gio|2.3.4|all|all|yes|yes||
-|Samsung Galaxy Ace|2.3.6|all|all|yes|yes||
+
+
 
 *** Sony
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
