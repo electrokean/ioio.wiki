@@ -6,6 +6,30 @@ For information on how to install firmware images on your board, please refer to
 <table>
 
 <tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
+<!-- ******************* VERSION 3.24 ********************** -->
+<tr>
+  <td>3.24 (<b>release candidate</b>)</td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0324.zip">App-IOIO0324.zip</a></td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0324.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0324.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0021</li>
+      <li>IOIO0022</li>
+      <li>IOIO0023</li>
+    </ul>
+    (Bootloader V3.x)
+  </td>
+  <td>
+    <ul>
+      <li>Fixed bug in analog input.</li>
+      <li>Minor bug in TWI software.</li>
+    </ul>
+    See <a href="https://github.com/ytai/ioio/wiki/Release-Notes">release notes</a>.
+  </td>
+</tr>
+
 <!-- ******************* VERSION 3.23 ********************** -->
 <tr>
   <td>3.23 (<b>recommended</b>)</td>
@@ -134,6 +158,56 @@ For information on how to install firmware images on your board, please refer to
 <table>
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
+
+<!-- ******************* VERSION 3.04 + App 3.24 ********************** -->
+<tr>
+  <td>3.04 + App V3.24 (<b>release candidate</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0304-App-IOIO0324.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0304-App-IOIO0324.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0304-App-IOIO0324.zip">Boot-IOIO0304-App-IOIO0324.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>A unified image containing Bootloader V3.04 and App V3.24. See release notes for each of them.</li>
+    </ul>
+  </td>
+</tr>
+
+<!-- ******************* VERSION 3.04 ********************** -->
+<tr>
+  <td>3.04 (<b>release candidate</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0304.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0304.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0304.zip">Boot-IOIO0304.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>Fixed hang when connecting to devices without IOIO Manager.</li>
+    </ul>
+  </td>
+</tr>
 
 <!-- ******************* VERSION 3.03 + App 3.23 ********************** -->
 <tr>
