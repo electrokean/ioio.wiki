@@ -17,6 +17,11 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |---+---+-----|
 |Asus Transformer TF201|4.0.3|3.01|3.11|yes|yes|USB works through ASUS charge connector only|
 
+*** Coby
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|Kiros MID7024|2.3.3|3.01|3.11|yes|N/A|Doesn't have an internal BT adaptor|
+
 *** Google
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
