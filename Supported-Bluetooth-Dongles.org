@@ -8,7 +8,7 @@ For a quick test of your phone and bluetooth dongle, you can use the [[https://p
 |Bluetooth Dongle Address And Name|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Bootloader|IOIO Firmware|Comments|
 |---+---+-----|
 |Miniature Bluetooth Dongle V2.0 Class I with 100m Range|[[http://www.maplin.co.uk/miniature-bluetooth-dongle-v2.0-class-i-with-100m-range-224839][maplin]]|54-58m|Nexus One, Nexus S, HTC One X|2.3.6, 4.0.3|3.03|3.23|ceramic antenna|
-|.... *00:15:83:3D:0A:5* .... Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/12092][DealExtreme]]|54-56m|Nexus One,Nexus S, Galaxy Nexus, HTC One X|2.3.6, 4.0.3|3.03|3.23|antenna is a fake|
+|.... *00:15:83:3D:0A:5* .... Bluetooth 2.0 EDR Class 1 Vista-Ready USB Dongle 100m|[[http://www.dealextreme.com/p/12092][DealExtreme]]|54-56m|Nexus One,Nexus S, Galaxy Nexus, HTC One S,HTC One X|2.3.6, 4.0.3|3.03|3.23|antenna is a fake|
 |Ultra-Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/65631][DealExtreme]]|50m|Nexus One, Nexus S, HTC One X|2.3.6, 4.0.3|3.03|3.23|nice signal quality|
 |.... *00:15:83:15:A3:10* .... Mini Bluetooth 2.0 Dongle|[[http://www.dealextreme.com/p/24][DealExtreme]]|49m|Nexus One, Nexus S|2.3.6, 4.0.3|3.03|3.23|big latency at higher distance|
 |Bluetooth USB Dongle (Windows 7 Compatible)| [[http://www.inex.co.th/inexstore/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=433&category_id=25&keyword=Dongle&option=com_virtuemart&Itemid=11][Inex]]|30m|LG-P350, Samsung Galaxy Gio, Google Nexus S, Sony Tablet S|2.3.4, 3.2.1, 4.0.4|3.03|3.11, 3.23||
