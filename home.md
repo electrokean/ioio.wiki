@@ -30,9 +30,7 @@ The [IOIO Gallery](http://pinterest.com/ytaibt/ioio/) lists various IOIO project
 - [[IOIOLib Basics|IOIOLib-Basics]] - overview of IOIOLib.
 - [[IOIOLib Core API|IOIOLib-Core-API]] - introduction to the
   `IOIO` interface.
-- [[IOIOLob Application Framework|IOIOLib-Application-Framework]]
-  - an important set of utilities that simplify IOIO-based application
-    authoring.
+- [[IOIOLib Application Framework|IOIOLib-Application-Framework]] - an important set of utilities that simplify IOIO-based application authoring.
 - [[Digital I/O|Digital-IO]]
 - [[Analog Input|Analog-Input]]
 - [[PWM Output|PWM-Output]]
