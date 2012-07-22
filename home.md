@@ -15,7 +15,7 @@ The [IOIO Exhibition](http://www.youtube.com/playlist?list=PLAE038074BEA394A3&fe
 ## User Documentation
 
 ### Starters
-- [Read This Before Connecting](/ytai/ioio/wiki/Read-This-Before-Connecting) - a really short must-read for the impatient **to avoid damaging the board**.
+- [[Read This Before Connecting|Read-This-Before-Connecting]] - a really short must-read for the impatient **to avoid damaging the board**.
 - [IOIO Beginner's Guide](/ytai/ioio/wiki/IOIO-Beginner's-Guide) - a "getting started" step-by-step tutorial for building your first IOIO application.
 - [Supported Devices](/ytai/ioio/wiki/Supported-Devices) - a list of all tested devices. 
 - [Supported Bluetooth Dongles](/ytai/ioio/wiki/Supported-Bluetooth-Dongles) - a list of all tested bluetooth dongles. 
