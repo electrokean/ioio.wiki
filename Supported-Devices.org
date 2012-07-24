@@ -111,7 +111,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** Sony
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Sony Experia X8|?|?|?|yes|?||					
+|Sony Experia X8|2.3.7|3.01|3.11|yes|yes||					
 |Sony Ericsson Xperia Play 4G|2.3.3|?|?|yes|yes||			
 |Sony Ericsson Xperia X10|2.3.4, 4.x|?|?|yes|yes||			
 |Sony Tablet S|3.2.1, 4.x|all|all|yes|yes||	
