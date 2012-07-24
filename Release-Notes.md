@@ -1,5 +1,12 @@
 # Release Notes
 
+## Application V3.25 (App-IOIO0325)
+* Fixed a minor bug with handling of USB errors in the ADB library.
+
+## Bootloader V3.05 (Boot-IOIO0305)
+* Fixed a minor bug with handling of USB errors in the ADB library.
+* Added the MINT0010 board.
+
 ## Application V3.24 (App-IOIO0324)
 * Fixed a bug with analog input occasionally giving bogus samples.
 * Fixes a bug with TWI wouldn't accept a null response buffer when the response size is 0.
