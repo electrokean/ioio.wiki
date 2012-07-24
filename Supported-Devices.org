@@ -28,6 +28,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Google Nexus One|2.3.6|3.03|3.23|yes|yes||
 |Google Nexus S|4.0.3|3.03|3.23|yes|yes||
 |Google Galaxy Nexus|4.0.3|3.03|3.23|yes|yes||
+|Google Nexus 7|4.1.1|3.03|3.23|yes|yes||
 
 *** HTC
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
@@ -94,7 +95,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Samsung Galaxy Ace (GT-S5830)|2.3.5, 2.3.6|all|all|yes|yes||	
 |Samsung Galaxy Gio|2.3.4|all|all|yes|yes||
 |Samsung Galaxy Note|2.3.6|?|?|yes|yes||
-|Samsung Galaxy Note N7000|4.0.3|?|?|yes|?||
+|Samsung Galaxy Note N7000|4.0.3, 4.0.4|3.01|3.11|yes|?||
 |Samsung Galaxy S i9000|2.3.7|all|all|yes|yes||
 |Samsung Galaxy S II|2.3.5|?|?|yes|yes||
 |Samsung Galaxy S III|4.0.4|?|?|yes|yes||
