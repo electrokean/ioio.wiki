@@ -91,6 +91,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |Samsung Captivate Glide|2.3.6|?|?|yes|yes||
+|Samsung Droid Charge|2.3.6|3.03|3.23|yes|yes||
 |Samsung Galaxy Ace (GT-S5830)|2.3.5, 2.3.6|all|all|yes|yes||	
 |Samsung Galaxy Gio|2.3.4|all|all|yes|yes||
 |Samsung Galaxy Note|2.3.6|?|?|yes|yes||
