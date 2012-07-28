@@ -389,7 +389,7 @@ For information on how to install firmware images on your board, please refer to
   <td>RGB LED Matrix</td>
   <td>   
  <a href="https://github.com/ytai/ioio/blob/rgb-led/release/firmware/application/App-YTAI0001.ioioapp?raw=true">
-<img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fblob%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FBlink-IOIO0002.ioioapp"></a>
+<img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fblob%2Frgb-led%2Frelease%2Ffirmware%2Fapplication%2FApp-YTAI0001.ioioapp?raw=true"></a>
   </td>
   <td>
     <ul>
@@ -401,11 +401,9 @@ For information on how to install firmware images on your board, please refer to
   </td>
   <td>
     <ul>
-      <li>Supports the 16x32 RGB LED Matrix from Adafruit </li>
+      <li>Supports the <a href="http://www.adafruit.com/products/420">16x32 RGB LED Matrix from Adafruit</a> </li>
+ 
     </ul>
   </td>
 </tr>
-
-
-
 </table>
