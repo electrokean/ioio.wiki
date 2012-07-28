@@ -384,4 +384,28 @@ For information on how to install firmware images on your board, please refer to
     </ul>
   </td>
 </tr>
+<!-- ******************* RGB LED Matrix ********************** -->
+<tr>
+  <td>RGB LED Matrix</td>
+  <td>   
+ <a href="https://github.com/ytai/ioio/blob/rgb-led/release/firmware/application/App-YTAI0001.ioioapp?raw=true">
+<img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fblob%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FBlink-IOIO0002.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0021</li>
+      <li>IOIO0022</li>
+      <li>IOIO0023</li>
+    </ul>
+    (Bootloader V3.x)
+  </td>
+  <td>
+    <ul>
+      <li>Supports the 16x32 RGB LED Matrix from Adafruit </li>
+    </ul>
+  </td>
+</tr>
+
+
+
 </table>
