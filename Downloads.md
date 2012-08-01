@@ -8,7 +8,7 @@ For information on how to install firmware images on your board, please refer to
 <tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
 <!-- ******************* VERSION 3.24 ********************** -->
 <tr>
-  <td>3.24 (<b>release candidate</b>)</td>
+  <td>3.24 (<b>recommended</b>)</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0324.zip">App-IOIO0324.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0324.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0324.ioioapp"></a>
@@ -32,7 +32,7 @@ For information on how to install firmware images on your board, please refer to
 
 <!-- ******************* VERSION 3.23 ********************** -->
 <tr>
-  <td>3.23 (<b>recommended</b>)</td>
+  <td>3.23</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0323.zip">App-IOIO0323.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0323.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0323.ioioapp"></a>
@@ -161,7 +161,7 @@ For information on how to install firmware images on your board, please refer to
 
 <!-- ******************* VERSION 3.04 + App 3.24 ********************** -->
 <tr>
-  <td>3.04 + App V3.24 (<b>release candidate</b>)</td>
+  <td>3.04 + App V3.24 (<b>recommended</b>)</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0304-App-IOIO0324.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0304-App-IOIO0324.ioioimg"></a>
   </td>
@@ -186,7 +186,7 @@ For information on how to install firmware images on your board, please refer to
 
 <!-- ******************* VERSION 3.04 ********************** -->
 <tr>
-  <td>3.04 (<b>release candidate</b>)</td>
+  <td>3.04 (<b>recommended</b>)</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0304.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0304.ioioimg"></a>
   </td>
@@ -211,7 +211,7 @@ For information on how to install firmware images on your board, please refer to
 
 <!-- ******************* VERSION 3.03 + App 3.23 ********************** -->
 <tr>
-  <td>3.03 + App V3.23 (<b>recommended</b>)</td>
+  <td>3.03 + App V3.23</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0303-App-IOIO0323.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0303-App-IOIO0323.ioioimg"></a>
   </td>
@@ -236,7 +236,7 @@ For information on how to install firmware images on your board, please refer to
 
 <!-- ******************* VERSION 3.03 ********************** -->
 <tr>
-  <td>3.03 (<b>recommended</b>)</td>
+  <td>3.03</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0303.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0303.ioioimg"></a>
   </td>
