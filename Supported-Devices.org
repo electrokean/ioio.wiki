@@ -20,7 +20,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** Coby
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Kiros MID7024|2.3.3|3.01|3.11|yes|N/A|Doesn't have an internal BT adaptor|
+|Kiros MID7024|2.3.3|3.01|3.11|yes|no|no internal BT adaptor|
 
 *** Google
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
@@ -126,4 +126,4 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** Unknown Company
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|mk-802 mini PC|4.0.3|3.01|3.11|yes|no|doesn't have an internal BT adaptor|	
+|mk-802 mini PC|4.0.3|3.01|3.11|yes|no|no internal BT adaptor|	
