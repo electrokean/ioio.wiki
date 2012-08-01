@@ -20,7 +20,7 @@ For a quick test of your phone and bluetooth dongle, you can use the [[https://p
 |PPA USB Bluetooth Adapter v2.0 + EDR |[[http://www.frys.com/product/5771862][FRYS]]|?|?|?|?|?||
 |Kinivo BTD-300 Bluetooth 3.0 USB adapter|[[http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M][Amazon]]|?|?|?|?|?||
 |BUD-07B Micro Bluetooth 2.0 + EDR Class 2|[[http://www.amazon.com/gp/product/B0013L8APW][Amazon]]|?|?|?|?|?||
-|.... *00:15:83:3D:0A:57* .... Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G, HTC One V|4.0.3|3.01|3.11|Useful red LED|
+|.... *00:15:83:3D:0A:57* .... Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]] [[http://www.ebay.de/itm/Bluetooth-Stick-Dongle-USB-2-0-100m-Reichweite-NEU-/170508370724#ht_2227wt_889][eBay]]|?|HTC Sensation 4G, HTC One V|4.0.3|3.01|3.11|Useful red LED|
 |Silver Hawk Bluetoothstick 1.2| N.A.|?|LG-P500, Acer A100|?|3.03|3.23|Very old part, eos|
 |.... *00:1F:81:00:08:30* .... Mini Bluetooth 2.0 USB Dongle|[[http://www.banggood.com/Wholesale-Cute-Mini-Bluetooth-2_0-Usb-Dongle-3-Times-Faster-Adapter-p-38848.html][Banggood]]|?|Nexus One|2.3.6|3.03|3.23|antenna is a fake|
 |.... *00:15:83:3D:0A:57* .... Mini Bluetooth USB 2.0 Adapter V2.0 EDR Dongle|[[http://www.banggood.com/Wholesale-New-Mini-Bluetooth-Usb-2_0-Adapter-V2_0-Edr-Dongle-Wireless-Bluetooth-For-Pc-Computer-p-38118.html][Banggood]]|?|Nexus One|2.3.6|3.03|3.23||
