@@ -32,6 +32,7 @@ For a quick test of your phone and bluetooth dongle, you can use the [[https://p
 |.... *00:11:67:D6:44:2B* .... |?|?|Droid 2 Global|2.3.4|3.01|3.23||
 |.... *00:1F:81:00:08:30* .... USB Bluetooth 2.0|[[http://www.dealextreme.com/p/754][DealExtreme]]|?|Nexus One|2.3.6|3.03|3.23||
 |.... *00:15:83:15:A3:10* .... Mini Mushroom Bluetooth Adapter|[[http://trendtech.tw/HTML%20Files/product4.htm][TrendTech]]|?|Galaxy Ace, Galaxy S III|2.3.3, 4.0.4|3.00|3.10||
+|.... *00:1F:81:00:08:30* .... Kingsmart BUD-07B (Bluetooth 2.0 + EDR Class 2)|[[http://www.amazon.com/BUD-07B-Micro-Bluetooth-Adapter-Class/dp/B0013L8APW/ref=sr_1_1?ie=UTF8&qid=1343888789&sr=8-1&keywords=bud-07b][Amazon]]|?|Galaxy S II Skyrocket|4.0.4|3.04|3.24||
 
 Range testing conditions:
 - Bluetooth dongle and phone are line of sight and are oriented towards each other. The range is the maximum distance in which a connection to IOIO is possible.
