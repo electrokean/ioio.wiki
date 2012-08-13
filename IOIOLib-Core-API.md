@@ -1,13 +1,15 @@
 #IOIOLib Core API
 
+The IOIOLib Core API is what your application will use to control the IOIO board. If contains a representation of a connected IOIO board (via the `IOIO` interface), as well as a set of interfaces for using the different features provided by the board.
+
 ## The `IOIO` Interface
 The `IOIO` interface is the heart of the IOIOLib. An instance of this interface represents a physical IOIO board, and through its methods you can control its various functions, such as reading or writing values to individual physical pins.
 
 ### Obtaining a `IOIO` Instance
-The way to obtain an instance of the `IOIO` interface, which is ready to control a physical board depends on various factors, such as the type of application (e.g. Android Activity or PC Swing) and the connection type (e.g. USB, Bluetooth). In order to hide away the complexity involved, the IOIOLib library provides an application framework. Read more about it [here](IOIOLib-Application-Framework). An alternative, and normally disrecommended way is desribed at the bottom of this page. For the remainder of this document, we assume an existing, connected `IOIO` instance.
+The way to obtain an instance of the `IOIO` interface, which is ready to control a physical board depends on various factors, such as the type of application (e.g. Android Activity or PC Swing) and the connection type (e.g. USB, Bluetooth). In order to hide away the complexity involved, the provided software including [the IOIOLib Application Framework](IOIOLib-Application-Framework). It is highly recommended that you use the framework in your applications. An alternative, and normally disrecommended way is desribed at the bottom of this page. For the remainder of this document, we assume an existing, connected `IOIO` instance.
 
 ### Using the `IOIO` Interface
-Once the IOIO is connected and you have a live `IOIO` instance, you can start using it (well, that's what you bought it for, probably)! Its various functions are normally accessed via sub-instances obtained from the `openXYZ()` methods. These sub-instances remain associated with the `IOIO` instance which created them throughout their lifetime. They all extend the `Closeable` interface, which simply means your can call `close()` on them. Calling `close()` will invalidate the instance on which it was called, and will free and resources (e.g. pins) it used for future use. For documentation on specific functions, please refer to:
+Once the IOIO is connected and you have a live `IOIO` instance, you can start using it (well, that's what you bought it for, probably)! Its various functions are normally accessed via sub-instances obtained from the `openXYZ()` methods. These sub-instances remain associated with the `IOIO` instance which created them throughout their lifetime. They all extend the `Closeable` interface, which simply means your can call `close()` on them. Calling `close()` will invalidate the instance on which it was called, and will free any associated resources (e.g. pins) for future use. For documentation on specific functions, please refer to:
 
 - [Digital I/O](Digital-IO)
 - [Analog Input](Analog-Input)
@@ -21,7 +23,7 @@ Once the IOIO is connected and you have a live `IOIO` instance, you can start us
 From the moment a disconnection occurs, whether due to a client-initiated disconnect (e.g. exiting the application) or due to a physical disconnection, the instance, as well as any other instances obtained from it, will throw a `ConnectionLostException` upon every call. **A `IOIO` instance is one-time-use**. This means that once a connection is lost, the instance is as good as dead. It cannot be recycled. The application framework will automatically create a new instance as soon as the connection is re-established.
 
 ### Resets
-There are two kinds of resets, soft and hard.
+The IOIO board can be reset from software.There are two kinds of resets: soft and hard.
 
 A soft reset means "return everything to its initial state". This includes closing all interfaces obtained from this `IOIO` instance, and in turn freeing all resources. All pins (save the stat LED) will become floating inputs. All modules will be powered off. These operations are done without dropping the connection with the IOIO, thus a soft reset is very fast. It is generally not a good practice to replace proper closing of sub-instances with a soft reset. However, under some circumstances, such as tests, this might make sense.
 
@@ -67,7 +69,7 @@ Take extra care about ending a batch cleanly in the presence of exceptions. Poss
 
 ### Explicitly Creating a `IOIO` Instance and Establishing a Connection
 
-In order to create an instance of `IOIO` over ADB/USB, you should use the `IOIOFactory.create()` method.
+In order to create an instance of `IOIO` over the default connection channel, you can use the `IOIOFactory.create()` method.
 Simply call:
 
     IOIO ioio = IOIOFactory.create();
@@ -76,9 +78,9 @@ The call will return immediately, providing you with a valid instance. However, 
 
     ioio.waitForConnect();
 
-This call will block until the board is powered, physically connected via USB and establishes communications with your application (if it doesn't, make sure you've got USB debugging turned on).
+This call will block until the board is powered, physically connected and establishes communications with your application.
 
-For creating a IOIO over a different connection type, use the overload of `create()`, which gets a `IOIOConnection` argument
+For creating a IOIO over a different connection type, use the overload of `create()` that gets a `IOIOConnection` argument.
 
 ### Explicit Disconnection
 
