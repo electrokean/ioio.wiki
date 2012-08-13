@@ -9,7 +9,7 @@ The `IOIOLibPC` library (whose Eclipse project files are under `IOIOLib/target/p
 > If you are not familiar with Android application development and/or have not yet setup your development environment, the [IOIO Beginner's Guide page](IOIO-Beginner's-Guide) may provide useful information.<br>
 > A good set of Java tutorials is available [here](http://docs.oracle.com/javase/tutorial/).
 
-The entire IOIOLib public API is all documented in standard Javadoc format, and this documentation is intended to be comprehensive and be used as reference while coding. In this User Guide, we try to cover usage of the library from a common-use-cases approach rather than be 100% formal.
+The entire IOIOLib public API has standard Javadoc documentation, which is intended to be comprehensive and be used as reference while coding. In this User Guide, we try to cover usage of the library from a common-use-cases approach rather than be 100% formal.
 
 ## Obtaining and Using IOIOLib
 The latest version IOIOLib can be downloaded from [the Downloads page](Downloads). It is a part of the "Software" zip. This zip also includes some sample applications.
