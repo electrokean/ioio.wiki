@@ -4,7 +4,9 @@ Welcome!
 Here you'll find all the documentation needed for using IOIO (pronounced "yo-yo") as well as contributing to its development.
 If you find anything missing, you can help yourself and others by creating a ticket in the "Issues" menu above.
 
-For an overview of what IOIO is, please refer to [the introductory blog post](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html). More posts available on this blog announcing new features of IOIO as soon as they are released.
+IOIO is a board that provides a client the capability of interfacing with external hardware over a variety of commonly used protocols.
+The original IOIO board have been specifically target to work with Android devices (details [here](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html), see following posts for features added later). The newer IOIO-OTG ("on the go") boards work with both Android devices and PC's (details [here](http://ytai-mer.blogspot.com/2012/05/second-generation-of-ioio-is-in-works.html)).
+The IOIO board is connected to its client over USB or Bluetooth, and provides a high-level Java API on the client side for using its I/O functions as if they were an integral part of the client.
 
 You can purchase a IOIO board online from [Sparkfun Electronics](http://www.sparkfun.com/products/10748), [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), or the [Droidalyzer IOIO board](http://droidalyzer.com/tech.html) from [Seeedstudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO has some additional features: onboard LiPO, header pins, USB power option, Bluetooth dongle, alcohol sensor and app, and laser cut mint tin case.
 
