@@ -1,6 +1,6 @@
 # IOIOLib Application Framework
 
-This page will introduce you to some basic concepts of authoring IOIO-based applications, using the utilities provided with the IOIO Java-based software bundle. Regardless of wether you are developing Android applications or PC applications, the core IOIO API is exactly the same and the provided application frameworks share many of the concepts and code. We will cover only the application frameworks here, while the core API is covered on this page **INSERT LINK HERE**.
+This page will introduce you to some basic concepts of authoring IOIO-based applications, using the utilities provided with the IOIO Java-based software bundle. Regardless of wether you are developing Android applications or PC applications, the [IOIOLib Core API](IOIOLib-Core-API) is exactly the same and the provided application frameworks share many of the concepts and code. We will cover only the application frameworks here.
 
 ##Life-Cycle of a IOIO Connection and the `IOIOLooper` Interface
 
@@ -86,4 +86,3 @@ For a complete example, see the HelloIOIOSwing example, included in the software
 For advanced use-cases not covered by the above utilities (e.g. if you want the IOIO connection to be established only at a certain state of your application), the `IOIOPcApplicationHelper` class provides a lower-level framework. You should instantiate this class and call its `start()` and `stop()` methods when you want the IOIO interaction to begin / end. In turn, this class will callback on your `createIOIOLooper()` whenever appropriate. You can study the implementation of `IOIOConsoleApp` and `IOIOSwingApp`, which use `IOIOPcApplicationHelper` under the hood.
 
 For more details, consult the Javadocs of the classes mentioned above.
-
