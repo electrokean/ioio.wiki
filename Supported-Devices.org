@@ -15,7 +15,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** algoPad
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|agoPad M80+|4.0.3|3.04|3.24|yes|yes||
+|algoPad M80+|4.0.3|3.04|3.24|yes|yes||
 
 *** Alacatel
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
@@ -72,7 +72,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** Motorola
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Motorola DEFY|2.1|?|?|yes|?||				
+|Motorola DEFY|2.1, 2.3.6|3.03|3.23|yes|?||				
 |Motorola Droid|2.2.2|?|?|yes|?||				
 |Motorola Droid 2|2.2 CyanoMod 7.1|?|?|yes|?||
 |Motorola Droid 2 Global|2.3.4|3.01|3.23|yes|yes||
