@@ -6,7 +6,7 @@ It listens to port 4545 for IOIO messages and sends data back and forth to the
 android target over the same port.
 
 ### There are 3 execution contexts in the FW:
-1. boot loader tasts
+1. boot loader tasks
 2. application protocol tasks
 3. interrupts / timers
 
