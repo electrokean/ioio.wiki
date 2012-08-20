@@ -121,6 +121,8 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Samsung Stratosphere 4G|2.3.5|?|?|yes|yes||
 |Samsung Stealth V (SCH-I510)|2.3.6|3.03|3.23|yes|yes||
 |Samsung Rugby|2.3.6|?|?|yes|yes||
+|Samsung Mini|2.3.4|All|All|yes|yes||
+|Samsung Y|2.3.4|All|All|yes|yes||
 
 *** Sony
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
