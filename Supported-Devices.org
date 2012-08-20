@@ -15,7 +15,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** algoPad
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|algoPad M80+|4.0.3|3.04|3.24|yes|yes||
+|algoPad M80 Plus|4.0.3|3.04|3.24|yes|yes||
 
 *** Alacatel
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
@@ -58,7 +58,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** Huawei
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Huawei IDEOS X5|2.3.5|all|all|yes|?||
+|Huawei IDEOS X5|2.3.5|all|all|yes|yes||
 
 *** LG
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
@@ -139,7 +139,8 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 *** Wellcom
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
-|Wellcom A99|2.3.4|all|all|yes|yes||		
+|Wellcom A99|2.3.4|all|all|yes|yes||	
+|Wellcom A800|2.2|all|all|yes|yes||		
 
 *** Unknown Company
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
