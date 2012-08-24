@@ -59,6 +59,13 @@ On the PC platform, several types of connections to IOIO can be used:
 - **USB device**. This is supported only with IOIO-OTG boards. In this mode, the IOIO is connected to the PC as a USB device, using a USB A-to-micro-B cable. This IOIO can be powered either from the host PC or from a separate power supply (required if more than 500mA are used). Proper drivers need to be installed **INSERT LINK** on the host. The mode selection switch on the IOIO must be set to the **A** (auto) position.
 - **Bluetooth**. This is supported both by IOIO-OTG and older boards (running application firmware V3.x or higher). It requires a compatible dongle to be plugged into the IOIO and Bluetooth pairing to be done with the host. See [this page](IOIO-Over-Bluetooth) for more information. Note that the framework will try to establish a connection to *every* paired IOIO. Thus, it is recommended to un-pair any IOIO devices not in use. With IOIO-OTG devices, make sure to use a micro-A connector on the IOIO side, or otherwise to force host mode by setting the mode switch to the **H** (host) position.
 
+Both kinds of connections expose the IOIO to the PC as a serial device. The framework will use the following logic to decide which serial device(s) to use:
+- The user can explicitly set the system property `ioio.SerialPorts` to a colon-separated list of ports. For example, running the HelloIOIOConsole example from command line, may look like this:<br>
+   `java -Dioio.SerialPorts=COM6 -jar HelloIOIOConsole.jar`<br>
+  More than one port is acceptable. In Eclipse, you can set this argument in Run Configurations > Arguments > VM Arguments (and the the -Dioio.SerialPorts=xxx).
+- It is possible to set the property using property files (TODO: add explanation).
+- If the property is not set, the framework will try to open every possible serial port on the system upon start-up. Every port that was able to open will be considered a potential IOIO connection.
+
 ###Available Utility Classes
 
 The IOIO application framework for PC lives in the IOIOLibPC Eclipse project, which is located under `IOIOLib/target/pc` directory of the IOIO software bundle. The relevant classes and interfaces can be found in the `ioio.lib.util.pc` Java package. The framework provides utility classes for easy creation of IOIO-based console applications and GUI applications using the Swing library.
