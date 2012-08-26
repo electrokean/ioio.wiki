@@ -1,5 +1,14 @@
 # Release Notes
 
+## Application V3.26 (App-IOIO0326)
+* Fixed a firmware bug preventing TWI working with 10-bit addresses.
+* Some firmware fixes to input capture (pulse input).
+* Upgraded btstack to r1681.
+* Store Bluetooth link keys in RAM, so that there is no need to re-enter the PIN on every connection in secure connections. Now this only needs to happen once on every IOIO power-up.
+
+## Bootloader V3.06 (Boot-IOIO0306)
+* Nothing new. Just change the version number and rebuild.
+
 ## Application V3.25 (App-IOIO0325)
 * Fixed a minor bug with handling of USB errors in the ADB library.
 
