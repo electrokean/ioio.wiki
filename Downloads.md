@@ -6,6 +6,26 @@ For information on how to install firmware images on your board, please refer to
 <table>
 
 <tr><th>Version</th><th>Android Software (IOIOLib and examples)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
+<!-- ******************* VERSION 3.26 ********************** -->
+<tr>
+  <td>3.26 (<b>release candidate</b>)</td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0326.zip">App-IOIO0326.zip</a></td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0326.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0326.ioioapp"></a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0021</li>
+      <li>IOIO0022</li>
+      <li>IOIO0023</li>
+    </ul>
+    (Bootloader V3.x)
+  </td>
+  <td>
+    See <a href="Release-Notes">release notes</a>.
+  </td>
+</tr>
+
 <!-- ******************* VERSION 3.24 ********************** -->
 <tr>
   <td>3.24 (<b>recommended</b>)</td>
@@ -26,7 +46,7 @@ For information on how to install firmware images on your board, please refer to
       <li>Fixed bug in analog input.</li>
       <li>Minor bug in TWI software.</li>
     </ul>
-    See <a href="https://github.com/ytai/ioio/wiki/Release-Notes">release notes</a>.
+    See <a href="Release-Notes">release notes</a>.
   </td>
 </tr>
 
@@ -54,7 +74,7 @@ For information on how to install firmware images on your board, please refer to
       <li>Batched write operations.</li>
       <li>Some fixes to UART.</li>
     </ul>
-    See <a href="https://github.com/ytai/ioio/wiki/Release-Notes">release notes</a>.
+    See <a href="Release-Notes">release notes</a>.
   </td>
 </tr>
 <!-- ******************* VERSION 3.11 ********************** -->
@@ -159,6 +179,56 @@ For information on how to install firmware images on your board, please refer to
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
 
+<!-- ******************* VERSION 3.06 + App 3.26 ********************** -->
+<tr>
+  <td>3.06 + App V3.26 (<b>release candidate</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0306-App-IOIO0326.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0306-App-IOIO0326.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0306-App-IOIO0326.zip">Boot-IOIO0306-App-IOIO0326.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+      <li>MINT0010</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>A unified image containing Bootloader V3.06 and App V3.26. See <a href="Release-Notes">release notes</a> for each of them.</li>
+    </ul>
+  </td>
+</tr>
+
+<!-- ******************* VERSION 3.06 ********************** -->
+<tr>
+  <td>3.06 (<b>release candidate</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0306.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0306.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0306.zip">Boot-IOIO0306.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+      <li>MINT0010</li>
+    </ul>
+  </td>
+  <td>
+    See <a href="Release-Notes">release notes</a>.
+  </td>
+</tr>
+
 <!-- ******************* VERSION 3.04 + App 3.24 ********************** -->
 <tr>
   <td>3.04 + App V3.24 (<b>recommended</b>)</td>
@@ -179,7 +249,7 @@ For information on how to install firmware images on your board, please refer to
   </td>
   <td>
     <ul>
-      <li>A unified image containing Bootloader V3.04 and App V3.24. See release notes for each of them.</li>
+      <li>A unified image containing Bootloader V3.04 and App V3.24. See <a href="Release-Notes">release notes</a> for each of them.</li>
     </ul>
   </td>
 </tr>
@@ -229,7 +299,7 @@ For information on how to install firmware images on your board, please refer to
   </td>
   <td>
     <ul>
-      <li>A unified image containing Bootloader V3.03 and App V3.23. See release notes for each of them.</li>
+      <li>A unified image containing Bootloader V3.03 and App V3.23. See <a href="Release-Notes">release notes</a> for each of them.</li>
     </ul>
   </td>
 </tr>
