@@ -18,7 +18,7 @@ For a quick test of your phone and bluetooth dongle, you can use the [[https://p
 |Mini Bluetooth 3.0 USB Dongle|[[http://www.dealextreme.com/p/71248][DealExtreme]]|?|Xperia X8|2.3.7|3.01|3.11||
 |DYNAMODE MINI USB BLUETOOTH 100M BT-USB-M2|[[http://www.ebay.co.uk/itm/260963803691][Ebay]]|?|?|?|?|?||
 |PPA USB Bluetooth Adapter v2.0 + EDR |[[http://www.frys.com/product/5771862][FRYS]]|?|?|?|?|?||
-|Kinivo BTD-300 Bluetooth 3.0 USB adapter|[[http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M][Amazon]]|?|nexus 7|?|?|?||
+|Kinivo BTD-300 Bluetooth 3.0 USB adapter|[[http://www.amazon.com/Kinivo-BTD-300-Bluetooth-3-0-adapter/dp/B005Z5HT2M][Amazon]]|?|nexus 7, HTC One V|?|?|?||
 |.... *00:15:83:3D:0A:57* .... Generic USB 2.0 BT|[[http://www.amazon.com/gp/product/B003VWU79I/ref=oh_details_o05_s00_i00][Amazon]]|?|HTC Sensation 4G|4.0.3|3.01|3.11|Useful red LED|
 |.... *00:15:83:3D:0A:57* .... Generic USB 2.0 BT|[[http://www.ebay.de/itm/Bluetooth-Stick-Dongle-USB-2-0-100m-Reichweite-NEU-/170508370724#ht_2227wt_889][eBay]]|?|HTC One V|4.0.3|3.03|3.23|Useful red LED|
 |Silver Hawk Bluetoothstick 1.2| N.A.|?|LG-P500, Acer A100|?|3.03|3.23|Very old part, eos|
