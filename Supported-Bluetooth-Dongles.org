@@ -52,7 +52,7 @@ Range testing conditions:
 |USB Bluetooth Adapter with Antenna (Class 1)|[[http://www.dealextreme.com/p/14484][DealExtreme]]|N.A.|Nexus One|2.3.6|3.03|3.23||
 |Tiny Bluetooth 2.0 Wireless Adapter Dongle|[[http://www.dealextreme.com/p/14255][DealExtreme]]|5m|Nexus S|4.0.3|3.03|3.23|Buggy|
 |mumbi Nano Bluetooth Dongle Mini USB-Adapter Class2 EDR V2.0 100m|[[http://www.amazon.de/gp/product/B002T4E7L8/ref=oh_details_o00_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.03|3.23|Buggy|
-|Targus USB Bluetooth Adapter|ACB10US1|N.A.|htc EVO|2.3.5|3.03|3.24|Not in scan|
+
 
 
 
