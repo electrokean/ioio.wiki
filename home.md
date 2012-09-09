@@ -6,7 +6,7 @@ If you find anything missing, you can help yourself and others by creating a tic
 
 For an overview of what IOIO is, please refer to [the introductory blog post](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html). More posts available on this blog announcing new features of IOIO as soon as they are released.
 
-You can purchase a IOIO board online from [Sparkfun Electronics](http://www.sparkfun.com/products/10748), [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), or the [Droidalyzer IOIO board](http://droidalyzer.com/tech.html) from [Seeedstudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO has some additional features: onboard LiPO, header pins, USB power option, Bluetooth dongle, alcohol sensor and app, and laser cut mint tin case.
+You can purchase a IOIO board online from [Sparkfun Electronics](http://www.sparkfun.com/products/10748), [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), [IOIOMint version from Adafruit](https://www.adafruit.com/products/885) or the [Droidalyzer IOIO board](http://droidalyzer.com/tech.html) from [Seeedstudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO has some additional features: onboard LiPO, header pins, USB power option, Bluetooth dongle, alcohol sensor and app, and laser cut mint tin case.
 
 You can get answers to questions and get news about IOIO on the [ioio-users discussion group](https://groups.google.com/forum/?pli=1#!forum/ioio-users).
 
