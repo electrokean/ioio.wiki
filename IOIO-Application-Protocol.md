@@ -10,7 +10,7 @@ Many communication packets do not have a response - an application must provide 
 
 <table>
 <thead>
-<tr><td>Firmware Command					<td><td>Hex</td><td>Integer</td><td>Parameter Format</td><td>Result Expected</td><td>Notes</td><td>Java Call</td><td>Javascript Call</td><td>Python Call</td><td>PHP Call</td></tr>
+<tr><td>Firmware Command</td><td>Hex</td><td>Integer</td><td>Parameter Format</td><td>Result Expected</td><td>Notes</td><td>Java Call</td><td>Javascript Call</td><td>Python Call</td><td>PHP Call</td></tr>
 </thead>
 <tbody>
 <tr><td>HARD_RESET                          <td>0x00</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
