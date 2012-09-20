@@ -8,9 +8,12 @@ Above that is the IOIO Application Protocol which allows an application running 
 
 Many communication packets do not have a response - an application must provide it's own sanity checking to see if commands.  
 
+Language Notes:
+Java: In Java, the same method may be called with different numbers of parameters.  In the code below I assume that you have an IOIO object derived from the IOIO interface.  I have only identified the full signature API method and have not included the others.  The pages specific for those methods are a much better source of documentation - the goal here is merely to give a quick reference for the official Java API, followed by references in other languages for how they change.
+
 <table>
 <thead>
-<tr><td>Firmware Command</td><td>Hex</td><td>Integer</td><td>Parameter Format</td><td>Result Expected</td><td>Notes</td><td>Java Call</td><td>Javascript Call</td><td>Python Call</td><td>PHP Call</td></tr>
+<tr><td>Firmware Command</td><td>Hex</td><td>Integer</td><td>Parameter Format</td><td>Result Expected</td><td>Documentation</td><td>Java Call</td><td>Javascript Call</td><td>Python Call</td><td>PHP Call</td></tr>
 </thead>
 <tbody>
 <tr><td>HARD_RESET                          <td>0x00</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
@@ -18,7 +21,7 @@ Many communication packets do not have a response - an application must provide 
 <tr><td>SOFT_RESET                          <td>0x01</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
 <tr><td>CHECK_INTERFACE                     <td>0x02</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
 <tr><td>CHECK_INTERFACE_RESPONSE            <td>0x02</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
-<tr><tr><td>SET_PIN_DIGITAL_OUT                 <td>0x03</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
+<tr><tr><td>SET_PIN_DIGITAL_OUT                 <td>0x03</td><td>3</td><td>[Digital I/O](https://github.com/ytai/ioio/wiki/Digital-IO)</td><td>IOIO.openDigitalOutput(int pin,DigitalOutput.Spec.Mode mode, boolean startValue)</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
 <tr><td>SET_DIGITAL_OUT_LEVEL               <td>0x04</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
 <tr><td>REPORT_DIGITAL_IN_STATUS            <td>0x04</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
 <tr><td>SET_PIN_DIGITAL_IN                  <td>0x05</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td>tbd</td><td></td><td></td></tr>
