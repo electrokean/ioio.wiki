@@ -39,7 +39,7 @@ Range testing conditions:
 - Bluetooth dongle and phone are line of sight and are oriented towards each other. The range is the maximum distance in which a connection to IOIO is possible.
 
 
-** Unsupported Bluetooth Dongles (Dongles that doesn't work)
+** Unsupported Bluetooth Dongles (Dongles that won't work)
 |Bluetooth Dongle|Online Shop|Range [m]|Android Device Used For Testing|Android Version|IOIO Bootloader|IOIO Firmware|Comments|
 |---+---+-----|
 |ASUS USB-BT211 Mini Bluetooth Dongle|[[http://www.amazon.co.uk/Asus-USB-BT211-Mini-Bluetooth-Dongle/dp/B0033CA2XM][Amazon]]|N.A.|Nexus S|4.0.4|3.03|3.23||
