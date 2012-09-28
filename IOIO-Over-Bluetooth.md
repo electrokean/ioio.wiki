@@ -35,7 +35,7 @@ In order for your application to be able to identify your IOIO boards within ran
 - Click the IOIO in order to pair. You will be asked for a PIN code. Enter **4545**.
 - Your IOIO is now paired, until you manually Unpair it (by long clicking the device from the same screen).
 
-On some Android Devices (above 2.3.3) there is a Bug in the Bluetooth Stack where you cannot discover the IOIO Device. The Description of the Problem you can find [here](http://zornsoftware.codenature.info/blog/pairing-spp-bluetooth-devices-with-android-phones.html). As a workaround there is an free Application on the Android Market named ["Bluetooth Class Zero"](https://play.google.com/store/apps/details?id=info.zornsoftware.bluetoothclasszero)
+On some Android Devices there is a Bug in the Bluetooth Stack where you cannot discover the IOIO Device. The Description of the Problem you can find [here](http://zornsoftware.codenature.info/blog/pairing-spp-bluetooth-devices-with-android-phones.html). As a workaround there is an free Application on the Android Market named ["Bluetooth Class Zero"](https://play.google.com/store/apps/details?id=info.zornsoftware.bluetoothclasszero)
 ### Establishing a Connection
 Simply open the application built as explained above. You can leave the Android device connected over USB to your development PC, thus read real-time logcat, debug the application, etc.
 Connection may take a few seconds.
