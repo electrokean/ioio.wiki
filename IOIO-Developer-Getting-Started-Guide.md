@@ -101,7 +101,7 @@ Not all boards have a silk-screen, so hold the board with the top side (on with 
 - PICKit3 pin 4   (PGD) - IOIO pin 36
 - PICKit3 pin 5   (PGC) - IOIO pin 35
 - 5V to IOIO 5V OR 7.5V-12V to IOIO Vin
-- (optional) 3.3V UART-RX to IOIO pin 4 will give some debug output. Set to 1 stop bit, 38400 baud.
+- (optional) 3.3V UART-RX to IOIO pin 32 will give some debug output. Set to 1 stop bit, 115200 baud.
 
 For programming purposes only, you can skip connecting 5V/Vin, and power the PIC from the programmer (3.3V). This is done by enabling Project Properties > PICkit3 > Power > Power target circuit from PICkit3.
 
@@ -122,7 +122,7 @@ The .ioio file contains the exact same information as the hex file, but it is mo
 
 making *.ioioapp files for flashing
 ------------------------------------------------
-./tools/make-ioio-bundle firmware/latency_tester/dist lat IOIO0003 will create a lat.zip file that if you rename it to lat.ioioapp file then the IOIOManager will know how to use it after pushing it to the sdcard.  Note: you may need to build the bootloader with -DBYPASS_SECURITY when using a IOIOManager you built instead of downloading from the Marketplace because the keys will not match.
+./tools/make-ioio-bundle firmware/latency_tester/dist lat IOIO0023 will create a lat.zip file that if you rename it to lat.ioioapp file then the IOIOManager will know how to use it after pushing it to the sdcard.  Note: you may need to build the bootloader with -DBYPASS_SECURITY when using a IOIOManager you built instead of downloading from the Marketplace because the keys will not match.
 
 Bluetooth Programmer
 --------------------------
