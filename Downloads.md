@@ -454,31 +454,10 @@ For information on how to install firmware images on your board, please refer to
     </ul>
   </td>
 </tr>
-<!-- ******************* RGB LED Matrix ********************** -->
+
+<!-- ******************* RGB LED Matrix Firmware ********************** -->
 <tr>
   <td>RGB LED Matrix</td>
-  <td>   
- <a href="https://github.com/ytai/ioio/blob/rgb-led/release/firmware/application/App-YTAI0001.ioioapp?raw=true">
-<img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fblob%2Frgb-led%2Frelease%2Ffirmware%2Fapplication%2FApp-YTAI0001.ioioapp?raw=true"></a>
-  </td>
-  <td>
-    <ul>
-      <li>IOIO0021</li>
-      <li>IOIO0022</li>
-      <li>IOIO0023</li>
-    </ul>
-    (Bootloader V3.x)
-  </td>
-  <td>
-    <ul>
-      <li>Supports the <a href="http://www.adafruit.com/products/420">16x32 RGB LED Matrix from Adafruit</a> </li>
- 
-    </ul>
-  </td>
-</tr>
-<!-- ******************* RGB LED Matrix Version 2********************** -->
-<tr>
-  <td>RGB LED Matrix V2</td>
   <td>   
  <a href="https://github.com/ytai/ioio/raw/rgb-led/release/firmware/application/App-MIRR0003.ioioapp?raw=true">
 <img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Frgb-led%2Frelease%2Ffirmware%2Fapplication%2FApp-MIRR0003.ioioapp?raw=true"></a>
@@ -493,6 +472,7 @@ For information on how to install firmware images on your board, please refer to
   </td>
   <td>
     <ul>
+  <li>Supports the 32x32 RGB LED Matrix from Seeedstudio</a> </li>
       <li>Supports the <a href="http://www.adafruit.com/products/420">16x32 RGB LED Matrix from Adafruit</a> </li>
  
     </ul>
