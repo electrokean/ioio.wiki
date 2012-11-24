@@ -1,10 +1,12 @@
-<img alt="IOIO Logo" src="https://lh6.googleusercontent.com/_LxebaUxx8xw/TaDL16u6_JI/AAAAAAAATmk/D4JO2R5ntTY/s912/ioio-logo.png" width="100%">
+<img alt="IOIO Logo" src="https://lh6.googleusercontent.com/-NtccMO1M7f4/UDhhwrx26UI/AAAAAAAAjTI/xwTI4Fb8xVQ/s887/ioio-logo.png">
 # IOIO Documentation
 Welcome!
 Here you'll find all the documentation needed for using IOIO (pronounced "yo-yo") as well as contributing to its development.
 If you find anything missing, you can help yourself and others by creating a ticket in the "Issues" menu above.
 
-For an overview of what IOIO is, please refer to [the introductory blog post](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html). More posts available on this blog announcing new features of IOIO as soon as they are released.
+IOIO is a board that provides a client the capability of interfacing with external hardware over a variety of commonly used protocols.
+The original IOIO board have been specifically target to work with Android devices (details [here](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html), see following posts for features added later). The newer IOIO-OTG ("on the go") boards work with both Android devices and PC's (details [here](http://ytai-mer.blogspot.com/2012/05/second-generation-of-ioio-is-in-works.html)).
+The IOIO board is connected to its client over USB or Bluetooth, and provides a high-level Java API on the client side for using its I/O functions as if they were an integral part of the client.
 
 You can purchase a IOIO board online from [Sparkfun Electronics](http://www.sparkfun.com/products/10748), [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), [IOIOMint version from Adafruit](https://www.adafruit.com/products/885) or the [Droidalyzer IOIO board](http://droidalyzer.com/tech.html) from [Seeedstudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO has some additional features: onboard LiPO, header pins, USB power option, Bluetooth dongle, alcohol sensor and app, and laser cut mint tin case.
 
@@ -15,35 +17,38 @@ The [IOIO Gallery](http://pinterest.com/ytaibt/ioio/) lists various IOIO project
 ## User Documentation
 
 ### Starters
-- [Read This Before Connecting](/ytai/ioio/wiki/Read-This-Before-Connecting) - a really short must-read for the impatient **to avoid damaging the board**.
-- [IOIO Beginner's Guide](/ytai/ioio/wiki/IOIO-Beginner's-Guide) - a "getting started" step-by-step tutorial for building your first IOIO application.
-- [Supported Devices](/ytai/ioio/wiki/Supported-Devices) - a list of all tested devices. 
-- [Supported Bluetooth Dongles](/ytai/ioio/wiki/Supported-Bluetooth-Dongles) - a list of all tested bluetooth dongles. 
+- [[Read This Before Connecting|Read-This-Before-Connecting]] - a really short must-read for the impatient **to avoid damaging the board**.
+- [[IOIO Beginner's Guide|IOIO-Beginner's-Guide]] - a "getting started" step-by-step tutorial for building your first IOIO application.
+- [[Supported Devices|Supported-Devices]] - a list of all tested devices. 
+- [[Supported Bluetooth Dongles|Supported-Bluetooth-Dongles]] - a list of all tested bluetooth dongles. 
 
 ### Hardware
-- [Getting To Know The Board](/ytai/ioio/wiki/Getting-To-Know-The Board) - information about the board and the I/O pins.
-- [Power Supply](/ytai/ioio/wiki/Power-Supply) - how to power the board, power considerations.
+- [[Getting To Know The Board|Getting-To-Know-The Board]] - information about the board and the I/O pins.
+- [[Power Supply|Power-Supply]] - how to power the board, power considerations.
 
 ### Software
-- [Downloads](/ytai/ioio/wiki/Downloads) - this page has links to download all the software and firmware you'll need for development.
-- [Release Notes](/ytai/ioio/wiki/Release-Notes) - change log of the various versions of the software and firmware.
-- [IOIOLib Basics](/ytai/ioio/wiki/IOIOLib-Basics) - overview of IOIOLib, the `IOIO` interface and utilities.
-- [Digital I/O](/ytai/ioio/wiki/Digital-IO)
-- [Analog Input](/ytai/ioio/wiki/Analog-Input)
-- [PWM Output](/ytai/ioio/wiki/PWM-Output)
-- [Pulse Input](/ytai/ioio/wiki/Pulse-Input)
-- [UART](/ytai/ioio/wiki/UART)
-- [SPI](/ytai/ioio/wiki/SPI)
-- [TWI](/ytai/ioio/wiki/TWI)
-- [The IOIO Manager Application](/ytai/ioio/wiki/The-IOIO-Manager-Application) - a guide on using the Android application that lets you upgrade the firmware on your board.
+- [[Downloads|Downloads]] - this page has links to download all the software and firmware you'll need for development.
+- [[Release Notes|Release-Notes]] - change log of the various versions of the software and firmware.
+- [[IOIOLib Basics|IOIOLib-Basics]] - overview of IOIOLib.
+- [[IOIOLib Core API|IOIOLib-Core-API]] - introduction to the
+  `IOIO` interface.
+- [[IOIOLib Application Framework|IOIOLib-Application-Framework]] - an important set of utilities that simplify IOIO-based application authoring.
+- [[Digital I/O|Digital-IO]]
+- [[Analog Input|Analog-Input]]
+- [[PWM Output|PWM-Output]]
+- [[Pulse Input|Pulse-Input]]
+- [[UART|UART]]
+- [[SPI|SPI]]
+- [[TWI|TWI]]
+- [[The IOIO Manager Application|The-IOIO-Manager-Application]] - a guide on using the Android application that lets you upgrade the firmware on your board.
 
 ### Connectivity
-- [IOIO Over Bluetooth](/ytai/ioio/wiki/IOIO-Over-Bluetooth)
-- [IOIO Over OpenAccessory](/ytai/ioio/wiki/IOIO-Over-OpenAccessory)
+- [[IOIO Over Bluetooth|IOIO-Over-Bluetooth]]
+- [[IOIO Over OpenAccessory|IOIO-Over-OpenAccessory]]
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
 
 If you're interested in taking part in IOIO development, please apply for membership in the [ioio-dev discussion group](https://groups.google.com/forum/?pli=1#!forum/ioio-dev).
 
-- [IOIO Developer Getting Started Guide](/ytai/ioio/wiki/IOIO-Developer-Getting-Started-Guide)
+- [[IOIO Developer Getting Started Guide|IOIO-Developer-Getting-Started-Guide]]
