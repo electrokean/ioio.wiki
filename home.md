@@ -40,7 +40,8 @@ The [IOIO Gallery](http://pinterest.com/ytaibt/ioio/) lists various IOIO project
 - [[UART|UART]]
 - [[SPI|SPI]]
 - [[TWI|TWI]]
-- [[The IOIO Manager Application|The-IOIO-Manager-Application]] - a guide on using the Android application that lets you upgrade the firmware on your board.
+- [[IOIO-OTG Bootloader and IOIODude|IOIO-OTG-Bootloader-and-IOIODude]] - a guide on using the IOIODude application that lets you upgrade the firmware on your IOIO-OTG board.
+- [[The IOIO Manager Application|The-IOIO-Manager-Application]] - a guide on using the Android application that lets you upgrade the firmware on your IOIO v1 board.
 
 ### Connectivity
 - [[IOIO Over Bluetooth|IOIO-Over-Bluetooth]]
