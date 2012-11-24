@@ -2,6 +2,10 @@
 In this page you'll find the official releases of all the software and firmware you'll need for working with IOIO, packed for easy download.
 For information on how to install firmware images on your board, please refer to [The IOIO Manager Application page](The-IOIO-Manager-Application).
 
+## IOIO-OTG Windows Driver
+
+Provide [this file](https://github.com/ytai/ioio/tree/master/driver/ioio.inf) to the "Add Hardware" wizard. For OSX and Linux no driver is needed.
+
 ## Android Software and IOIO Application Firmware Images
 <table>
 
