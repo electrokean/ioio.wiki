@@ -19,7 +19,7 @@ Every time the IOIO is reset (normally after power-up), the first thing it does 
 
 The application firmware upgrade takes place by connecting your IOIO to a PC (*NOT* and Android, like in IOIO v1 boards bootloader), putting it in bootloader mode (instructions below) and using a program called **IOIODude** for transferring the new firmware image to the board and writing it to its internal flash memory.
 
-The first thing to do is to grab [the latest version of IOIODude]() **ADD LINK** (earlier versions can be found [here]() **ADD LINK**). It is a command-line Java application that can run on Windows / Linux / OSX. Once you download the zip file, extract it somewhere, and open a command shell where it is extracted. Three files are included in the zip, one is the JAR file, with the actual program, the other are a bash script and batch file making it easier to run the JAR. On Linux / OSX, you may need to add execute permissions to the bash script after unzipping:
+The first thing to do is to grab [the latest version of IOIODude](https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0100.zip) (earlier versions can be found [here](https://github.com/ytai/ioio/tree/master/release/apps)). It is a command-line Java application that can run on Windows / Linux / OSX. Once you download the zip file, extract it somewhere, and open a command shell where it is extracted. Three files are included in the zip, one is the JAR file, with the actual program, the other are a bash script and batch file making it easier to run the JAR. On Linux / OSX, you may need to add execute permissions to the bash script after unzipping:
 
     $ chmod a+x ioiodude
 
@@ -126,4 +126,4 @@ The `--reset` flag above, would cause the IOIO to reset as soon as the operation
 
 ## Experimenting
 
-If you want to get a sense of what it looks like to be running custom firmware, grab the `Blink-IOIO0003` (or later) from [the Download page](Downloads). Use IOIODude to install it, and see that it is a dead-simple firmware that just blink the `stat` LED on the board. It will not even establish a USB connection with a PC or an Android when this application is running! Now, reboot the IOIO into bootloader mode, and use IOIODude re-install the standard firmware. Now your IOIO is back to being a IOIO :)
+If you want to get a sense of what it looks like to be running custom firmware, grab the `Blink-IOIO0003` (or later) from [the Downloads page](Downloads). Use IOIODude to install it, and see that it is a dead-simple firmware that just blink the `stat` LED on the board. It will not even establish a USB connection with a PC or an Android when this application is running! Now, reboot the IOIO into bootloader mode, and use IOIODude re-install the standard firmware. Now your IOIO is back to being a IOIO :)
