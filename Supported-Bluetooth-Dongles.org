@@ -54,6 +54,7 @@ Range testing conditions:
 |Tiny Bluetooth 2.0 Wireless Adapter Dongle|[[http://www.dealextreme.com/p/14255][DealExtreme]]|5m|Nexus S|4.0.3|3.03|3.23|Buggy|
 |mumbi Nano Bluetooth Dongle Mini USB-Adapter Class2 EDR V2.0 100m|[[http://www.amazon.de/gp/product/B002T4E7L8/ref=oh_details_o00_s00_i00][Amazon]]|5m|Nexus S|4.0.3|3.03|3.23|Buggy|
 |EDIMAX EB-MDC1 Class1 EDR V2.1 100m |[[http://www.edimax.com/en/produce_detail.php?pd_id=288&pl1_id=13&pl2_id=78][EDIMAX]]|N.A.|Galaxy S5300|2.3.6|3.03|3.24|Chipset Cambridge Silicon Radio Ltd.|
+|rocketfish Micro Bluetooth 2.1 EDR Adapter |[[http://compare.ebay.com/like/321015738173?var=lv&ltyp=AllFixedPriceItemTypes&var=sbar][ebay]]|N.A.|Galaxy S Captivate|2.3.3|3.04|3.24| |
 
 
 
