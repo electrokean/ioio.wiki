@@ -1,7 +1,7 @@
 # IOIO Over Bluetooth for Android
 
 ## Introduction
-Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android device over Bluetooth connection. This is achieved simply by attaching a standard Bluetooth dongle into the USB jack on the IOIO board. On IOIO-OTG boards, use the provided USB male-micro-A-to-female-A adapter cable.
+Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android device over Bluetooth connection. This is achieved simply by attaching a standard USB Bluetooth dongle to the board.
 
 Not every possible dongle has been tested, and some are known not to work. However, most simple once do work. Check [[this page|Supported-Bluetooth-Dongles]] for devices that have been reported to work.
 
@@ -16,6 +16,12 @@ This feature uses code from the [**btstack Open-Source Project**](http://code.go
 Special thanks go to **Matthias Ringwald**, the owner of btstack, for his wonderful code and time spent on supporting this integration!
 
 ## Usage
+
+### Connection
+
+- On IOIO v1 boards, simply plug the dongle into the USB jack on the IOIO board.
+- On IOIO-OTG boards, use the provided USB male-micro-A-to-female-A adapter cable. If you are using a non-standard adapter, the adapter may not correctly identify itself has "host side", so you might need to move the host mode switch on the board to the "force host" (H) position.
+- Make sure the charge limiting potentiometer is all the way clockwise.
 
 ### Pairing
 In order for an application to be able to identify your IOIO boards within range, they first need to be "paired" with your Android device. Pairing is a one-time process done per dongle. Once paired, your Android device is going to remember the specific dongle and will not require pairing again.
