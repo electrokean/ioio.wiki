@@ -12,7 +12,7 @@ The download link to the latest version is in [[the Downloads page|Downloads]] u
 
 ## Usage
 
-You need to start by connecting the IOIO to your PC (over Bluetooth or USB), as described [[on this page|IOIO-Over-USB-PC]]. Once you are connected, and know the port identifier, the bridge tool must be running in the background as long as you want to use the IOIO from the emulator. Open a command shell and run:
+You need to start by connecting the IOIO to your PC (over Bluetooth or USB), as described [[on this page|Using-IOIO-With-a-PC]]. Once you are connected, and know the port identifier, the bridge tool must be running in the background as long as you want to use the IOIO from the emulator. Open a command shell and run:
 
     adb -e forward tcp:4545 tcp:4545
     java -jar bridge.jar <serial_port_id>
