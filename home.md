@@ -21,33 +21,36 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 ### Starters
 - [[Read This Before Connecting|Read-This-Before-Connecting]] - a really short must-read for the impatient **to avoid damaging the board**.
 - [[IOIO Beginner's Guide|IOIO-Beginner's-Guide]] - a "getting started" step-by-step tutorial for building your first IOIO application.
-- [[Supported Devices|Supported-Devices]] - a list of all tested devices. 
-- [[Supported Bluetooth Dongles|Supported-Bluetooth-Dongles]] - a list of all tested bluetooth dongles. 
 
 ### Hardware
 - [[Getting To Know The Board|Getting-To-Know-The Board]] - information about the board and the I/O pins.
 - [[Power Supply|Power-Supply]] - how to power the board, power considerations.
 
-### Software
-- [[Downloads|Downloads]] - this page has links to download all the software and firmware you'll need for development.
-- [[Release Notes|Release-Notes]] - change log of the various versions of the software and firmware.
-- [[IOIOLib Basics|IOIOLib-Basics]] - overview of IOIOLib.
-- [[IOIOLib Core API|IOIOLib-Core-API]] - introduction to the
-  `IOIO` interface.
-- [[IOIOLib Application Framework|IOIOLib-Application-Framework]] - an important set of utilities that simplify IOIO-based application authoring.
-- [[Digital I/O|Digital-IO]]
-- [[Analog Input|Analog-Input]]
-- [[PWM Output|PWM-Output]]
-- [[Pulse Input|Pulse-Input]]
-- [[UART|UART]]
-- [[SPI|SPI]]
-- [[TWI|TWI]]
-- [[IOIO-OTG Bootloader and IOIODude|IOIO-OTG-Bootloader-and-IOIODude]] - a guide on using the IOIODude application that lets you upgrade the firmware on your IOIO-OTG board.
-- [[The IOIO Manager Application|The-IOIO-Manager-Application]] - a guide on using the Android application that lets you upgrade the firmware on your IOIO v1 board.
-
 ### Connectivity
 - [[IOIO Over Bluetooth|IOIO-Over-Bluetooth]]
 - [[IOIO Over OpenAccessory|IOIO-Over-OpenAccessory]]
+
+### Software
+- [[IOIOLib Basics|IOIOLib-Basics]] - overview of IOIOLib.
+- [[IOIOLib Core API|IOIOLib-Core-API]] - introduction to the `IOIO` interface.
+- [[IOIOLib Application Framework|IOIOLib-Application-Framework]] - an important set of utilities that simplify IOIO-based application authoring.
+- [[Digital I/O|Digital-IO]] - get those 0's and 1's in and out.
+- [[Analog Input|Analog-Input]] - measure voltage.
+- [[PWM Output|PWM-Output]] - generate pulse width modulation signals.
+- [[Pulse Input|Pulse-Input]] - measure pulse width and frequency.
+- [[UART|UART]] - communicate with serial devices.
+- [[SPI|SPI]] - control SPI devices as a host.
+- [[TWI|TWI]] - control I²C and SMBus devices as a host.
+
+### Resources
+- [[Downloads|Downloads]] - this page has links to download all the software and firmware you'll need for development.
+- [[Release Notes|Release-Notes]] - change log of the various versions of the software and firmware.
+- [[Supported Devices|Supported-Devices]] - a list of all tested devices. 
+- [[Supported Bluetooth Dongles|Supported-Bluetooth-Dongles]] - a list of all tested bluetooth dongles. 
+
+### Tools
+- [[IOIO-OTG Bootloader and IOIODude|IOIO-OTG-Bootloader-and-IOIODude]] - a guide on using the IOIODude application that lets you upgrade the firmware on your IOIO-OTG board.
+- [[The IOIO Manager Application|The-IOIO-Manager-Application]] - a guide on using the Android application that lets you upgrade the firmware on your IOIO v1 board.
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
