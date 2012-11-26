@@ -47,6 +47,7 @@ Simply open the application built as explained above. You can leave the Android 
 - Multi-IOIO support has not been thoroughly tested. If problems are found, they will hopefully be addressed down the road. It is already known that when using more than one Bluetooth device simultaneously (as opposed to one Bluetooth and one ADB) there may be connection problems. Specifically, make sure your Android device is only **paired** to a single IOIO if you want problem-free connection. Otherwise, your application will try to establish a connection to every paired device and these attempts alone seem to be interfering with existing connections.
 - The latency over Bluetooth is significantly higher than of wired connections (order of 10's of ms).
 - The bandwidth (data rate) of Bluetooth is significantly lower than of wired connections (order of 10's of KB/sec). In practice, this means that bandwidth consuming features (e.g. Analog Input) may not work 100% smoothly. There is a plan to enable programmatic reduction of the analog sample rate in order to mitigate this limitation. Also, some dongles have been observed to exhibit lower bandwidths than others.
+- Many cheap Bluetooth dongles have the same address. This means there is no way they can be used concurrently, with with a single host or with different hosts. The best workaround is to use dongles of different models.
 - On some Android Devices there is a Bug in the Bluetooth Stack where you cannot discover the IOIO Device. The Description of the Problem you can find [here](http://zornsoftware.codenature.info/blog/pairing-spp-bluetooth-devices-with-android-phones.html). As a workaround there is an free Application on the Android Market named ["Bluetooth Class Zero"](https://play.google.com/store/apps/details?id=info.zornsoftware.bluetoothclasszero)
 
 ## Troubleshooting
@@ -54,9 +55,6 @@ If you are having trouble with Bluetooth, here are some things you can do with y
 - Make sure the current-limiting potentiometer on the board is turned fully clockwise (no current limiting). Many dongles will misbehave when limiting their current.
 - Unpair, restart the phone, pair again.
 - Try pairing from your PC. You should get a serial port. Open a terminal on that port, see if you're getting a handshake message from the IOIO.
-
-### Hardware troubleshooting
-If the above techniques don't work, or don't work well enough, changing the hardware may be the easiest solution.
 - Some dongles won't work with IOIO. For example if the dongle presents itself as a USB hub. See [Supported Bluetooth Dongles](Supported-Bluetooth-Dongles).
 - Some Android versions and devices won't work with IOIO over Blueooth. Check if the device supports SPP (Serial Port Profile) and check this list: [Supported Devices](Supported-Devices).
 - Some dongles work with one Android device but not with an other. Because of this, please add your tested dongle with all information to the [Supported Bluetooth Dongles](Supported-Bluetooth-Dongles) list.
