@@ -58,6 +58,7 @@ PC:
 ### Tools
 - [[IOIO-OTG Bootloader and IOIODude|IOIO-OTG-Bootloader-and-IOIODude]] - a guide on using the IOIODude application that lets you upgrade the firmware on your IOIO-OTG board.
 - [[The IOIO Manager Application|The-IOIO-Manager-Application]] - a guide on using the Android application that lets you upgrade the firmware on your IOIO v1 board.
+- [[Android Emulator Bridge|Android-Emulator-Bridge]] - use IOIO with the Android emulator.
 
 ## Developer Documentation
 *Most users shouldn't care about this section. This is only relevant if you want to take part in developing IOIO or interested in hacking the underlying IOIO software.*
