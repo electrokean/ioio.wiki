@@ -9,7 +9,7 @@ An existing application code written to work over USB does not need to change to
 
 **Note that Bluetooth is only supported on Android API level 7 ("2.1-update1") and higher.**
 
-If your IOIO is running old firmware that does not support Bluetooth, you can upgrade your firmware by following the instructions [[on this page|IOIO%20Firmware%20Upgrade%20for%20Bluetooth]].
+If your IOIO is running old firmware that does not support Bluetooth, you can upgrade your firmware by following the instructions [[on this page|IOIO-Firmware-Upgrade-for-Bluetooth]].
 
 ## Credits
 This feature uses code from the [**btstack Open-Source Project**](http://code.google.com/p/btstack/). This is an excellent library, especially suited for embedded devices, which enabled delivery of this feature in a timely manner.
