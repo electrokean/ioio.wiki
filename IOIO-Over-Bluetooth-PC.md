@@ -11,8 +11,6 @@ If your IOIO is running old firmware that does not support Bluetooth, you can up
 This feature uses code from the [**btstack Open-Source Project**](http://code.google.com/p/btstack/). This is an excellent library, especially suited for embedded devices, which enabled delivery of this feature in a timely manner.
 Special thanks go to **Matthias Ringwald**, the owner of btstack, for his wonderful code and time spent on supporting this integration!
 
-The PC-side code is using the [**PureJavaComm library**](http://www.sparetimelabs.com/purejavacomm/index.html). This library is a key component in the PC-port of IOIOLib, enabling a cross-platform access to serial devices from Java. Special thanks to **Kustaa "Kusti" Nyholm** for making this great library and for spending time answering questions and addressing issues.
-
 ## Usage
 
 ### Connection
@@ -28,7 +26,10 @@ In order for an application to be able to identify your IOIO boards within range
 - Open Bluetooth settings on the PC, and start a scan for adding a new device.
 - You should see a device called `IOIO (xx:xx)`, where `xx:xx` are the last 4 digits of your IOIO's address. If you have more than one IOIO, each one will have a different address, making it possible to distinguish between them. The address comes from the dongle and *not* from the IOIO, so if you swap two dongles, the addresses will go with the dongles and not with the IOIOs.
 - You will be asked for a PIN code. Enter **4545**.
-- Your IOIO is now paired, until you manually Unpair it (by long clicking the device from the same screen).
+- Your IOIO is now paired, until you manually Unpair it.
+
+### Next Steps
+Once paired, the IOIO will act as a serial device, [[just like it does in USB device mode|IOIO-Over-USB-Device]]. The rest of the process is identical to what is written on that page.
 
 ### Caveats
 
