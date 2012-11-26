@@ -14,7 +14,7 @@ You can get answers to questions and get news about IOIO on the [ioio-users disc
 
 The [IOIO Gallery](http://pinterest.com/ytaibt/ioio/) lists various IOIO projects to give you some ideas of what you can do with IOIO.
 
-And this is [the blog of Ytai](ytai-mer.blogspot.com), the inventor of IOIO, where new developments are normally announced. Specifically, [this introductory post](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html) provides a good overview of this technology.
+And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IOIO, where new developments are normally announced. Specifically, [this introductory post](http://ytai-mer.blogspot.com/2011/04/meet-ioio-io-for-android.html) provides a good overview of this technology.
 
 ## User Documentation
 
