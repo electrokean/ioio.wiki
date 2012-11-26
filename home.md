@@ -34,7 +34,7 @@ Android:
 - [[IOIO Over OpenAccessory|IOIO-Over-OpenAccessory]]
 
 PC:
-- [[IOIO Over USB in Device Mode|IOIO-Over-USB-Device]]  (*only for IOIO-OTG*)
+- [[Using IOIO With a PC|Using-IOIO-With-a-PC]]
 - [[IOIO Over Bluetooth for PC|IOIO-Over-Bluetooth-PC]]
 
 ### Software
