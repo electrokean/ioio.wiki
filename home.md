@@ -27,8 +27,15 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 - [[Power Supply|Power-Supply]] - how to power the board, power considerations.
 
 ### Connectivity
-- [[IOIO Over Bluetooth|IOIO-Over-Bluetooth]]
+
+Android:
+- [[IOIO Over ADB|IOIO-Over-ADB]]
+- [[IOIO Over Bluetooth for Android|IOIO-Over-Bluetooth]]
 - [[IOIO Over OpenAccessory|IOIO-Over-OpenAccessory]]
+
+PC:
+- [[IOIO Over USB in Device Mode|IOIO-Over-USB-Device]]
+- [[IOIO Over Bluetooth for PC|IOIO-Over-Bluetooth-PC]]
 
 ### Software
 - [[IOIOLib Basics|IOIOLib-Basics]] - overview of IOIOLib.
