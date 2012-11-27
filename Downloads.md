@@ -8,6 +8,18 @@ In this page you'll find the official releases of all the software and firmware 
 
 Provide [this file](https://github.com/ytai/ioio/tree/master/driver/ioio.inf) to the "Add Hardware" wizard. For OSX and Linux no driver is needed.
 
+## Tools
+
+Latest versions of the tools:
+<table>
+<tr><th>Tool (link)</th><th>Version</th><th>Comments</th></tr>
+<tr><td>[[IOIOManager|https://github.com/ytai/ioio/raw/master/release/apps/IOIOManager-4.apk]] (Android application)</td><td>1.3</td><td>[[Documentation|The-IOIO-Manager-Application]]</td></tr>
+<tr><td>[[IOIODude|https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0100.zip]]</td><td>1.00</td><td>[[Documentation|IOIO-OTG-Bootloader-and-IOIODude]]</td></tr>
+<tr><td>[[IOIOBridge|https://github.com/ytai/ioio/raw/master/release/apps/IOIOBridge-0100.zip]]</td><td>1.00</td><td>[[Documentation|IOIO-Bridge]]</td></tr>
+</table>
+
+Older versions of all the tools can be found [[here|https://github.com/ytai/ioio/tree/master/release/apps]].
+
 ## Android Software and IOIO Application Firmware Images
 <table>
 
