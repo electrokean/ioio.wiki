@@ -23,7 +23,7 @@ You are seeing an error message such as:
     Unable to resolve target 'android-10'
     Unable to resolve target 'Google Inc.:Google APIs:10'
 
-<img src="https://lh5.googleusercontent.com/--fCTKONtqtc/ULXUrmblJ2I/AAAAAAAAlgc/Gp3D-53r5Es/s1005/unable-to-resolve-android.png">
+<img src="https://lh5.googleusercontent.com/--fCTKONtqtc/ULXUrmblJ2I/AAAAAAAAlgc/Gp3D-53r5Es/s1005/unable-to-resolve-android.png" style="max-width:50%;background-color:FFF">
 
 ### Solution
 Right-click project > Properties > Android tab:
