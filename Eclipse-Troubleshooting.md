@@ -10,7 +10,7 @@ This page is **not** intended to be a guide for setting up Eclipse **or** the An
 
 ## General Diagnosis & Recovery Steps
 
-- **First and most important: do not struggle with getting any other projects build correctly before you get IOIOLibAndroid building!** All the other projects depend on IOIOLibAndroid, and will fail to build If their dependency doesn't build. If you see a red-cross icon next to the IOIOLibAndroid project, right click all the other projects (tip: you can select them all and then right-click once) and select "Close Project". Open the "Problems" view in Eclipse, through Window > Show View... > Problems. Then debug the IOIOLibAndroid build according to the suggestions below. Only once this is fixed, move on to IOIOLibBT and/or IOIOLibAccessory, if you are using them, and only then to your application project.
+- **First and most important: do not struggle with getting any other projects to build correctly before you get IOIOLibAndroid building!** All the other projects depend on IOIOLibAndroid, and will fail to build If their dependency doesn't build. If you see a red-cross icon next to the IOIOLibAndroid project, right click all the other projects (tip: you can select them all and then right-click once) and select "Close Project". Open the "Problems" view in Eclipse, through Window > Show View... > Problems. Then debug the IOIOLibAndroid build according to the suggestions below. Only once this is fixed, move on to IOIOLibBT and/or IOIOLibAccessory, if you are using them, and only then to your application project.
 - Sometimes Eclipse just gets into a weird transient state. Right click the project and click Refresh. Then go to Project > Clean... and select "Clean all projects". We're assuming here that you are using "Build Automatically", which can be set under the "Project" menu. In many cases, just cleaning and rebuilding makes some build problems go away. In particular, **after trying each of the solutions proposed below, try a Clean-Build cycle**.
 
 ## Missing Build Target
@@ -23,7 +23,7 @@ You are seeing an error message such as:
     Unable to resolve target 'android-10'
     Unable to resolve target 'Google Inc.:Google APIs:10'
 
-<img src="https://lh5.googleusercontent.com/--fCTKONtqtc/ULXUrmblJ2I/AAAAAAAAlgc/Gp3D-53r5Es/s1005/unable-to-resolve-android.png" style="max-width:50%;background-color:FFF">
+<img src="https://lh5.googleusercontent.com/--fCTKONtqtc/ULXUrmblJ2I/AAAAAAAAlgc/Gp3D-53r5Es/s1005/unable-to-resolve-android.png">
 
 ### Solution
 Right-click project > Properties > Android tab:
