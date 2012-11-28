@@ -25,15 +25,16 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 ### Hardware
 - [[Getting To Know The Board|Getting-To-Know-The Board]] - information about the board and the I/O pins.
 - [[Power Supply|Power-Supply]] - how to power the board, power considerations.
+- [[Eclipse Troubleshooting|Eclipse Troubleshooting]] - problems and solutions to common Eclipse-related problems.
 
 ### Connectivity
 
-Android:
+**Android:**
 - [[IOIO Over ADB|IOIO-Over-ADB]]
 - [[IOIO Over Bluetooth for Android|IOIO-Over-Bluetooth]]
 - [[IOIO Over OpenAccessory|IOIO-Over-OpenAccessory]]
 
-PC:
+**PC:**
 - [[Using IOIO With a PC|Using-IOIO-With-a-PC]]
 - [[IOIO Over Bluetooth for PC|IOIO-Over-Bluetooth-PC]]
 
