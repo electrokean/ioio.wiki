@@ -21,11 +21,11 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 ### Starters
 - [[Read This Before Connecting|Read-This-Before-Connecting]] - a really short must-read for the impatient **to avoid damaging the board**.
 - [[IOIO Beginner's Guide|IOIO-Beginner's-Guide]] - a "getting started" step-by-step tutorial for building your first IOIO application.
+- [[Eclipse Troubleshooting|Eclipse Troubleshooting]] - problems and solutions to common Eclipse-related problems.
 
 ### Hardware
 - [[Getting To Know The Board|Getting-To-Know-The Board]] - information about the board and the I/O pins.
 - [[Power Supply|Power-Supply]] - how to power the board, power considerations.
-- [[Eclipse Troubleshooting|Eclipse Troubleshooting]] - problems and solutions to common Eclipse-related problems.
 
 ### Connectivity
 
