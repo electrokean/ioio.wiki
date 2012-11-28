@@ -42,7 +42,7 @@ Then select the SDK to install:
 ### Explanation
 Which Android target to build against is part of the project configuration. Each user might have a different set of actual SDKs installed. The projects are released with the minimum required target configured for them.
 
-## UsbManager cannot be resolved
+## Missing Google APIs for IOIOLibAccessory
 
 ### Symptoms
 
@@ -82,7 +82,7 @@ If that's what Android requires, who are we to argue?
 
 ## Project Dependency Issues
 
-## Symptoms
+### Symptoms
 
 One of the dependent projects (IOIOLibBT, IOIOLibAccessory or an application project) fail to build with something like:
 
@@ -95,7 +95,7 @@ One of the dependent projects (IOIOLibBT, IOIOLibAccessory or an application pro
 
 **INSERT PICTURE (dependecy-symptoms)**
 
-## Solution
+### Solution
 IOIOLibAccessory and IOIOLibBT as well as any application project depend on IOIOLibAndroid. Application projects may additional depend on IOIOLibBT and/or IOIOLibAccessory. These two are optional: if you don't require Bluetooth support or OpenAccessory support in your project, you can simply remove the dependency, as explained below, and the application should build fine.
 
 One of the dependent projects is either:
@@ -105,6 +105,29 @@ One of the dependent projects is either:
 
 **INSERT IMAGE**
 
-## Explanation
+### Explanation
 The project dependency, among other things, tells the compiler where to search for some of the classes that the dependent project uses. If the depended project is not there, the compiler will (rightfully) complain.
 
+## Corrupt Directory Structure for IOIOLibAndroid
+
+### Symptoms
+
+IOIOLibAndroid fails to build with the following errors:
+
+    ConnectionLostException cannot be resolved to a type
+    IncompatibilityException cannot be resolved to a type
+    IOIO cannot be resolved to a type
+    The import ioio.lib.api cannot be resolved
+    ...
+
+**INSERT PICTURE (copy-projects-symptoms)**
+
+### Solution
+
+Re-import IOIOLibAndroid, and make sure **not** to let Eclipse copy it into the workspace. If you want, you can copy the IOIOLib directory yourself into the workspace directory, and then import without copying.
+
+**INSERT PICTURE (copy-projects)**
+
+### Explanation
+
+The project files for IOIOLibAndroid are not in the root directory of IOIOLib and have some relative references to directories outside the project directory. The "copy to workspace" feature does not know about it, and those external sources end up missing.
