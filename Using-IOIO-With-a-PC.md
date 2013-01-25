@@ -15,6 +15,7 @@ If you are using Bluetooth, follow the instructions [[on this page|IOIO-Over-Blu
 - Make sure the host mode switch on the board is in the auto ("A") position. This will enable the IOIO to act as a USB device (whereas the other mode forces it to host mode).
 - Connect the IOIO to a PC with a micro-B USB cable. If it is not externally powered, it should power up at this point (red `pwr` LED is constantly on).
 - If you are running on Windows, you may be prompted for drivers. Grab them from [[the Downloads page|Downloads]].
+- If you are running on Linux, it is highly recommended that you download a udev rules file from [[the Downloads page|Downloads]], and copy it to your rules directory (`sudo cp 50-ioio.rules /etc/udev/rules.d`). Then restart udev (`sudo restart udev` or `sudo /etc/init.d/udev restart`). This is a one-time process.
 
 At this point, your PC should have an additional virtual serial port visible.
 
@@ -25,8 +26,9 @@ At this point, your PC should have an additional virtual serial port visible.
 Finding the port identifier is OS specific:
 - On Windows 7, open the "Devices and Printers" application from the start menu. You should see something like IOIO-OTG (COMxx). Note the COM number.
 - On earlier versions of Windows, right click "My Computer" > Manage > Device Manager > expand Ports (COM & LPT) and find the COM number of IOIO-OTG.
-- On OSX, run ls /dev/tty.usb* and note the output. If there is more than one, the simplest thing to do it to run this twice with and without the IOIO connected and note the difference.
-- On Linux, run ls /dev/ttyUSB* or ls /dev/ttyACM* and note the output. If there is more than one, the simplest thing to do it to run this twice with and without the IOIO connected and note the difference.
+- On OSX, run `ls /dev/tty.usb*` from a command shell and note the output. If there is more than one, the simplest thing to do it to run this twice with and without the IOIO connected and note the difference.
+- On Linux, assuming you installed the udev rules file as explained above, 
+run `ls /dev/IOIO*` and note the output.
 
 Alternately, you can attempt to run a IOIO application once without providing the port identifier, and let it try to auto-detect. If it succeeds, the port identifier will appear in its logs.
 
