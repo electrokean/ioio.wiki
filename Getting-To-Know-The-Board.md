@@ -1,6 +1,6 @@
 # Getting To Know The Board
 
-This page contains information regarding the original (V1) IOIO boards. For information on the newer IOIO-OTG board, please visit [This page](Getting-To-Know-OTG).
+> This page contains information regarding the original (V1) IOIO boards. For information on the newer IOIO-OTG board, please visit [This page](Getting-To-Know-OTG).
 
 ## Overview
 The IOIO board contains the following components:
@@ -35,6 +35,7 @@ For convenience, the common pin functions are presented graphically on the botto
 ## Detailed Pin Function Table
 
 This table applies to IOIO V1.1 - V1.5 boards.
+Specific design files can be downloaded [[here|https://github.com/ytai/ioio/tree/master/hardware]].
 
 ####Legend:
 - A/D: pin can be used as analog input
