@@ -1,6 +1,6 @@
 # Getting To Know The IOIO-OTG Board
 
-This page contains information regarding the IOIO-OTG board. For information on the original (V1) IOIO board, please visit [This page](Getting-To-Know-The-Board).
+> This page contains information regarding the IOIO-OTG board. For information on the original (V1) IOIO board, please visit [This page](Getting-To-Know-The-Board).
 
 ## Overview
 The IOIO-OTG board contains the following components:
@@ -33,9 +33,11 @@ For convenience, the common pin functions are presented graphically on the botto
 - The pin marked with "Pi" can be used as peripheral input (but not output).
 - Pins marked with DAx and CLx are used for [TWI](TWI).
 
+
 ## Detailed Pin Function Table
 
 This table applies to IOIO-OTG (V2.0) boards.
+Specific design files can be downloaded [[here|https://github.com/ytai/ioio/tree/master/hardware]].
 
 ####Legend:
 - A/D: pin can be used as analog input
