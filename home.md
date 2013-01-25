@@ -37,7 +37,7 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 
 **PC:**
 - [[Using IOIO With a PC|Using-IOIO-With-a-PC]]
-- [[IOIO Over Bluetooth for PC|IOIO-Over-Bluetooth-PC]]
+- [[IOIO Over Bluetooth for PC|IOIO-Over-Bluetooth-for-PC]]
 
 ### Software
 - [[IOIOLib Basics|IOIOLib-Basics]] - overview of IOIOLib.
