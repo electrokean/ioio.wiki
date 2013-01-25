@@ -34,7 +34,7 @@ For convenience, the common pin functions are presented graphically on the botto
 
 ## Detailed Pin Function Table
 
-This table applies to IOIO V1.1 - V1.5 boards.
+This table applies to IOIO V1.1 - V1.5 boards.<br>
 Specific design files can be downloaded [[here|https://github.com/ytai/ioio/tree/master/hardware]].
 
 ####Legend:
