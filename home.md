@@ -26,7 +26,8 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 ### Hardware
 - [[Getting to Know the IOIO-OTG Board|Getting-To-Know-The-IOIO-OTG-Board]] - information about the IOIO-OTG board and the I/O pins.
 - [[Getting To Know The IOIO V1 Board|Getting-To-Know-The Board]] - information about the IOIO board and the I/O pins.
-- [[Power Supply|Power-Supply]] - how to power the board, power considerations.
+- [[Power Supply (IOIO-OTG)|Power-Supply-OTG]] - how to power the IOIO-OTG board, power considerations.
+- [[Power Supply (IOIO V1)|Power-Supply]] - how to power the IOIO V1 board, power considerations.
 
 ### Connectivity
 
