@@ -68,7 +68,7 @@ The IOIO exposes itself as a serial port to the PC. You need to figure out the n
  - On Windows 7, open the "Devices and Printers" application from the start menu. You should see something like IOIO-OTG (COM*xx*). Note the COM number.
  - On earlier versions of Windows, right click "My Computer" > Manage > Device Manager > expand Ports (COM & LPT) and find the COM number of IOIO-OTG.
  - On OSX, run `ls /dev/tty.usb*` and note the output. If there is more than one, the simplest thing to do it to run this twice with and without the IOIO connected and note the difference.
- - On Linux, run `ls /dev/ttyUSB*` or `ls /dev/ttyACM*` and note the output. If there is more than one, the simplest thing to do it to run this twice with and without the IOIO connected and note the difference.
+ - On Linux, run `ls /dev/IOIO*` and note the output. If you don't see any device by that name, you probably forgot to install the udev rule available from [[the Downloads page|Downloads]].
 
 ## Testing
 
@@ -127,3 +127,13 @@ The `--reset` flag above, would cause the IOIO to reset as soon as the operation
 ## Experimenting
 
 If you want to get a sense of what it looks like to be running custom firmware, grab the `Blink-IOIO0003` (or later) from [the Downloads page](Downloads). Use IOIODude to install it, and see that it is a dead-simple firmware that just blink the `stat` LED on the board. It will not even establish a USB connection with a PC or an Android when this application is running! Now, reboot the IOIO into bootloader mode, and use IOIODude re-install the standard firmware. Now your IOIO is back to being a IOIO :)
+
+## Configuration Wipe
+
+The bootloader keeps an area in Flash memory for its own use. Currently, this includes a fingerprint of the currently-installed application image and an oscillator tuning value. The latter is discussed in detail below. In case you want to start fresh for some reason, it is possible to force the bootloader to wipe this memory area. This is accomplished by executing the Boot Sequence while pin 1 is shorted to GND. If connected to a host while doing so, the bootloader will immediately start after the wipe. Otherwise, and oscillator calibration must be performed first.
+
+### Oscillator Calibration
+
+The PIC chip on the IOIO board uses an internal RC oscillator as its clock source. The advantage of using it is reduced cost, board space and 2 extra pins available for fun. The disadvantage is that the RC oscillator may be inaccurate if not properly tuned, which may cause USB connectivity to be unreliable. To mitigate that, the IOIO-OTG bootloader is capable of automatically calibrate the oscillator, by synchronizing itself on a clock provided by a USB host. When the IOIO-OTG is powered on, if the bootloader detects that there is no current tuning value, it will start blinking the stat (yellow) LED very quickly, signaling that it is expecting you to connect it to a USB host. Once you do that, it will calibrate itself, store the value in Flash memory and move on. Upon next power-up, the value will be read from Flash and the calibration process is skipped.
+
+You may encounter this fast-blink situation on a freshly-installed bootloader, or if you executed the configuration wipe procedure described above (which is also how you would *force* a recalibration if you ever wanted to). If you just got a new IOIO-OTG, chances are that the initial calibration procedure has been done for you at the factory, so if the LED does not blink, it does not mean that something is wrong.
