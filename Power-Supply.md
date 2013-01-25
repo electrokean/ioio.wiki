@@ -1,4 +1,6 @@
-# Power Supply
+# Power Supply (IOIO V1)
+
+> This page is relevant to the IOIO V1 board. For IOIO-OTG, visit [[this page|Power-Supply-OTG]]
 
 ## Basic Connection
 The most common way of powering the IOIO is by connecting a DC voltage source, anywhere between 5V-15V, with the (+) side going to one of the three pins marked as "VIN" and the (-) side going to one of the nine pins marked as GND. As soon as this is done, the red power LED should light.
