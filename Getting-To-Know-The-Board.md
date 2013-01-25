@@ -1,6 +1,6 @@
 # Getting To Know The Board
 
-> This page contains information regarding the original (V1) IOIO boards. For information on the newer IOIO-OTG board, please visit [This page](Getting-To-Know-OTG).
+> This page contains information regarding the original (V1) IOIO boards. For information on the newer IOIO-OTG board, please visit [This page](Getting-To-Know-The-IOIO-OTG-Board).
 
 ## Overview
 The IOIO board contains the following components:
