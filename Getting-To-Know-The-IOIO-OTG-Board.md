@@ -36,8 +36,8 @@ For convenience, the common pin functions are presented graphically on the botto
 
 ## Detailed Pin Function Table
 
-This table applies to IOIO-OTG (V2.0) boards.
-Specific design files can be downloaded [[here|https://github.com/ytai/ioio/tree/master/hardware]].
+This table applies to IOIO-OTG (V2.0) boards.<br>
+Specific design files in EAGLE format can be downloaded [[here|https://github.com/ytai/ioio/tree/master/hardware]].
 
 ####Legend:
 - A/D: pin can be used as analog input
