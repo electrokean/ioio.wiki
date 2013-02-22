@@ -147,57 +147,6 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 <table>
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
-<!-- ******************* VERSION 3.10 + App 3.30 ********************** -->
-<tr>
-  <td>3.10 + App V3.30 (<b>release candidate for IOIO V1</b>)</td>
-  <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0310-App-IOIO0330.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0310-App-IOIO0330.ioioimg"></a>
-  </td>
-  <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0310-App-IOIO0330.zip">Boot-IOIO0310-App-IOIO0330.zip</a>
-  </td>
-  <td>
-    <ul>
-      <li>SPRK0012</li>
-      <li>SPRK0013</li>
-      <li>SPRK0014</li>
-      <li>SPRK0015</li>
-      <li>SPRK0016</li>
-      <li>MINT0010</li>
-      <li>SPRK0020</li>
-    </ul>
-  </td>
-  <td>
-    <ul>
-      <li>A unified image containing Bootloader V3.10 and App V3.30. See <a href="Release-Notes">release notes</a> for each of them.</li>
-    </ul>
-  </td>
-</tr>
-
-<!-- ******************* VERSION 3.10 ********************** -->
-<tr>
-  <td>3.10 (<b>release candidate for IOIO V1</b>)</td>
-  <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0310.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0310.ioioimg"></a>
-  </td>
-  <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0310.zip">Boot-IOIO0310.zip</a>
-  </td>
-  <td>
-    <ul>
-      <li>SPRK0012</li>
-      <li>SPRK0013</li>
-      <li>SPRK0014</li>
-      <li>SPRK0015</li>
-      <li>SPRK0016</li>
-      <li>MINT0010</li>
-      <li>SPRK0020</li>
-    </ul>
-  </td>
-  <td>
-    See <a href="Release-Notes">release notes</a>.
-  </td>
-</tr>
 <!-- ******************* VERSION 3.06 + App 3.26 ********************** -->
 <tr>
   <td>3.06 + App V3.26 (<b>recommended for IOIO V1</b>)</td>
