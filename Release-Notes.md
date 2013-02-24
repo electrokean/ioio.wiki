@@ -1,5 +1,33 @@
 # Release Notes
 
+<!--Fixed bug in AnalogInput causing an expected behavior whenever more than 12 pins are used concurrently.-->
+
+## IOIO Bridge V1.00 (IOIOBridge-0100)
+* A Java console application allowing an Android connected to a PC or an Android emulator running on a PC to access a physical IOIO board connected to this PC over Bluetooth or as a USB device.
+* Assists in debugging, especially when using Bluetooth on the Android is undesirable.
+
+## IOIODude V1.00 (IOIODude-0100)
+* A Java console application for communication with the device bootloader.
+* Allows reading version numbers from bootloader and app and flashing new app firmware.
+
+## Device Bootloader V4.00 (DevBoot-IOIO0400)
+* Initial version of the device-mode bootloader.
+* Only works on the IOIO-OTG board.
+* Supports firmware upgrades via IOIODude.
+* Automatic internal oscillator calibration by connecting to a USB host.
+
+## Bootloader V3.10 (Boot-IOIO0310)
+
+> **Note**: This version is broken (firmware upgrades do not work). A new one will follow shortly.
+
+* Added a configuration for IOIO-OTG (although the recommended bootloader for that is the device bootloader).
+* Rebuilt with various changes in libusb, having no semantic impact on IOIO V1.
+
+## Application V3.30 (App-IOIO0330)
+* Support for USB device mode and IOIO-OTG.
+* Revised IOIOLib to have an Android library and a PC library.
+* Fixed an unlikely race condition in ByteQueue.
+
 ## Application V3.26 (App-IOIO0326)
 * Fixed a firmware bug preventing TWI working with 10-bit addresses.
 * Some firmware fixes to input capture (pulse input).
