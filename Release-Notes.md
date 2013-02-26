@@ -1,6 +1,11 @@
 # Release Notes
 
-<!--Fixed bug in AnalogInput causing an expected behavior whenever more than 12 pins are used concurrently.-->
+## Application V4.00 (App-IOIO0400)
+* Added [[Capacitive Sensing|Capacitive-Sensing]], allowing up to 16 concurrent channels.
+* Fixed bug in AnalogInput causing an expected behavior whenever more than 12 pins are used concurrently.
+
+## Bootloader V3.11 (Boot-IOIO0311)
+* Fixed ADB bug which prevented V3.10 from working with IOIO Manager.
 
 ## IOIO Bridge V1.00 (IOIOBridge-0100)
 * A Java console application allowing an Android connected to a PC or an Android emulator running on a PC to access a physical IOIO board connected to this PC over Bluetooth or as a USB device.
