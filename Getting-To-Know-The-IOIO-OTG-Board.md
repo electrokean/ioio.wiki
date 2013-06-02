@@ -1,4 +1,4 @@
-# Getting To Know The IOIO-OTG Board
+# Getting To Know The
 
 > This page contains information regarding the IOIO-OTG board. For information on the original (V1) IOIO board, please visit [This page](Getting-To-Know-The-Board).
 
