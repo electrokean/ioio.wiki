@@ -1,10 +1,6 @@
 # Getting To Know The
 
-> This page contains information regarding the IOIO-OTG board. For information on the original (V1) IOIO board, please visit [This page](Getting-To-Know-The-Board).
-
-## Overview
-The IOIO-OTG board contains the following components:
-
+> This page contains information regarding th
 1.  **USB connector** (micro-AB, female): Used to connect to host computer, an Android device or a Bluetooth dongle.
 2.  **Power jack** (2-pin JST, female): Used for power supply to the board. Voltage between 5V-15V should be supplied.
 3.  **GND pins** (10 pins): Ground connection.
