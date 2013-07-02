@@ -3,7 +3,7 @@
 ## Introduction
 Starting at Bootloader V3.0 + App V3.10, IOIO can communicate with your Android device over Bluetooth connection. This is achieved simply by attaching a standard USB Bluetooth dongle to the board.
 
-Not every possible dongle has been tested, and some are known not to work. However, most simple once do work. Check [[this page|Supported-Bluetooth-Dongles]] for devices that have been reported to work.
+Not every possible dongle has been tested, and some are known not to work. However, most simple ones do work. Check [[this page|Supported-Bluetooth-Dongles]] for devices that have been reported to work.
 
 An existing application code written to work over USB does not need to change to add Bluetooth support, if it is using [[the IOIOLib Application Framework|IOIOLib-Application-Framework]]. However, it will need to be re-built against the Bluetooth libraries according to the instructions below.
 
