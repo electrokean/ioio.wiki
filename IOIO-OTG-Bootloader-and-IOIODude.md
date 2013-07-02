@@ -2,7 +2,7 @@
 
 The IOIO-OTG boards include a microcontroller (of the PIC24F family) that runs firmware which makes the board do what it does. When the boards are manufactured, someone on the production line programs (or "flashes") the latest stable version of the firmware to the flash memory that is on the microcontroller, so that when you get the board, it already works out of the box.
 
-However, the firmware code is under continuous development, and ever so often new features are introduced, or bugs are fixed. This means that by upgrading the firmware, you can constantly improve the value of your board without needing to buy a new one!  Upgrading the firmware is a simple and fast process, and this document will guide you through the required steps.
+However, the firmware code is under continuous development, and every so often new features are introduced, or bugs are fixed. This means that by upgrading the firmware, you can constantly improve the value of your board without needing to buy a new one!  Upgrading the firmware is a simple and fast process, and this document will guide you through the required steps.
 Furthermore, if you are familiar with PIC programming and would like to add a custom feature to your IOIO, you can download the firmware code, make changes to it, package it, and then use the information in this document to program it to your IOIO board, or distribute your custom firmware for others to enjoy.
 
 >**Note:** This information is specific to IOIO-OTG boards. For IOIO V1 boards, please refer to [The IOIO Manager Application page](The-IOIO-Manager-Application).
