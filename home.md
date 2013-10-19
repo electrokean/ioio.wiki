@@ -8,7 +8,15 @@ The IOIO is a board that provides a host machine the capability of interfacing w
 The original IOIO board has been specifically designed to work with Android devices. The newer IOIO-OTG ("on the go") boards work with both Android devices and PC's (details [here](http://ytai-mer.blogspot.com/2012/05/second-generation-of-ioio-is-in-works.html)).
 The IOIO board can be connected to its host over USB or Bluetooth, and provides a high-level Java API on the host side for using its I/O functions as if they were an integral part of the client.
 
-You can purchase a IOIO-OTG board online from [Sparkfun Electronics](https://www.sparkfun.com/products/11343). Other versions can be purchased from [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), [IOIOMint version from Adafruit](https://www.adafruit.com/products/885) or the [Droidalyzer IOIO board](http://droidalyzer.com/tech.html) from [SeeedStudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO and IOIOMint have some additional features such as onboard LiPO, header pins and laser cut mint tin case.
+You can purchase a IOIO-OTG board online from:
+- [SeeedStudio](http://www.seeedstudio.com/depot/ioio-otg-for-android-p-1615.html) (**primary manufacturer** - manufacturing, testing and service standards have been inspected).
+- [Sparkfun Electronics](https://www.sparkfun.com/products/11343) (**primary manufacturer** - manufacturing, testing and service standards have been inspected).
+- [Jaycon Systems](http://www.jayconsystems.com/ioio-otg.html).
+- [LinkSprite](http://linksprite.com/wiki/index.php5?title=IOIO-OTG).
+- [CuteDigi](http://www.cutedigi.com/development-tools/pic/ioio-otg-for-android.html).
+- [AliExpress](http://www.aliexpress.com/store/product/Free-Shipping-IOIO-OTG/600038_781363573.html).
+
+Other versions can be purchased from [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), [IOIOMint version from Adafruit](https://www.adafruit.com/products/885) or the [Droidalyzer IOIO board](http://droidalyzer.com/tech.html) from [SeeedStudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO and IOIOMint have some additional features such as onboard LiPO, header pins and laser cut mint tin case.
 
 You can get answers to questions and get news about IOIO on the [ioio-users discussion group](https://groups.google.com/d/forum/ioio-users).
 
