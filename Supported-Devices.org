@@ -20,6 +20,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |ALCATEL ONE TOUCH 918D|2.3.6|3.01|3.23|yes|?||
+|ALCATEL ONE TOUCH 995 GSM|2.3.6|3.01|3.23|yes|?||
 
 *** Asus
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
