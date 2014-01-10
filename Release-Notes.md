@@ -17,7 +17,8 @@
 ## Device Bootloader V4.01 (DevBoot-IOIO0401)
 * Fixed a bug where it was possible for applications to extend into the bootloader configuration area. The impact of this bug is not too severe as none of the applications published to date have this problem, and future applications are protected against it.
 
-##
+## IOIODude V1.1 (IOIODude-0101)
+* Upgraded PureJavaComm to v0.0.21, which improves Linux and OSX support.
 
 ## Application V4.00 (App-IOIO0400)
 * Added [[Capacitive Sensing|Capacitive-Sensing]], allowing up to 16 concurrent channels.
