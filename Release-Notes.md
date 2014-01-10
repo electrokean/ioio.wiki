@@ -1,5 +1,24 @@
 # Release Notes
 
+## Application V5.00 (App-IOIO0500)
+* Support for [[Android working in host mode|IOIO-Over-OpenAccessory]], courtesy of Misha and Nadir (thanks!).
+* Fix support for Open-Accessory with the Android in device mode for newer platforms, not having the Google-API.
+* Added the [[Motor Control API|Motor-Control]].
+* Added APIs for synchronizing asynchronous I/O operations. For example, it is now possible to write to a DigitalOutput, and then read an AnalogInput that was sampled *after* the output pin changed its state.
+* Fixes of various race conditions in the firmware, as well as some general firmware cleanup.
+* Major refactoring of IOIOLib implementation resulting in simpler code.
+* Closing resources now causes blocking methods on them to exit with an InterruptedException.
+* Ant scripts for automated building of all the software (Android, PC, libraries, apps).
+* Improved support for Linux / OSX when working in PC mode (including upgrade to PJC 0.0.21).
+* Upgraded the IOIO Bluetooth stack and added class of device reporting, which solved some compatibility problems with various Android 2.x devices. This version of btstack supports Simple Secure Pairing (SSP), but this is currently intentionally disabled.
+* Graceful handling of protocol corruption - previously we would have some uncaught exceptions in some cases.
+* On Android: XML resources and manifest changes previously required to be in the apps have been moved to the libraries, requiring less boilerplate on the apps.
+
+## Device Bootloader V4.01 (DevBoot-IOIO0401)
+* Fixed a bug where it was possible for applications to extend into the bootloader configuration area. The impact of this bug is not too severe as none of the applications published to date have this problem, and future applications are protected against it.
+
+##
+
 ## Application V4.00 (App-IOIO0400)
 * Added [[Capacitive Sensing|Capacitive-Sensing]], allowing up to 16 concurrent channels.
 * Fixed bug in AnalogInput causing an expected behavior whenever more than 12 pins are used concurrently.
