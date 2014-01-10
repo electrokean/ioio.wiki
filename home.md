@@ -59,8 +59,8 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 - [[UART|UART]] - communicate with serial devices.
 - [[SPI|SPI]] - control SPI devices as a host.
 - [[TWI|TWI]] - control I²C and SMBus devices as a host.
-- [[Capacitive Sensing|Capacitive-Sensing]] touch-sensing by measuring capacitance.
-- [[Motor control sequencer|Motor-Control]] precise and synchronized control of various kinds of motors and actuators.
+- [[Capacitive Sensing|Capacitive-Sensing]] - touch-sensing by measuring capacitance.
+- [[Motor Control Sequencer|Motor-Control]] - precise and synchronized control of various kinds of motors and actuators.
 
 ### Resources
 - [[Downloads|Downloads]] - this page has links to download all the software and firmware you'll need for development.
