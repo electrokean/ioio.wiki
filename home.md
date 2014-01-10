@@ -61,6 +61,7 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 - [[TWI|TWI]] - control I²C and SMBus devices as a host.
 - [[Capacitive Sensing|Capacitive-Sensing]] touch-sensing by measuring capacitance.
 - [[Motor control sequencer|Motor-Control]] precise and synchronized control of various kinds of motors and actuators.
+
 ### Resources
 - [[Downloads|Downloads]] - this page has links to download all the software and firmware you'll need for development.
 - [[Release Notes|Release-Notes]] - change log of the various versions of the software and firmware.
