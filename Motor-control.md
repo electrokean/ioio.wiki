@@ -1,8 +1,4 @@
-# Motor Control
-
-[[_TOC_]]
-
-## Background
+# Background
 This discussion assumes you understand the principles of digital I/O and PWM. If not, read about them [here](Digital-IO) and [here](PWM-Output).
 
 One of the most common uses for microcontrollers is to drive motors and other kinds of actuators. An important family of applications under that category is motion control, in which a number of actuators need to be controlled in synchronization with each other and with high speed and accuracy. Such applications include CNC machines of all sorts, 3D printers and various robots.
@@ -11,13 +7,13 @@ The Motor Control API, which was added to the IOIO library in version 5.00 makes
 
 > **Important**: The IOIO I/O pins are not intended to drive high-current loads directly. The control signals produced by those pins are intended to go into appropriate driver circuitry, which amplifies the power and sometimes add some additional logic, specific to the actuator it is driving. Small indicator LEDs are OK to connect directly to the I/O pins.
 
-### Binary Actuators (LEDs, Solenoids)
+## Binary Actuators (LEDs, Solenoids)
 These are the simplest type of actuators, which only have two states. A simple digital output is used to control it. When it is low, they will go to one state (such as turn an LED off or contract a solenoid armature) and when it is high, to the other (such as turn an LED on or extend a solenoid armature). Although such actuators could be controlled with a [[DigitalOutput|Digital-IO]], in the context of this API, we can control them with very precise timing and with synchronization to other signals.
 
-### DC Motors
+## DC Motors
 Brushed DC motors (or simply, DC motors) can turn in either direction with a speed that is proportional to the amount of voltage applied to their leads. They are typically driven by circuits called H-bridges, which are commonly available for different motor ratings as small modules or IC. These drivers will typically have either one PWM input for speed and one digital input for direction or two PWM inputs, where each one would drive in a different direction. The PWM signal serves the purpose of effectively scaling the (average) input  voltage applied on the motor leads. We would often use frequencies that are above the hearing threshold (20KHz) to avoid having audible beeping. However, higher frequencies are often associated with reduction in driver efficiency, where some of the energy goes into heating the driver instead of into mechanical energy.
 
-### Hobby Servos and ESC
+## Hobby Servos and ESC
 Hobby (or R/C) servo motors, or simply "servos" are very popular among electronics hobbyists. The most common type has a little arm or wheel that can keep a precise position in a 180-degree range. They are very frequently used for actuating control surfaces on R/C airplanes, steers the wheels of R/C cars, move robot joints or any other kind of motion that has a limited range and requires us to precisely control the position. A slightly less common type of servos are called continuous-rotation servos, in which the shaft can turn continuously any number of turns, and instead of controlling its position we control its speed. Hobby servos come in a variety of (standard) sizes, torques and prices.
 
 One thing which makes servos very attractive to use is the simplicity of wiring them. Servos comes with their driver circuitry built into their package (as well as gears, by the way), and have a standard connector which requires a voltage supply (most frequently 5V, which can be taken from the IOIO 5V pins) and a single digital control signal.
@@ -31,15 +27,15 @@ Stepper motors, or "steppers", somehow provide the best of both worlds of the tw
 
 Stepper motors drivers vary by their voltage and current ratings, but their control interface is almost always the same. One control signal will move the motor a single *step*, of a known angle on every rising edge and a second control signal will control the direction of rotation (high is one direction, low is the other). The step angle is a property of the motor itself (1.8 degrees is typical), while many drivers support a feature called *micro-stepping*, which divides the step angle by some amount (up to 16x is pretty typical) to increase the resolution. Configuring the amount of micro-stepping, the current and various other parameters of the driver are typically configured using separate pins statically and do not need to be changed in run-time by the microcontroller.
 
-## Channels, Cues and Sequences
+# Channels, Cues and Sequences
 
 The IOIO motor control API introduces the notion of *channels*. Each channel generates a single waveform of a given *type*, typically (but not always) driving a single output pin. On a given application, you would normally have multiple channels of different types, which are then controlled in synchronization to achieve a complex motion.
 
-### Cues
+## Cues
 
 A single state or commands for all the channels at a certain moment is called a *cue*. For example, in a setup comprising an LED hooked up to a single channel and a DC motor to another, a cue might be "the LED is on and the motor is moving at 50% speed forward". In other words, a cue is a complete set of instructions for what each channel needs to be doing at a given point in time.
 
-### Operating Modes - Manual vs. Sequenced
+## Operating Modes - Manual vs. Sequenced
 
 There are two distinct ways to use cues in the motor control API. The first one, called *manual mode*, allows you to explicitly specify a cue to be executed immediately. This is useful, for example, if your application has a user interface that allows the user to directly control motion of a machine. Imagine a joystick that can move a gantry system in XY coordinates. The second one, called *sequenced* mode, allows the user to stream in a list of <cue, duration> pairs, which will be executed sequentially with precise timing, by an entity called a *sequencer*. Such a pair is referred to as a *timed cue*. For example, to extend our previous example, a sequence for our LED / motor machine might be something like:
 
@@ -56,22 +52,22 @@ Or a more practical example comprising two stepper motors driving an XY system:
 
 The fundamental difference between both operating modes is who controls the timing. If you were to attempt to execute the above sequences using manual mode, the client (i.e. your client code) would be controlling the timing. This will result in very imprecise timing, since your code is not running on a real-time operating system and also because the communication between your host and the IOIO introduces some latency and jitter. In sequenced mode, the sequencer, running on the IOIO is in charge of timing, which guarantees that the next cue execution will begin *precisely* at the specified duration after the current cue.
 
-### Stalls and Buffering
+## Stalls and Buffering
 
 As mentioned previously, sequences are *streamed* to the library. This means that rather than providing one big list of <cue, duration> pairs to the library, they would be provided one at a time, in a possibly infinite stream, and executed in order. But what happens if your code is not keeping up with execution? For example, let's assume you pushed a cue of duration 1 millisecond, started its execution, and then failed to provide the next one within a millisecond? This condition is called a *stall* or an *underflow* - the sequencer has finished executing all the timed cues it was provided and does not know what to do next. Stalls are handled gracefully in our library: upon a stall, the sequencer will set the channel outputs to pre-determined states (see below, per channel type) and as soon as a new timed cue arrives, will resume execution. However, this is normally a situation we want to avoid. For that reason, the library features a buffering system, in which a small number of cues can be submitted ahead of time and made available for execution when their time comes. As soon as one completes, we can immediately submit another one to keep the execution queue full.
 
-### Channel Types
+## Channel Types
 
 It is finally time to review the various channel types that are supported and how they can be used in a real application.
 
-#### Binary Channels
+### Binary Channels
 
 A binary channel is the simplest kind of channel: its cue is either "drive the pin low" or "drive the pin high". Binary channels are useful for driving binary actuators (solenoids, LEDs) as well as for various control signals, such as the "direction" pin of a stepper/DC motor driver.
 
-##### Behavior during stall
+#### Behavior during stall
 When the channel is configured, the user can specify the behavior of this channel during a stall. Either "go to initial state" or "retain last state".
 
-##### Example
+#### Example
 [[images/Binary.png]]
 This example shows two binary channels. Both were configured with "low" as their initial state. The first channel has been configured to go to its initial state when idle (stall / pause / etc.); the second has been configured to retain the last stae. The sequence has 3 timed cues:
 - 2[ms]: channel 1 is high, channel 2 is low.
@@ -83,14 +79,14 @@ Notice the following:
 - The signal timing.
 - Upon stall, the state is retained on the second, but not on the first.
 
-#### PWM Speed and PWM Position Channels
+### PWM Speed and PWM Position Channels
 
 The PWM channels, as their name suggests, will generate edge-aligned PWM signals on their output. The frequency is determined once per-channel, during configuration. The pulse width can then be controlled on a cue-by-cue basis. These channel types are useful for driving DC motors, servo motors and ESC. The pulses generated by PWM channels will always be complete. For example, if a new cue starts executing in the middle of a pulse, the current pulse will complete its cycle with the old pulse width, and the next cycle will reflect the new pulse width. This is desirable and important in order to guarantee that there is never an illegal intermediate pulse width or period on the output. The only difference between PWM Speed and PWM Position channels are their behavior during a stall condition (see below). You would typically want to use PWM Position in cases where the pulse width is associated with the actuator's position (such as servo motors) and PWM Speed in cases where the pulse width is associated with the actuator's speed (such as continuous-rotation servos, DC motors or ESCs).
 
-##### Behavior during stall
+#### Behavior during stall
 PWM Speed channels will set the pulse width to their initial, determined on channel configuration (intended to be the proper pulse-width for stopping the motion), and PWM Position channels will retain the last pulse-width. The intention in both cases is to achieve a "don't move" behavior during stall.
 
-##### Example
+#### Example
 [[images/PWM.png]]
 This example shows a PWM Speed and a PWM Position channel. Both were configured with a 640[us] period and an initial pulse width of 0. The sequence has 3 timed cues:
 - 2[ms]: pulse width of 320[us] on both channels.
@@ -102,14 +98,14 @@ Notice the following:
 - On the 6[ms] mark, the pulse width doesn't change immediately. The new pulse width takes into effect on the following cycle. This actually also happens on the 0[ms] mark, when a full 0-pulse-width cycle needs to complete before the 320[us] setting is applied.
 - Upon stall, the position channel retains the last pulse-width while the speed channel goes back to its initial state.
 
-#### FM Speed Channels
+### FM Speed Channels
 
 FM (frequency modulation) Speed channels will generate a pulse-train, in which the pulse-width is predetermined during channel configuration and the cycle duration can be varied on every cue. The pulses will be edge-aligned and, like PWM channels, a new cycle period of a pulse will take effect only when the previous period is complete. FM speed channels are useful for driving stepper motors in speed control mode, i.e. when we don't care about the precise angle the motor is at, but rather about how fast it is moving. A special case is when we want a cue to designate "do not generate any pulses", in which case the pulse width will be set to 0 and the period to "very very short" (two time-base units, as described later).
 
-##### Behavior during stall
+#### Behavior during stall
 FM Speed channels will stop generating any pulses during a stall condition.
 
-##### Example
+#### Example
 [[images/FM.png]]
 This example shows an FM Speed channel. It was configured with a 80[us] pulse width. The sequence has 3 timed cues:
 - 2[ms]: period of 640[us].
@@ -121,16 +117,16 @@ Notice the following:
 - On the 2[ms] mark, the period doesn't change immediately. The period takes into effect on the following cycle.
 - Upon stall, no pulses are generated.
 
-#### Steps Channels
+### Steps Channels
 
 Steps channels produce center-aligned pulse-trains with predictable rate as well as *counts*. As their name suggests, they are primarily intended for generating waveforms that command a "step" input signal on stepper motor drivers. This channel type has some in common with PWM and FM channels with some key differences. Each cue for these channels allows you to specify the pulse width as well as the period and the timing resolution (time-base). The pulse width is often of little practical importance, as long as it is wide enough to be detected by the driver. Pulses will be aligned, so that their *rising edge is at the center of the period*. Unlike PWM and FM channels, Steps channels do **not** wait until the end of a period for updating the values when a new cue starts. This allows for easily predictable pulse counts with timed cues: for example, setting the period to 100 microseconds on a cue that lasts 200 microseconds will always produce exactly two pulses during that period: one starts at the 50 microsecond mark, and the other at the 150 microsecond mark. Likewise, if the cue duration were 190 microseconds: we would still have pulses at 50 and 150 microseconds, for a total or two pulses, or steps. However, this brings up a delicate point: what if the cue duration for the above example were 160 microseconds and the pulse width is 20 microseconds?
 
 To avoid such race-conditions and non-determinism, there is a simple rule, which places some onus on the user, but, if used correctly, will prevent any uncertainties. **Always program your pulse width and duration numbers, so that the last pulse in a timed cue ends at least 6 microseconds before the end of the timed cue**. In rare cases when this can't work out because of precision limitations, it is always possible to subdivide a long timed cue into two or more shorter ones, or at worst (and more rare) case, slow down the motion. Note that this limitation effectively limits that maximum pulse rate that we can generate. For example assuming a 1-microsecond pulse width with at least 6-microsecond gap between pulses will allow a maximum rate of 1 / 7[us] or about 143[KHz]. In practice, this maximum rate will often be effectively smaller, since we won't always be able to have the numeric precision to align the gap between pulses exactly with the beginning of this "danger zone", but still, the practical pulse rates one might expect are in the order of 10's of [KHz], which is very high for most applications.
 
-##### Behavior during stall
+#### Behavior during stall
 Steps channels will stop generating any pulses during a stall condition.
 
-##### Example
+#### Example
 [[images/Steps.png]]
 This example shows a steps channel. The sequence has 3 timed cues:
 - 2[ms]: pulse width of 80[us] period of 400[us] (5 pulses during cue).
@@ -143,7 +139,7 @@ Notice the following:
 - On the 6[ms] mark, a new period took into effect and the new pulses for that period are re-aligned. This is unlike the other channel types, where a cycle always completes before the new setting kicks in. This is what makes this channel type easy to reason about the number of pulses that fit in a cue duration, regardless of what happened on this channel on the previous cues.
 - Upon stall, no pulses are generated.
 
-### Timing Resolution
+## Timing Resolution
 
 Timing is key to the motion control library. We specify durations for timed cues as well as for pulse widths and periods. In this API, all those durations are expressed by integers, relative to some time-base unit. For timed cue periods, the time-base is always 16 microseconds, so all timed cue durations are always integral multiples of this unit. Other durations have a user-selectable time-base, which is either:
 
@@ -154,7 +150,7 @@ Timing is key to the motion control library. We specify durations for timed cues
 
 PWM and FM channels require you to configure the time-base once (per-channel), then use this same time-base for all the cues (different channels may still have different time-bases). Steps channels allow you to specify the time-base on a per-cue basis, for a maximum dynamic range of pulse rates.
 
-### Resource Constraints
+## Resource Constraints
 
 There are limitations to the number of channels of various types that can be used concurrently:
 
@@ -166,7 +162,7 @@ To slightly increase the flexibility given the resource constraints, if you happ
 
 You cannot do this (nor need to) with Binary channels.
 
-### Channel Skew
+## Channel Skew
 
 > **Disclaimer**: This section covers some very subtle implementation details that you almost certainly don't need to care about and can possibly confuse you more than help you get the big picture. You have been warned, now read on or skip to the next one :)
 
@@ -176,11 +172,11 @@ Binary channels will always be set *before* any other channels (so, for example,
 
 In practice, this effect is very rarely of any significant importance, but now you know...
 
-## Usage
+# Usage
 
 In the heart of the motor control API is the `ioio.lib.api.Sequencer` interface (hereby `Sequencer`). Despite its name, the `Sequencer` also governs manual mode.
 
-### Creation and Configuration
+## Creation and Configuration
 
 Obtaining a `Sequencer` instance is done via:
 
@@ -201,7 +197,7 @@ The `ChannelConfig[]` argument passed to `openSequencer()` declares which types 
 
 The order of the channels in this array is important: when you later will define cues for those channels, you will use an array of the same size, in which the first element corresponds to the first channel defined here, the second to the second, etc.
 
-### Sequencer States
+## Sequencer States
 
 The `Sequencer` is a state-machine with three states:
 
@@ -211,7 +207,7 @@ The `Sequencer` is a state-machine with three states:
 
 Transitions between states are achieved by method calls. Some methods may only be called when at a certain state, for example, you cannot call `start()` when in Manual state (see below).
 
-### Manual Mode
+## Manual Mode
 
 Once we have a sequencer in Idle state, we can command it to execute a cue in manual mode. This is done using:
 
@@ -232,7 +228,7 @@ Once you want to stop the manual operation and go back to Idle state, call:
 sequencer.manualStop();
 ```
 
-### Sequenced Mode
+## Sequenced Mode
 
 The same semantics for declaring a cue in manual mode are used in sequenced mode. However, in this case, instead of sending those cues for immediate execution, we want to set a duration for them, and queue them for later execution. This is done by calling:
 
@@ -314,7 +310,7 @@ sequencer.setEventQueueSize(newSize);
 
 Note the this call will discard any messages currently in the queue.
 
-### Prefilling of the Cue Buffer
+## Prefilling of the Cue Buffer
 
 In some cases, it is important to avoid a stall condition immediately following `start()`. The way to achieve that is to make sure the cue buffer is first filled, and only then calling `start()`. There is a pitfall that needs to be avoided in such a case:
 
@@ -341,6 +337,6 @@ sequencer.start();
 // Need to keep pushing now.
 ```
 
-### A Complete Example
+## A Complete Example
 
 The software release bundle includes a simple example program called `HelloSequencer`. Hopefully, reading through it can provide some additional orientation.
