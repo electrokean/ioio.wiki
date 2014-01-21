@@ -47,7 +47,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
     (Bootloader V3.x, Device Bootloader V4.x)
   </td>
   <td>
-    Added [[motor control|Motor-Contol]], and many other bug-fixes and small features.
+    Added [[motor control|Motor-Control]], and many other bug-fixes and small features.
     See <a href="Release-Notes">release notes</a>.
   </td>
 </tr>
