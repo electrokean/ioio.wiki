@@ -1,5 +1,8 @@
 # Release Notes
 
+## Application V5.01 (App-IOIO0501)
+* Software-only release fixing some small bugs around resource allocation found in V5.00 as result of major refactoring in this area.
+
 ## Application V5.00 (App-IOIO0500)
 * Support for [[Android working in host mode|IOIO-Over-OpenAccessory]], courtesy of Misha and Nadir (thanks!).
 * Fix support for Open-Accessory with the Android in device mode for newer platforms, not having the Google-API.
