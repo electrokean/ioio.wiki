@@ -32,8 +32,8 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <!-- ******************* VERSION 5.01 ********************** -->
 <tr>
-  <td>5.00 / 5.01 (<b>release candidate</b>)</td>
-  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0501.zip">App-IOIO0501.zip</a></td>
+  <td>5.00 / 5.02 (<b>release candidate</b>)</td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0502.zip">App-IOIO0502.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0500.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0500.ioioapp"></a>
   </td>
