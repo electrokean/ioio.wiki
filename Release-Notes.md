@@ -1,5 +1,8 @@
 # Release Notes
 
+## Application V5.02 (App-IOIO0502)
+* Software-only release fixing some small Sequencer-related bugs found in V5.01.
+
 ## Application V5.01 (App-IOIO0501)
 * Software-only release fixing some small bugs around resource allocation found in V5.00 as result of major refactoring in this area.
 
