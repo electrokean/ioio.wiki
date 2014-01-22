@@ -220,7 +220,7 @@ As a performance tip, consider allocating the `ChannelCue[]` array once and then
 
 You can now go ahead and execute additional `manualStart()` calls to change the cue being executed.
 
-> A bug in V5.00 of IOIOLib prevented you from being able to do that. V5.01 fixes this issue.
+> A bug in V5.00 of IOIOLib prevented you from being able to do that. V5.02 fixes this issue.
 
 Once you want to stop the manual operation and go back to Idle state, call:
 
