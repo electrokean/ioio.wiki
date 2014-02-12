@@ -1,5 +1,8 @@
 # Release Notes
 
+## Application V5.03 (App-IOIO0503)
+* Software-only release fixing compatibility with Nexus 5 (fix idea courtesy of Maxwell Doherty!). A few internal clean-ups which may impact connection to the IOIO (hopefully for the better).
+
 ## Application V5.02 (App-IOIO0502)
 * Software-only release fixing some small Sequencer-related bugs found in V5.01.
 
