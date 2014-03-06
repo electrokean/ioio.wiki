@@ -6,6 +6,7 @@ The following list will show the devices which are tested with IOIO in a alphabe
 For a quick test of your phone, you can use the [[https://play.google.com/store/apps/details?id=ioio.example.ioiohardwaretester][IOIO Hardware Tester]]  app with feedback functionality.
 
 ** Tested Devices
+
 *** Acer
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
@@ -59,6 +60,12 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |Huawei IDEOS X5|2.3.5|all|all|yes|yes||
+
+***iRulu
+|Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
+|---+---+-----|
+|AK311|4.2.2|4.00|5.02|yes|?||
+
 
 *** LG
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
