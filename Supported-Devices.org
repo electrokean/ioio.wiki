@@ -61,7 +61,7 @@ For a quick test of your phone, you can use the [[https://play.google.com/store/
 |---+---+-----|
 |Huawei IDEOS X5|2.3.5|all|all|yes|yes||
 
-***iRulu
+*** iRulu
 |Android Device|Android Version|IOIO Bootloader|IOIO Firmware|USB|Bluetooth|Comments|
 |---+---+-----|
 |AK311|4.2.2|4.00|5.02|yes|?||
