@@ -1,5 +1,8 @@
 # Release Notes
 
+## IOIOBridge V1.01 (IOIOBridge-0101)
+* Upgraded PureJavaComm to v0.0.21, which improves Linux and OSX support.
+
 ## Application V5.03 (App-IOIO0503)
 * Software-only release fixing compatibility with Nexus 5 (fix idea courtesy of Maxwell Doherty!). A few internal clean-ups which may impact connection to the IOIO (hopefully for the better).
 
