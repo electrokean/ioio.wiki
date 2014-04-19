@@ -30,9 +30,9 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <tr><th>Version</th><th>Client-Side Software (IOIOLib and examples for Android and PC)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
 
-<!-- ******************* VERSION 5.02 ********************** -->
+<!-- ******************* VERSION 5.03 ********************** -->
 <tr>
-  <td>5.00 / 5.03 (<b>release candidate</b>)</td>
+  <td>5.00 / 5.03 (<b>recommended</b>)</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0503.zip">App-IOIO0503.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0500.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0500.ioioapp"></a>
@@ -54,7 +54,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <!-- ******************* VERSION 4.00 ********************** -->
 <tr>
-  <td>4.00 (<b>recommended</b>)</td>
+  <td>4.00</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0400.zip">App-IOIO0400.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0400.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0400.ioioapp"></a>
@@ -128,7 +128,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
 <!-- ******************* VERSION 4.01 + App 5.00 ********************** -->
 <tr>
-  <td>4.01 + App V5.00 (<b>release candidate for IOIO-OTG</b>)</td>
+  <td>4.01 + App V5.00 (<b>recommended for IOIO-OTG</b>)</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/device-bootloader/DevBoot-IOIO0401-App-IOIO0500.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fdevice-bootloader%2FDevBoot-IOIO0401-App-IOIO0500.ioioimg"></a>
   </td>
@@ -149,7 +149,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <!-- ******************* VERSION 4.01 ********************** -->
 <tr>
-  <td>4.00 (<b>recommended for IOIO-OTG</b>)</td>
+  <td>4.01 (<b>recommended for IOIO-OTG</b>)</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/device-bootloader/DevBoot-IOIO0401.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fdevice-bootloader%2FDevBoot-IOIO0401.ioioimg"></a>
   </td>
@@ -228,7 +228,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <!-- ******************* VERSION 3.06 ********************** -->
 <tr>
-  <td>3.06 (<b>recommended for IOIO V1</b>)</td>
+  <td>3.06</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0306.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0306.ioioimg"></a>
   </td>
