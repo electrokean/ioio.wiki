@@ -1,4 +1,11 @@
 # The IOIO Manager Application
+
+> **Note I**: If you are looking for information on how to upgrade the application firmware on a **IOIO-OTG** board, this is probably the wrong page. Read about [IOIODude](IOIO-OTG-Bootloader-and-IOIODude) here.
+
+> **Note II**: Using IOIO Manger to upgrade the application firmware on a *IOIO V1* board is possible only with Android versions *earlier* than 4.1. Unfortunately there is technically no way to have it working on later versions as result of changes in Android.
+
+> **Note III**: IOIO Manager can be used to have a IOIO V1 or a IOIO-OTG to act as a programmer for another IOIO.
+
 ## Download
 Click the link:<br>
 <a href="http://market.android.com/details?id=ioio.manager"><img src="http://www.android.com/images/brand/45_avail_market_logo1.png" alt="Available in Android Market" /></a>
