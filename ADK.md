@@ -4,4 +4,4 @@ Greetings IOIO User!
 You're probably here because you've connected your OpenAccessory-enabled IOIO to your Android device and do not yet have any OpenAccessory-enabled IOIO applications installed :)
 To learn how to make your IOIO applications OpenAccessory-compatible, please visit [this page](IOIO-Over-OpenAccessory).
 
-May the force by with you!
+May the force be with you!
