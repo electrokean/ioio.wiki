@@ -1,5 +1,10 @@
 # Release Notes
 
+## Application V5.04 (App-IOIO0504)
+* Fixed bug in `IOIO.sync()` causing a memory leak.
+* Added support for getting the versions numbers from the IOIO even when it has incompatible firmware.
+* HelloIOIO now displays toasts with version numbers and warns for incompatible firmware versions.
+
 ## IOIOBridge V1.01 (IOIOBridge-0101)
 * Upgraded PureJavaComm to v0.0.21, which improves Linux and OSX support.
 
