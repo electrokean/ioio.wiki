@@ -10,6 +10,8 @@ The choice of which role to assume normally depends on which type of connector i
 The most common way of externally powering the IOIO-OTG is by connecting a DC voltage source, anywhere between 5V-15V, to the JST connector. As soon as this is done, the red power LED should light.
 An alternative way is to feed the power directly between the VIN and GND pins. A power supply of 5W is the minimum recommended, 15W or more should be used when higher current is drawn from VIN or 5V by your circuitry.
 
+> **IMPORTANT**: Due to a design limitation in the IOIO-OTG, the board might be damaged when powered over long wires (high inductance) with more than 10V. This is because the voltage may momentarily glitch to over 20V and damage the voltage regulator switcher. Make sure to either use 10V or less, use short wires between the power supply and the VIN terminals or use a power supply that is not capable of very high current bursts. We are working on a fix.
+
 While making the connections, it is recommended to keep the power off, as accidental contact between a 5V+ source and some of the points on the circuit may damage it. This is a good practice in general.
 
 ## Charging an Android Device from the IOIO
