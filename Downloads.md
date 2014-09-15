@@ -19,8 +19,8 @@ Latest versions of the tools:
 <table>
 <tr><th>Tool (link)</th><th>Version</th><th>Comments</th></tr>
 <tr><td>[[IOIOManager|https://github.com/ytai/ioio/raw/master/release/apps/IOIOManager-5.apk]] (Android application)</td><td>1.4</td><td>[[Documentation|The-IOIO-Manager-Application]]</td></tr>
-<tr><td>[[IOIODude|https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0101.zip]]</td><td>1.01</td><td>[[Documentation|IOIO-OTG-Bootloader-and-IOIODude]]</td></tr>
-<tr><td>[[IOIOBridge|https://github.com/ytai/ioio/raw/master/release/apps/IOIOBridge-0101.zip]]</td><td>1.01</td><td>[[Documentation|IOIO-Bridge]]</td></tr>
+<tr><td>[[IOIODude|https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0102.zip]]</td><td>1.02</td><td>[[Documentation|IOIO-OTG-Bootloader-and-IOIODude]]</td></tr>
+<tr><td>[[IOIOBridge|https://github.com/ytai/ioio/raw/master/release/apps/IOIOBridge-0102.zip]]</td><td>1.02</td><td>[[Documentation|IOIO-Bridge]]</td></tr>
 </table>
 
 Older versions of all the tools can be found [[here|https://github.com/ytai/ioio/tree/master/release/apps]].
