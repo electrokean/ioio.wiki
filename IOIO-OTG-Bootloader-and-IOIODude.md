@@ -19,7 +19,7 @@ Every time the IOIO is reset (normally after power-up), the first thing it does 
 
 The application firmware upgrade takes place by connecting your IOIO to a PC (*NOT* an Android, like in IOIO v1 boards bootloader), putting it in bootloader mode (instructions below) and using a program called **IOIODude** for transferring the new firmware image to the board and writing it to its internal flash memory.
 
-The first thing to do is to grab [the latest version of IOIODude](https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0100.zip) (earlier versions can be found [here](https://github.com/ytai/ioio/tree/master/release/apps)). It is a command-line Java application that can run on Windows / Linux / OSX. Once you download the zip file, extract it somewhere, and open a command shell where it is extracted. Three files are included in the zip, one is the JAR file, with the actual program, the other are a bash script and batch file making it easier to run the JAR. On Linux / OSX, you may need to add execute permissions to the bash script after unzipping:
+The first thing to do is to grab [the latest version of IOIODude](https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0102.zip) (earlier versions can be found [here](https://github.com/ytai/ioio/tree/master/release/apps)). It is a command-line Java application that can run on Windows / Linux / OSX. Once you download the zip file, extract it somewhere, and open a command shell where it is extracted. Three files are included in the zip, one is the JAR file, with the actual program, the other are a bash script and batch file making it easier to run the JAR. On Linux / OSX, you may need to add execute permissions to the bash script after unzipping:
 
     $ chmod a+x ioiodude
 
