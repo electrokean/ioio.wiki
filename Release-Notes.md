@@ -1,5 +1,8 @@
 # Release Notes
 
+## IOIOManager V1.5 (IOIOManager-6)
+* Support OpenAccessory for programmer mode.
+
 ## Application V5.04 (App-IOIO0504)
 * Fixed bug in `IOIO.sync()` causing a memory leak.
 * Added support for getting the versions numbers from the IOIO even when it has incompatible firmware.
