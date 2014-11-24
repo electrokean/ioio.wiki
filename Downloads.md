@@ -35,7 +35,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
   <td>5.00 / 5.04 (<b>recommended</b>)</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0504.zip">App-IOIO0504.zip</a></td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0500.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0500.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0500.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0500.ioioapp"><br>App-IOIO0500.ioioapp</a>
   </td>
   <td>
     <ul>
@@ -57,7 +57,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
   <td>4.00</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0400.zip">App-IOIO0400.zip</a></td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0400.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0400.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0400.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0400.ioioapp"><br>App-IOIO0400.ioioapp</a>
   </td>
   <td>
     <ul>
@@ -79,7 +79,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
   <td>3.30</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0330.zip">App-IOIO0330.zip</a></td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0330.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0330.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0330.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0330.ioioapp"><br>App-IOIO0330.ioioapp</a>
   </td>
   <td>
     <ul>
@@ -101,7 +101,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
   <td>2.0</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0200.zip">App-IOIO0200.zip</a></td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0200.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0200.ioioapp"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0200.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0200.ioioapp"><br>App-IOIO0200.ioioapp</a>
   </td>
   <td>
     <ul>
