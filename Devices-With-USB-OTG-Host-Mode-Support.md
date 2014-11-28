@@ -1,8 +1,8 @@
 ## Background Information
 
-_USB-On-The-Go_ (or USB-OTG) provides a means for a mobile device to act as either a peripheral or a host. USB-OTG is extremely useful in the context of the IOIO-OTG because with the right adapter it is possible to power the IOIO-OTG board directly from the USB connector of quite a few modern mobile devices, avoiding the need for an external power supply.
+_USB-On-The-Go_ (or USB-OTG) provides a means for a mobile device to act as either a peripheral or a host. USB-OTG _host mode_ is extremely useful in the context of the IOIO-OTG because with the right adapter it is possible to power the IOIO-OTG board directly from the USB connector of quite a few modern mobile devices, avoiding the need for an external power supply.
 
-This page provides a bit of background and provides information on where to find a USB-OTG adapter that is proven to work as well as a list of devices known to work in USB-OTG host mode, successfully powering the IOIO-OTG board.
+This page provides a bit of background and provides information on where to find a USB-OTG adapter that is proven to work as well as a list of devices known to work in USB-OTG host mode (successfully powering the IOIO-OTG board).
 
 Support for powering the IOIO-OTG directly from a mobile device supporting USB-OTG host mode was first demonstrated by Nadir and Misha and can be seen working in [this YouTube video](https://www.youtube.com/watch?v=8CYsGg9q-Y4). This is now part of the official code base for the IOIO-OTG and any device supporting USB-OTG host mode (with a proper adapter) should "just work".
 
