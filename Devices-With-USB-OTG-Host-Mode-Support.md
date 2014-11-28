@@ -27,7 +27,7 @@ I have summarized a list of devices I have tested in the table below. Please fee
 | Blackberry Z10                        | Doesn't Work | |
 | Blackberry Z30                        |   `Works`    | Currently no software support for IOIO-OTG |
 | LG Nexus 4                            | Doesn't Work | Running Android 5.0 |
-| LG Nexus 5                            |   `Works`    | Supposedly (someone confirm?) |
+| LG Nexus 5                            |   `Works`    | |
 | Motorola Xoom Tablet (version 1)      |   `Works`    | |
 | Motorola Moto X (version 2)           |   `Works`    | |
 | Samsung Galaxy S4                     | Doesn't Work | Stock AT&T phone, not rooted |
