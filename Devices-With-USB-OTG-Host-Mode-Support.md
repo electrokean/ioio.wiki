@@ -26,6 +26,7 @@ I have summarized a list of devices I have tested in the table below. Please fee
 | Blackberry Passport                   |   `Works`    | Currently no software support for IOIO-OTG |
 | Blackberry Z10                        | Doesn't Work | |
 | Blackberry Z30                        |   `Works`    | Currently no software support for IOIO-OTG |
+| HTC Nexus 9                           | `Works`      | IOIO-OTG, Android 5.0, using Studio |
 | LG Nexus 4                            | Doesn't Work | Running Android 5.0 |
 | LG Nexus 5                            |   `Works`    | |
 | Motorola Xoom Tablet (version 1)      |   `Works`    | |
