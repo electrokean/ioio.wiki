@@ -10,22 +10,25 @@ The PC-side code is using the [**PureJavaComm library**](http://www.sparetimelab
 
 The first step in getting the IOIO to work with a PC is to have the PC detect it as a virtual serial port. The process is different depending on whether a Bluetooth or USB connection is used, but once this step is complete, the rest is completely identical.
 
-If you are using Bluetooth, follow the instructions [[on this page|IOIO-Over-Bluetooth-PC]], and then skip to the next section. The rest of this section is about connection IOIO-OTG boards to the PC as USB devices.
+If you are using Bluetooth, follow the instructions [[on this page|IOIO-Over-Bluetooth-for-PC]], and then skip to the next section. The rest of this section is about connection IOIO-OTG boards to the PC as USB devices.
 
 - Make sure the host mode switch on the board is in the auto ("A") position. This will enable the IOIO to act as a USB device (whereas the other mode forces it to host mode).
 - Connect the IOIO to a PC with a micro-B USB cable. If it is not externally powered, it should power up at this point (red `pwr` LED is constantly on).
 - If you are running on Windows, you may be prompted for drivers. Grab them from [[the Downloads page|Downloads]].
 - If you are running on Linux, it is highly recommended that you download a udev rules file from [[the Downloads page|Downloads]], and copy it to your rules directory (`sudo cp 50-ioio.rules /etc/udev/rules.d`). Then restart udev (`sudo restart udev` or `sudo /etc/init.d/udev restart`). This is a one-time process.
- - Additionally if you are running modem-manager, like ubuntu is, to make sure it is not interfering with the serial port add following rule `ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="0008", ENV{ID_MM_DEVICE_IGNORE}="1"` to `/etc/udev/rules.d/78-mm-usb-device-blacklist-local.rules`. If you do not have such file already create one with following content (`vi /etc/udev/rules.d/78-mm-usb-device-blacklist-local.rules`) and then restart udev :
-   ```
-ACTION!="add|change|move", GOTO="mm_usb_device_blacklist_end"
-SUBSYSTEM!="usb", GOTO="mm_usb_device_blacklist_end"
-ENV{DEVTYPE}!="usb_device",  GOTO="mm_usb_device_blacklist_end"
+  - If you are running modem-manager, like Ubuntu is, to make sure it is not interfering with the serial port add following rule:
 
-ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="0008", ENV{ID_MM_DEVICE_IGNORE}="1"
+        `ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="0008", ENV{ID_MM_DEVICE_IGNORE}="1"`
 
-LABEL="mm_usb_device_blacklist_end"
-    ```
+    to `/etc/udev/rules.d/78-mm-usb-device-blacklist-local.rules`. If you do not have such file already create one with following content (`sudo vi /etc/udev/rules.d/78-mm-usb-device-blacklist-local.rules`) and then restart udev:
+
+        ACTION!="add|change|move", GOTO="mm_usb_device_blacklist_end"
+        SUBSYSTEM!="usb", GOTO="mm_usb_device_blacklist_end"
+        ENV{DEVTYPE}!="usb_device",  GOTO="mm_usb_device_blacklist_end"
+
+        ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="0008", ENV{ID_MM_DEVICE_IGNORE}="1"
+
+        LABEL="mm_usb_device_blacklist_end"
 
 At this point, your PC should have an additional virtual serial port visible.
 
