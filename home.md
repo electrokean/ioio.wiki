@@ -52,6 +52,7 @@ And this is [the blog of Ytai](http://ytai-mer.blogspot.com), the inventor of IO
 - [[IOIOLib Basics|IOIOLib-Basics]] - overview of IOIOLib.
 - [[IOIOLib Core API|IOIOLib-Core-API]] - introduction to the `IOIO` interface.
 - [[IOIOLib Application Framework|IOIOLib-Application-Framework]] - an important set of utilities that simplify IOIO-based application authoring.
+- [[Building IOIO Applications With Gradle|Building-IOIO-Applications-With-Gradle]] - the latest and greatest way for building IOIO applications using Gradle, Maven and Android Studio.
 - [[Digital I/O|Digital-IO]] - get those 0's and 1's in and out.
 - [[Analog Input|Analog-Input]] - measure voltage.
 - [[PWM Output|PWM-Output]] - generate pulse width modulation signals.
