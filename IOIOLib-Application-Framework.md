@@ -39,7 +39,7 @@ On the Android platform, several types of connections to IOIO can be used:
 
 ###Available Utility Classes
 
-The IOIO application framework for Android lives in the IOIOLibAndroid Eclipse project, which is located under `IOIOLib/target/android` directory of the IOIO software bundle. The relevant classes and interfaces can be found in the `ioio.lib.util.android` Java package. The framework provides utility classes for easy creation of IOIO-based Android `Activity`'s and `Service`'s.
+The IOIO application framework for Android lives in the IOIOLibAndroid package, which is available from the IOIO software bundle or (starting at version 5.05) from the Maven Central repository. The relevant classes and interfaces can be found in the `ioio.lib.util.android` Java package. The framework provides utility classes for easy creation of IOIO-based Android `Activity`'s and `Service`'s.
 
 To implement a IOIO-based activity, simply extend the `IOIOActivity` class and implement the `createLooper()` method with your `IOIOLooper` logic. Similarly, a `IOIOService` class exists for IOIO-based services. Make sure to call the super-class methods (e.g. `onStart()`, `onStop()`) if you override them. The `HelloIOIO`, `IOIOSimpleApp` and `HelloIOIOService` sample applications demonstrate the usage of these classes.
 
@@ -68,9 +68,9 @@ Both kinds of connections expose the IOIO to the PC as a serial device. The fram
 
 ###Available Utility Classes
 
-The IOIO application framework for PC lives in the IOIOLibPC Eclipse project, which is located under `IOIOLib/target/pc` directory of the IOIO software bundle. The relevant classes and interfaces can be found in the `ioio.lib.util.pc` Java package. The framework provides utility classes for easy creation of IOIO-based console applications and GUI applications using the Swing library.
+The IOIO application framework for PC lives in the IOIOLibPC package, which is available from the IOIO software bundle or (starting at version 5.05) from the Maven Central repository. The relevant classes and interfaces can be found in the `ioio.lib.util.pc` Java package. The framework provides utility classes for easy creation of IOIO-based console applications and GUI applications using the Swing library.
 
-If you need a good inroduction to Java, Oracle has some great tutorials [here](http://docs.oracle.com/javase/tutorial/), covering everyhing from learning the language through building and running your applications to advanced topics.
+If you need a good introduction to Java, Oracle has some great tutorials [here](http://docs.oracle.com/javase/tutorial/), covering everything from learning the language through building and running your applications to advanced topics.
 
 To implement a IOIO-based console application, follow the following steps:
 
