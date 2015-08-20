@@ -59,6 +59,37 @@ repositories {
 ```
 While the `IOIOLibAndroid` dependency is required, the other three are optional and add different ways to communicate between the Android and the IOIO. Typically, there is no reason not to include all of them.
 
+The `AndroidManifest.xml` should be similar to the following:
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+	android:versionCode="1" android:versionName="1.0" package="ioio.examples.hello">
+	<uses-sdk android:targetSdkVersion="10" android:minSdkVersion="3" />
+	<application android:icon="@drawable/icon" android:label="@string/app_name">
+		<uses-library android:name="com.android.future.usb.accessory"
+			android:required="false" />
+		<activity android:label="@string/app_name" android:name="MainActivity"
+			android:launchMode="singleTask">
+			<intent-filter>
+				<action android:name="android.intent.action.MAIN" />
+				<category android:name="android.intent.category.LAUNCHER" />
+			</intent-filter>
+			<intent-filter>
+				<action android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED" />
+			</intent-filter>
+			<intent-filter>
+				<action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+			</intent-filter>
+			<meta-data android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED"
+				android:resource="@xml/accessory_filter" />
+			<meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+				android:resource="@xml/device_filter" />
+		</activity>
+	</application>
+</manifest>
+```
+The `intent-filter` and `meta-data` tags ensure that your activity gets registered as one that is automatically opened when connecting the IOIO as a USB accessory or device, the `uses-library` tag ensures compatibility with older Android devices that have legacy OpenAccessory support, and the `singleTask` launch mode ensures that there is only ever one instance of your activity running, to avoid contention on using the IOIO.
+
 ## Basic Structure a IOIO-Enabled PC Application
 A typical PC Java application source tree will have a structure similar to the following:
 ```
