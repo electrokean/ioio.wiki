@@ -195,6 +195,33 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
 
+<!-- ******************* VERSION 3.11 + App 5.00 ********************** -->
+<tr>
+  <td>3.11 + App V5.00 (<b>recommended for IOIO V1</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/blob/master/release/firmware/bootloader/Boot-IOIO0311-App-IOIO0500.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0311-App-IOIO0500.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/blob/master/release/firmware/bootloader/Boot-IOIO0311-App-IOIO0500.zip">Boot-IOIO0311-App-IOIO0500.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0012</li>
+      <li>SPRK0013</li>
+      <li>SPRK0014</li>
+      <li>SPRK0015</li>
+      <li>SPRK0016</li>
+      <li>SPRK0020</li>
+      <li>MINT0010</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li></li>
+    </ul>
+  </td>
+</tr>
+
 <!-- ******************* VERSION 3.11 + App 4.00 ********************** -->
 <tr>
   <td>3.11 + App V4.00 (<b>recommended for IOIO V1</b>)</td>
