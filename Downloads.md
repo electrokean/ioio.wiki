@@ -199,10 +199,10 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 <tr>
   <td>3.11 + App V5.00 (<b>recommended for IOIO V1</b>)</td>
   <td>
-    <a href="https://github.com/ytai/ioio/blob/master/release/firmware/bootloader/Boot-IOIO0311-App-IOIO0500.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0311-App-IOIO0500.ioioimg"></a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0311-App-IOIO0500.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fbootloader%2FBoot-IOIO0311-App-IOIO0500.ioioimg"></a>
   </td>
   <td>
-    <a href="https://github.com/ytai/ioio/blob/master/release/firmware/bootloader/Boot-IOIO0311-App-IOIO0500.zip">Boot-IOIO0311-App-IOIO0500.zip</a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/bootloader/Boot-IOIO0311-App-IOIO0500.zip">Boot-IOIO0311-App-IOIO0500.zip</a>
   </td>
   <td>
     <ul>
