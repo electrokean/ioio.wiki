@@ -1,5 +1,7 @@
 # Eclipse Troubleshooting Guide
 
+> **Note**: Starting at software version 5.05, Eclipse is no longer supported as the development environment and build toolchain for IOIO. Instead, we have moved to [[Gradle and Android Studio|Building-IOIO-Applications-With-Gradle]], and the libraries are distributed in binary form as Maven packages. This page applies to versions 5.04 and below.
+
 ## Don't Panic!
 
 The Android development environment is awesome! However, it may be a little daunting to set-up initially, especially if you have no prior experience with Android development or with the Eclipse IDE. Fear not the threatening red cross icons! Most problems are common and easy to work-around, and once you manage to build you project correctly *once*, the rest of the development is smooth (well, at least as far as the development tools are concerned, your bugs are still yours to find and fix...).
