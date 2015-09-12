@@ -30,12 +30,12 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <tr><th>Version</th><th>Client-Side Software (IOIOLib and examples for Android and PC)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
 
-<!-- ******************* VERSION 5.05 ********************** -->
+<!-- ******************* VERSION 5.05/5.06 ********************** -->
 <tr>
-  <td>5.00 / 5.05 (<b>release candidate</b>)</td>
+  <td>5.06 / 5.05 (<b>release candidate</b>)</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0505.zip">App-IOIO0505.zip</a></td>
   <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0500.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0500.ioioapp"><br>App-IOIO0500.ioioapp</a>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0506.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0506.ioioapp"><br>App-IOIO0506.ioioapp</a>
   </td>
   <td>
     <ul>
@@ -148,6 +148,45 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <table>
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
+<!-- ******************* VERSION 4.02 + App 5.06 ********************** -->
+<tr>
+  <td>4.02 + App V5.06 (<b>release candidate for IOIO-OTG</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/device-bootloader/DevBoot-IOIO0402-App-IOIO0506.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fdevice-bootloader%2FDevBoot-IOIO0402-App-IOIO0506.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/device-bootloader/DevBoot-IOIO0402-App-IOIO0506.zip">DevBoot-IOIO0402-App-IOIO0506.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0020</li>
+    </ul>
+  </td>
+  <td>
+    <ul>
+      <li>A unified image containing Device Bootloader V4.02 and App V5.06. See <a href="Release-Notes">release notes</a> for each of them.</li>
+    </ul>
+  </td>
+</tr>
+
+<!-- ******************* VERSION 4.02 ********************** -->
+<tr>
+  <td>4.01 (<b>release candidate for IOIO-OTG</b>)</td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/device-bootloader/DevBoot-IOIO0402.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fdevice-bootloader%2FDevBoot-IOIO0402.ioioimg"></a>
+  </td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/device-bootloader/DevBoot-IOIO0402.zip">DevBoot-IOIO0402.zip</a>
+  </td>
+  <td>
+    <ul>
+      <li>SPRK0020</li>
+    </ul>
+  </td>
+  <td>
+    See <a href="Release-Notes">release notes</a>.
+  </td>
+</tr>
 <!-- ******************* VERSION 4.01 + App 5.00 ********************** -->
 <tr>
   <td>4.01 + App V5.00 (<b>recommended for IOIO-OTG</b>)</td>
