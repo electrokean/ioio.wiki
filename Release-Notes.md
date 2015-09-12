@@ -1,5 +1,14 @@
 # Release Notes
 
+## Device Bootloader V4.02 (DevBoot-IOIO0402)
+* Fixed a bug causing oscillator calibration to sometimes never succeed (thanks to SparkFun for helping track this one down!).
+
+## Application V5.06 (App-IOIO0506)
+* Firmware-only release.
+* Small bug fix to UART handling of corrupt input.
+* Built with a new compiler (XC16).
+* Enabled a pull-up on USBID, which supposedly fixes some cases where device mode is not correctly detected.
+
 ## Application V5.05 (App-IOIO0505)
 * Improved ability of OpenAccessory-based connections to reconnect after dropping. Specifically, using them with `IOIOService` for extended period is now much more reliable.
 * [[Completely changed the way Android/PC applications are built|Building-IOIO-Applications-With-Gradle]], based on Gradle, Maven and Android Studio. The software bundle is now used most for distributing the example apps. The rest of the stuff is available as packages on the Maven Central repository.
