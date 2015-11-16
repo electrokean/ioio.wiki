@@ -16,7 +16,7 @@ You can purchase a IOIO-OTG board online from:
 - [CuteDigi](http://www.cutedigi.com/development-tools/pic/ioio-otg-for-android.html).
 - [AliExpress](http://www.aliexpress.com/item/IOIO-OTG-Android-Google-IO-PIC-microcontroller-Android-phones-controller-Free-Shipping-Dropshipin/1989404548.html).
 
-Other versions can be purchased from [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), [IOIOMint version from Adafruit](https://www.adafruit.com/products/885) or the [Droidalyzer IOIO board](http://droidalyzer.com/tech.html) from [SeeedStudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO and IOIOMint have some additional features such as onboard LiPO, header pins and laser cut mint tin case.
+Other versions can be purchased from [Jaycon Systems](http://www.jayconsystems.com/product_detail.php?prod_id=113), [IOIOMint version from Adafruit](https://www.adafruit.com/products/885) or the [Droidalyzer IOIO board](http://ledpixelart.com/droidalyzer.com/) from [SeeedStudio](http://www.seeedstudio.com/depot/droidalyzer-portable-android-development-kit-ioio-alcohol-detector-accessory-for-android-p-1221.html?cPath=138). Droidalyzer IOIO and IOIOMint have some additional features such as onboard LiPO, header pins and laser cut mint tin case.
 
 You can get answers to questions and get news about IOIO on the [ioio-users discussion group](https://groups.google.com/d/forum/ioio-users).
 
