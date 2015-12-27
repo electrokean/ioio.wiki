@@ -1,5 +1,18 @@
 # Release Notes
 
+## Application V5.07 (App-IOIO0507)
+* Software-only release.
+* Fixed some issues with OSX El Capitan and Ubuntu 14.x.
+* Upgraded to PJC 1.0.0.
+
+## IOIODude V1.03 (IOIODude-0103)
+* Fixed some issues with OSX El Capitan and Ubuntu 14.x.
+* Upgraded to PJC 1.0.0.
+
+## IOIOBridge V1.03 (IOIOBridge-0103)
+* Fixed some issues with OSX El Capitan and Ubuntu 14.x.
+* Upgraded to PJC 1.0.0.
+
 ## Device Bootloader V4.02 (DevBoot-IOIO0402)
 * Fixed a bug causing oscillator calibration to sometimes never succeed (thanks to SparkFun for helping track this one down!).
 
