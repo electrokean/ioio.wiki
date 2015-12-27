@@ -19,8 +19,8 @@ Latest versions of the tools:
 <table>
 <tr><th>Tool (link)</th><th>Version</th><th>Comments</th></tr>
 <tr><td>[[IOIOManager|https://github.com/ytai/ioio/raw/master/release/apps/IOIOManager-6.apk]] (Android application)</td><td>1.5</td><td>[[Documentation|The-IOIO-Manager-Application]]</td></tr>
-<tr><td>[[IOIODude|https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0102.zip]]</td><td>1.02</td><td>[[Documentation|IOIO-OTG-Bootloader-and-IOIODude]]</td></tr>
-<tr><td>[[IOIOBridge|https://github.com/ytai/ioio/raw/master/release/apps/IOIOBridge-0102.zip]]</td><td>1.02</td><td>[[Documentation|IOIO-Bridge]]</td></tr>
+<tr><td>[[IOIODude|https://github.com/ytai/ioio/raw/master/release/apps/IOIODude-0103.zip]]</td><td>1.03</td><td>[[Documentation|IOIO-OTG-Bootloader-and-IOIODude]]</td></tr>
+<tr><td>[[IOIOBridge|https://github.com/ytai/ioio/raw/master/release/apps/IOIOBridge-0103.zip]]</td><td>1.03</td><td>[[Documentation|IOIO-Bridge]]</td></tr>
 </table>
 
 Older versions of all the tools can be found [[here|https://github.com/ytai/ioio/tree/master/release/apps]].
@@ -30,9 +30,31 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <tr><th>Version</th><th>Client-Side Software (IOIOLib and examples for Android and PC)</th><th>Application Image Bundle (click or scan)</th><th>Supported Platforms</th><th>Main Features</th></tr>
 
-<!-- ******************* VERSION 5.05/5.06 ********************** -->
+<!-- ******************* VERSION 5.06/5.07 ********************** -->
 <tr>
-  <td>5.06 / 5.05 (<b>release candidate</b>)</td>
+  <td>5.06 / 5.07 (<b>release candidate</b>)</td>
+  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0507.zip">App-IOIO0507.zip</a></td>
+  <td>
+    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0506.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0506.ioioapp"><br>App-IOIO0506.ioioapp</a>
+  </td>
+  <td>
+    <ul>
+      <li>IOIO0021</li>
+      <li>IOIO0022</li>
+      <li>IOIO0023</li>
+      <li>IOIO0030</li>
+    </ul>
+    (Bootloader V3.x, Device Bootloader V4.x)
+  </td>
+  <td>
+    Fixed some issues with OSX El Capitan / Ubuntu 14.x.
+    See <a href="Release-Notes">release notes</a>.
+  </td>
+</tr>
+
+<!-- ******************* VERSION 5.06/5.05 ********************** -->
+<tr>
+  <td>5.06 / 5.05 (<b>recommended</b>)</td>
   <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0505.zip">App-IOIO0505.zip</a></td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0506.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0506.ioioapp"><br>App-IOIO0506.ioioapp</a>
@@ -48,28 +70,6 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
   </td>
   <td>
     [[A new way to build applications|Building-IOIO-Applications-With-Gradle]], based on Gradle, Maven and Android Studio. Improved reliability of OpenAccessory connections.
-    See <a href="Release-Notes">release notes</a>.
-  </td>
-</tr>
-
-<!-- ******************* VERSION 5.04 ********************** -->
-<tr>
-  <td>5.00 / 5.04 (<b>recommended</b>)</td>
-  <td><a href="https://github.com/ytai/ioio/raw/master/release/software/App-IOIO0504.zip">App-IOIO0504.zip</a></td>
-  <td>
-    <a href="https://github.com/ytai/ioio/raw/master/release/firmware/application/App-IOIO0500.ioioapp"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fapplication%2FApp-IOIO0500.ioioapp"><br>App-IOIO0500.ioioapp</a>
-  </td>
-  <td>
-    <ul>
-      <li>IOIO0021</li>
-      <li>IOIO0022</li>
-      <li>IOIO0023</li>
-      <li>IOIO0030</li>
-    </ul>
-    (Bootloader V3.x, Device Bootloader V4.x)
-  </td>
-  <td>
-    Added [[motor control|Motor-Control]], and many other bug-fixes and small features.
     See <a href="Release-Notes">release notes</a>.
   </td>
 </tr>
