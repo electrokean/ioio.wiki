@@ -57,6 +57,7 @@ Range testing conditions:
 |EDIMAX EB-MDC1 Class1 EDR V2.1 100m |[[http://www.edimax.com/en/produce_detail.php?pd_id=288&pl1_id=13&pl2_id=78][EDIMAX]]|N.A.|Galaxy S5300|2.3.6|3.03|3.24|Chipset Cambridge Silicon Radio Ltd.|
 |rocketfish Micro Bluetooth 2.1 EDR Adapter |[[http://compare.ebay.com/like/321015738173?var=lv&ltyp=AllFixedPriceItemTypes&var=sbar][ebay]]|N.A.|Galaxy S Captivate|2.3.3|3.04|3.24| |
 |Targus model: ACB10US1 |[[http://www.staples.com/Targus-USB-Bluetooth-Adapter/product_857876][Staples]]|N.A.|HTC Evo Design 4G & Asus laptop|4.03|3.03|default|Not visible to laptop either|
+|Satechi USB 4.0 Bluetooth Adapter for Windows XP/Vista/7/8 (32/64 compatible) |[[http://www.amazon.com/gp/product/B008BC1U4O][Amazon]]|N.A.|Nexus 5 & Macbook Pro Late 2013|6.01|4.00|5.06|Not visible to laptop either|
 
 
 
