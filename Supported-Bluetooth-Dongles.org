@@ -37,6 +37,7 @@ For a quick test of your phone and bluetooth dongle, you can use the [[https://p
 |.... *00:10:60:D1:13:8b* .... Billington |?|?|Huawei Ideos X3 (U8510), HTC Wildfire S (A510e)|2.3.5|3.03|3.24|Manufacturer Cambridge Silicon Radio Ltd.|
 |LogiLink Nano Bluetooth USB2.0 Adapter V2.1+EDR Class 2|[[http://www.conrad.de/ce/de/product/993921/LOGILINK-USB-20-BLUETOOTH-STICK-NANO/SHOP_AREA_37403][CONRAD]]|10m|Galaxy Pocket (GT-S5300) |2.3.6|3.03|3.26|Chipset Cambridge Silicon Radio Ltd.|
 |Sitecom USB micro adapter 2.1 version |Media Markt|10m|Galaxy Nexus |4.2.1|3.04|3.24||
+|Gromo Mini USB 2.0 Wireless Bluetooth Dongle|[[http://www.amazon.in/gp/product/B00HUN4KOC?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00&tag=webtoolandtec-21][Amazon]]|N.A.|ASUS Zenfone 2 with Macbook Pro|?|?|?|For users in India|
 Range testing conditions:
 - Bluetooth dongle and phone are line of sight and are oriented towards each other. The range is the maximum distance in which a connection to IOIO is possible.
 
@@ -58,6 +59,7 @@ Range testing conditions:
 |rocketfish Micro Bluetooth 2.1 EDR Adapter |[[http://compare.ebay.com/like/321015738173?var=lv&ltyp=AllFixedPriceItemTypes&var=sbar][ebay]]|N.A.|Galaxy S Captivate|2.3.3|3.04|3.24| |
 |Targus model: ACB10US1 |[[http://www.staples.com/Targus-USB-Bluetooth-Adapter/product_857876][Staples]]|N.A.|HTC Evo Design 4G & Asus laptop|4.03|3.03|default|Not visible to laptop either|
 |Satechi USB 4.0 Bluetooth Adapter for Windows XP/Vista/7/8 (32/64 compatible) |[[http://www.amazon.com/gp/product/B008BC1U4O][Amazon]]|N.A.|Nexus 5 & Macbook Pro Late 2013|6.01|4.00|5.06|Not visible to laptop either|
+
 
 
 
