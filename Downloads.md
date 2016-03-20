@@ -171,7 +171,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 
 <!-- ******************* VERSION 4.02 ********************** -->
 <tr>
-  <td>4.01 (<b>release candidate for IOIO-OTG</b>)</td>
+  <td>4.02 (<b>release candidate for IOIO-OTG</b>)</td>
   <td>
     <a href="https://github.com/ytai/ioio/raw/master/release/firmware/device-bootloader/DevBoot-IOIO0402.ioioimg"><img src="http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=https%3A%2F%2Fgithub.com%2Fytai%2Fioio%2Fraw%2Fmaster%2Frelease%2Ffirmware%2Fdevice-bootloader%2FDevBoot-IOIO0402.ioioimg"></a>
   </td>
