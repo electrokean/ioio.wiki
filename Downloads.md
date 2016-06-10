@@ -7,7 +7,7 @@ In this page you'll find the official releases of all the software and firmware 
 ## Drivers
 
 #### Windows
-Provide [this file](https://raw.github.com/ytai/ioio/master/driver/ioio.inf) to the "Add Hardware" wizard. 
+Extract [this file](https://raw.github.com/ytai/ioio/master/driver/ioio-win-driver.zip), then right-click the `.inf` file and click `Install`.
 #### Linux
 Copy [this udev rules file](https://github.com/ytai/ioio/raw/master/driver/50-ioio.rules) to the udev rules directory. More information [here](Using-IOIO-With-a-PC).
 #### OSX
