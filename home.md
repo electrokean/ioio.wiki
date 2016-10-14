@@ -11,6 +11,7 @@ The IOIO board can be connected to its host over USB or Bluetooth, and provides 
 You can purchase a IOIO-OTG board online from:
 - [Sparkfun Electronics](https://www.sparkfun.com/products/13613) (**primary manufacturer** - manufacturing, testing and service standards have been inspected).
 - [SeeedStudio](http://www.seeedstudio.com/depot/IOIO-OTG-for-Android-p-1615.html) (**primary manufacturer** - manufacturing, testing and service standards have been inspected).
+- [Duinopeak](http://duinopeak.com/store/index.php?route=product/product&product_id=87) (**OSHW manufacturer**).
 - [Jaycon Systems](http://www.jayconsystems.com/ioio-otg.html).
 - [LinkSprite](http://linksprite.com/wiki/index.php5?title=IOIO-OTG).
 - [CuteDigi](http://www.cutedigi.com/development-tools/pic/ioio-otg-for-android.html).
