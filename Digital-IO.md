@@ -49,9 +49,9 @@ Pull up and pull down are useful for a whole bunch of stuff. A very frequent use
 
 ![Pull Up](https://lh6.googleusercontent.com/_LxebaUxx8xw/Tbr5VPKfLQI/AAAAAAAATok/SpqlGHyKyIE/pull-up.png)
 
-##Usage##
+## Usage
 
-###Digital Output###
+### Digital Output
 Using the IOIO pins as digital outputs is done via the `DigitalOutput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in digital output mode. `DigitalOutput` instances are obtained by calling one of the overloads of `IOIO.openDigitalOutput()`. The simplest form is:
 
     DigitalOutput out = ioio.openDigitalOutput(pinNum);
@@ -83,7 +83,7 @@ When you are done using the pin, call:
 in order to return the pin to a "floating" state and possibly be able to re-open it in the same or in a different mode.
 The pin becomes useless after this call - it is illegal to do anything with it.
 
-###Digital Input###
+### Digital Input
 Using the IOIO pins as digital inputs is done via the `DigitalInput` interface. An instance of this interface corresponds to a physical pin on the board, configured to work in digital input mode. `DigitalInput` instances are obtained by calling one of the overloads of `IOIO.openDigitalInput()`. The simplest form is:
 
     DigitalInput in = ioio.openDigitalInput(pinNum);
