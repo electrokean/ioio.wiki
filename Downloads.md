@@ -228,7 +228,8 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 </tr>
 </table>
 <a href="https://github.com/ytai/ioio/tree/master/release/firmware/device-bootloader">Complete version archive</a>
-## IOIO Bootloader (for IOIO V1)
+
+### IOIO Bootloader (for IOIO V1)
 
 <table>
 
