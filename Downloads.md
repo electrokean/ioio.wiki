@@ -229,8 +229,7 @@ Older versions of all the tools can be found [[here|https://github.com/ytai/ioio
 </table>
 <a href="https://github.com/ytai/ioio/tree/master/release/firmware/device-bootloader">Complete version archive</a>
 
-### IOIO Bootloader (for IOIO V1)
-
+## IOIO Bootloader (for IOIO V1)
 <table>
 
 <tr><th>Version</th><th>Bootloader Image Bundle (click or scan)</th><th>Hex bundle (for use with a programmer)</th><th>Supported Hardware</th><th>Main Features</th></tr>
