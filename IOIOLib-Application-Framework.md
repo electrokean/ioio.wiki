@@ -2,7 +2,7 @@
 
 This page will introduce you to some basic concepts of authoring IOIO-based applications, using the utilities provided with the IOIO Java-based software bundle. Regardless of wether you are developing Android applications or PC applications, the [IOIOLib Core API](IOIOLib-Core-API) is exactly the same and the provided application frameworks share many of the concepts and code. We will cover only the application frameworks here.
 
-##Life-Cycle of a IOIO Connection and the `IOIOLooper` Interface
+## Life-Cycle of a IOIO Connection and the `IOIOLooper` Interface
 
 Whenever a IOIO application starts, the application framework will determine all the possible connections to IOIO boards. These can be all the IOIO boards that are paired over Bluetooth, certain USB-based connections that can potentially be used, etc. The specifics are platform-dependent. For each such possible connection, the framework will callback a client-provided `createLooper()` method, through which the client will typically (but not necessarily) interact with the IOIO board. The client may reject a certain possible connection by returning `null` from this method. The `IOIOLooper` is a simple interface that allows the client to be notified when a IOIO connection has been established or closed and be provided with context for execution of IOIO-related code outside of the application's main execution context.
 
@@ -26,18 +26,18 @@ The `setup()` and `loop()` methods are allowed to throw a `ConnectionLostExcepti
 
 The following sections of this page will describe how to create different kinds of IOIO-based applications on different platforms.
 
-##Creating IOIO-Based Applications on Android
+## Creating IOIO-Based Applications on Android
 
 This explanation assumes your development environment is setup for developing Android applications and that you have basic familiarity with Android development tools and techniques. If this is not the case, [http://developer.android.com](the Android developer site) has great tutorials and instructions to get you started.
 
-###Available IOIO Connections
+### Available IOIO Connections
 On the Android platform, several types of connections to IOIO can be used:
 
 - **ADB over USB**. This is the standard connection type, supported on every Android device. It requires you to connect the IOIO board over USB and to have USB debugging enabled on the Android.
 - **Bluetooth**. This is used for a wireless connection. It requires a compatible dongle to be plugged into the IOIO, Bluetooth pairing to be done and the IOIOLibBT library to be linked against your application. See [this page](IOIO-Over-Bluetooth) for more information. Note that the framework will try to establish a connection to *every* paired IOIO. Trying to connect to a non-existing device may interfere with existing connection, so make sure to un-pair any IOIO devices not in use.
 - **OpenAccessory**. This required an OpenAccessory-capable Android devices, USB debugging to be **off** and the IOIOLibAccessory to be linked against your application. See [this page](IOIO-Over-OpenAccessory) for more information.
 
-###Available Utility Classes
+### Available Utility Classes
 
 The IOIO application framework for Android lives in the IOIOLibAndroid package, which is available from the IOIO software bundle or (starting at version 5.05) from the Maven Central repository. The relevant classes and interfaces can be found in the `ioio.lib.util.android` Java package. The framework provides utility classes for easy creation of IOIO-based Android `Activity`'s and `Service`'s.
 
@@ -49,11 +49,11 @@ For more details, consult the Javadocs of aforementioned classes.
 
 > **Note**: If you're looking for the old documentation of the now-deprecated `AbstractIOIOActivity` class, it is [here](Using-AbstractIOIOActivity-(deprecated\)). It is recommended that you switch to `IOIOActivity` - the migration process is close to trivial.
 
-##Creating IOIO-Based Applications on a PC
+## Creating IOIO-Based Applications on a PC
 
 Controlling the IOIO board from a Java application running on a PC has been introduced with the release of the IOIO-OTG board and its accompanying software libraries. While mainly intended for IOIO-OTG devices, the original IOIO boards can be used with this library over Bluetooth.
 
-###Available IOIO Connections
+### Available IOIO Connections
 On the PC platform, several types of connections to IOIO can be used:
 
 - **USB device**. This is supported only with IOIO-OTG boards. In this mode, the IOIO is connected to the PC as a USB device, using a USB A-to-micro-B cable. This IOIO can be powered either from the host PC or from a separate power supply (required if more than 500mA are used). Proper drivers need to be installed **INSERT LINK** on the host. The mode selection switch on the IOIO must be set to the **A** (auto) position.
@@ -66,7 +66,7 @@ Both kinds of connections expose the IOIO to the PC as a serial device. The fram
 - It is possible to set the property using property files (TODO: add explanation).
 - If the property is not set, the framework will try to open every possible serial port on the system upon start-up. Every port that was able to open will be considered a potential IOIO connection.
 
-###Available Utility Classes
+### Available Utility Classes
 
 The IOIO application framework for PC lives in the IOIOLibPC package, which is available from the IOIO software bundle or (starting at version 5.05) from the Maven Central repository. The relevant classes and interfaces can be found in the `ioio.lib.util.pc` Java package. The framework provides utility classes for easy creation of IOIO-based console applications and GUI applications using the Swing library.
 
